@@ -1,18 +1,18 @@
-
+import Image from "next/image";
 export default function Home() {
   return (
     <main className="min-h-screen bg-white">
+      
       {/* En-tête */}
-      <header className="border-b border-gray-100">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-          <div>
-            <h1 className="text-lg font-extrabold text-navy">
-              GÉNÉRATION ENTREPRENEURS
-            </h1>
-            <p className="text-xs font-medium text-ocean">
-              FAMILY ACADEMY
-            </p>
-          </div>
+      <header className="border-b border-gray-100 bg-white">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 md:px-6">
+          <a href="/" className="block shrink-0">
+            <img
+              src="/logo-family-academy.png"
+              alt="Génération Entrepreneurs – Family Academy"
+              className="h-auto w-[220px] object-contain sm:w-[280px] lg:w-[340px]"
+            />
+          </a>
 
           <nav className="hidden items-center gap-8 text-sm font-medium text-navy md:flex">
             <a href="#academies">Nos académies</a>
@@ -20,51 +20,68 @@ export default function Home() {
             <a href="#parents">Espace parents</a>
           </nav>
 
-          <button className="rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white">
+          <button className="shrink-0 rounded-full bg-navy px-4 py-3 text-sm font-semibold text-white">
             Se connecter
           </button>
         </div>
       </header>
 
-      {/* Section principale */}
-      <section className="bg-navy px-6 py-20 text-white md:py-28">
-        <div className="mx-auto max-w-7xl">
-          <div className="max-w-3xl">
+      
+      {/* Section principale - HERO */}
+      <section className="relative overflow-hidden bg-navy px-6 py-14 text-white md:py-20">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2">
+
+          {/* Texte de présentation */}
+          <div className="relative z-10">
             <span className="inline-block rounded-full bg-white/10 px-4 py-2 text-sm font-medium text-sky">
               L'académie qui prépare les entrepreneurs de demain
             </span>
 
-            <h2 className="mt-8 text-4xl font-extrabold leading-tight md:text-6xl">
+            <h2 className="mt-8 text-4xl font-extrabold leading-tight md:text-5xl xl:text-6xl">
               Apprendre aujourd'hui.
-              <span className="block text-orange">
+              <span className="mt-2 block text-orange">
                 Entreprendre demain.
               </span>
             </h2>
 
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-200">
+            <p className="mt-6 max-w-xl text-base leading-8 text-gray-200 md:text-lg">
               Une aventure éducative et familiale pour développer
               la confiance en soi, l'intelligence financière,
               la créativité et l'esprit entrepreneurial des enfants.
             </p>
 
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-9 flex flex-wrap gap-4">
               <a
                 href="#academies"
-                className="rounded-full bg-orange px-7 py-4 font-bold text-navy"
+                className="rounded-full bg-orange px-7 py-4 font-bold text-navy transition hover:bg-amber-400"
               >
                 Découvrir l'académie
               </a>
 
               <a
                 href="#parents"
-                className="rounded-full border border-white/40 px-7 py-4 font-semibold text-white"
+                className="rounded-full border border-white/50 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
               >
                 Espace parents
               </a>
             </div>
           </div>
+
+          {/* Illustration des enfants */}
+          <div className="relative mx-auto w-full max-w-2xl">
+            <Image
+              src="/illustration-hero-family-academy.png"
+              alt="Trois enfants africains découvrant l'apprentissage, le numérique et l'entrepreneuriat"
+              width={1062}
+              height={730}
+              priority
+              className="h-auto w-full object-contain"
+            />
+          </div>
+
         </div>
       </section>
+
 
       {/* Présentation des académies */}
       <section id="academies" className="px-6 py-20">

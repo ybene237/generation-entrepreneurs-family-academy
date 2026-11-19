@@ -1,0 +1,62 @@
+
+@import "tailwindcss";
+
+/* =====================================
+   FAMILY ACADEMY
+   IDENTITÉ VISUELLE OFFICIELLE
+   ===================================== */
+
+:root {
+  /* Couleurs institutionnelles */
+  --fa-navy: #17345B;
+  --fa-white: #FFFFFF;
+  --fa-orange: #F59E0B;
+
+  /* Couleurs complémentaires */
+  --fa-sky-blue: #7DD3FC;
+  --fa-ocean-blue: #02769D;
+  --fa-pink: #F9A8D4;
+  --fa-green: #22C55E;
+  --fa-purple: #8B5CF6;
+
+  /* Couleurs fonctionnelles */
+  --background: #FFFFFF;
+  --foreground: #17345B;
+  --muted: #F3F6FA;
+  --border: #E5EAF0;
+}
+
+/* Configuration Tailwind CSS */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--fa-navy);
+  --color-ocean: var(--fa-ocean-blue);
+  --color-sky: var(--fa-sky-blue);
+  --color-pink: var(--fa-pink);
+  --color-orange: var(--fa-orange);
+  --color-green: var(--fa-green);
+  --color-purple: var(--fa-purple);
+}
+
+/* Réglages généraux */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}

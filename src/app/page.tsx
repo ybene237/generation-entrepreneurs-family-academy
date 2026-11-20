@@ -236,20 +236,100 @@ export default function Home() {
 
 
       {/* Présentation du concept */}
-      <section id="concept" className="bg-gray-50 px-6 py-20">
-        <div className="mx-auto max-w-4xl text-center">
-          <h2 className="text-3xl font-extrabold text-navy">
-            Apprendre autrement, en famille
-          </h2>
+      
+      {/* Notre vision */}
+      <section id="concept" className="bg-gray-50 px-6 py-20 md:py-24">
+        <div className="mx-auto max-w-7xl">
 
-          <p className="mt-6 text-lg leading-8 text-gray-600">
-            Family Academy accompagne les enfants dans leur
-            développement grâce à des activités pratiques,
-            des défis, des jeux et des projets inspirés de
-            leur environnement quotidien.
-          </p>
+          {/* Introduction */}
+          <div className="mx-auto max-w-3xl text-center">
+            <span className="inline-block rounded-full bg-orange/15 px-5 py-2 text-sm font-bold uppercase tracking-wider text-navy">
+              Notre vision
+            </span>
+
+            <h2 className="mt-6 text-3xl font-extrabold leading-tight text-navy md:text-5xl">
+              Chaque enfant a un potentiel à révéler.
+            </h2>
+
+            <p className="mt-6 text-base leading-8 text-gray-600 md:text-lg">
+              Nous croyons que chaque enfant peut apprendre, créer,
+              entreprendre et construire progressivement son avenir.
+              Notre mission est de lui donner les connaissances,
+              les outils et la confiance nécessaires pour y parvenir.
+            </p>
+          </div>
+
+          {/* Les quatre engagements */}
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+            <article className="rounded-3xl border border-green-100 bg-white p-7 shadow-sm">
+              <div className="text-4xl">🌱</div>
+              <h3 className="mt-5 text-xl font-bold text-navy">
+                Découvrir ses talents
+              </h3>
+              <p className="mt-3 leading-7 text-gray-600">
+                Apprendre à se connaître, identifier ses capacités
+                et développer progressivement sa confiance en soi.
+              </p>
+            </article>
+
+            <article className="rounded-3xl border border-amber-100 bg-white p-7 shadow-sm">
+              <div className="text-4xl">💡</div>
+              <h3 className="mt-5 text-xl font-bold text-navy">
+                Oser imaginer
+              </h3>
+              <p className="mt-3 leading-7 text-gray-600">
+                Cultiver la curiosité, développer sa créativité
+                et apprendre à transformer ses idées en solutions.
+              </p>
+            </article>
+
+            <article className="rounded-3xl border border-sky-100 bg-white p-7 shadow-sm">
+              <div className="text-4xl">🛠️</div>
+              <h3 className="mt-5 text-xl font-bold text-navy">
+                Apprendre en faisant
+              </h3>
+              <p className="mt-3 leading-7 text-gray-600">
+                Expérimenter, pratiquer, relever des défis
+                et comprendre que l'erreur fait partie de l'apprentissage.
+              </p>
+            </article>
+
+            <article className="rounded-3xl border border-purple-100 bg-white p-7 shadow-sm">
+              <div className="text-4xl">🤝</div>
+              <h3 className="mt-5 text-xl font-bold text-navy">
+                Grandir ensemble
+              </h3>
+              <p className="mt-3 leading-7 text-gray-600">
+                Développer l'entraide, le respect, la coopération
+                et le plaisir d'apprendre avec sa famille.
+              </p>
+            </article>
+
+          </div>
+
+          {/* Message aux parents et aux enfants */}
+          <div className="mt-14 rounded-3xl bg-navy px-7 py-10 text-center text-white md:px-16 md:py-14">
+            <h3 className="text-2xl font-extrabold md:text-3xl">
+              Un enfant accompagné aujourd'hui,
+              un adulte mieux préparé demain.
+            </h3>
+
+            <p className="mx-auto mt-5 max-w-3xl leading-8 text-gray-200">
+              Aux enfants : osez découvrir, poser des questions,
+              essayer et croire en vos capacités.
+              Aux parents : accompagnez cette aventure,
+              encouragez les efforts et célébrez chaque progrès.
+            </p>
+
+            <p className="mt-7 font-bold text-orange">
+              Apprendre aujourd'hui. Entreprendre demain.
+            </p>
+          </div>
+
         </div>
       </section>
+
 
       {/* Espace parents */}
       <section id="parents" className="px-6 py-20">

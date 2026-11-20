@@ -84,70 +84,156 @@ export default function Home() {
 
 
       {/* Présentation des académies */}
-      <section id="academies" className="px-6 py-20">
+      <section id="academies" className="bg-white px-6 py-20 md:py-24">
         <div className="mx-auto max-w-7xl">
-          <div className="mx-auto mb-12 max-w-2xl text-center">
-            <p className="font-bold uppercase tracking-widest text-ocean">
-              Notre programme éducatif
-            </p>
 
-            <h2 className="mt-3 text-3xl font-extrabold text-navy md:text-4xl">
+          {/* Titre de la section */}
+          <div className="mx-auto mb-14 max-w-3xl text-center">
+            <span className="inline-block rounded-full bg-orange/15 px-5 py-2 text-sm font-bold uppercase tracking-wider text-navy">
+              Nos 4 académies
+            </span>
+
+            <h2 className="mt-6 text-3xl font-extrabold leading-tight text-navy md:text-4xl lg:text-5xl">
               Quatre académies pour grandir et réussir
             </h2>
 
-            <p className="mt-4 leading-7 text-gray-600">
-              Des apprentissages pratiques, adaptés à chaque âge,
-              pour découvrir ses talents et construire son avenir.
+            <p className="mt-5 text-base leading-7 text-gray-600 md:text-lg">
+              Des parcours ludiques et pratiques pour développer
+              dès aujourd'hui les compétences de demain.
             </p>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            <article className="rounded-2xl border border-orange-100 bg-orange-50 p-7">
-              <div className="text-4xl">💰</div>
-              <h3 className="mt-5 text-xl font-bold text-navy">
-                Argent intelligent
-              </h3>
-              <p className="mt-3 leading-6 text-gray-600">
-                Comprendre l'argent, apprendre à épargner et
-                prendre de bonnes décisions financières.
-              </p>
+          {/* Les quatre académies */}
+          <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
+
+            {/* Académie 1 : Argent intelligent */}
+            <article className="group overflow-hidden rounded-3xl border border-amber-200 bg-amber-50 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
+              <div className="overflow-hidden">
+                <Image
+                  src="/academie-argent-intelligent.png"
+                  alt="Une enfant découvre l'épargne et la gestion de l'argent"
+                  width={395}
+                  height={265}
+                  className="h-auto w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div className="flex min-h-[270px] flex-col p-6">
+                <div className="mb-3 text-3xl">💰</div>
+                <h3 className="text-xl font-extrabold leading-snug text-navy">
+                  Académie de l'Argent Intelligent
+                </h3>
+
+                <p className="mt-4 flex-1 leading-7 text-gray-600">
+                  Épargne, budget, valeur de l'argent et bonnes décisions financières.
+                </p>
+
+                <a
+                  href="#concept"
+                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-amber-400 px-5 py-3 font-bold text-navy transition hover:bg-amber-500"
+                >
+                  Découvrir <span>→</span>
+                </a>
+              </div>
             </article>
 
-            <article className="rounded-2xl border border-sky-100 bg-sky-50 p-7">
-              <div className="text-4xl">🚀</div>
-              <h3 className="mt-5 text-xl font-bold text-navy">
-                Petits entrepreneurs
-              </h3>
-              <p className="mt-3 leading-6 text-gray-600">
-                Développer sa créativité, imaginer des solutions
-                et transformer ses idées en projets.
-              </p>
+            {/* Académie 2 : Petits entrepreneurs */}
+            <article className="group overflow-hidden rounded-3xl border border-sky-200 bg-sky-50 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
+              <div className="overflow-hidden">
+                <Image
+                  src="/academie-petits-entrepreneurs.png"
+                  alt="Un jeune garçon imagine un projet entrepreneurial"
+                  width={377}
+                  height={265}
+                  className="h-auto w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div className="flex min-h-[270px] flex-col p-6">
+                <div className="mb-3 text-3xl">🚀</div>
+                <h3 className="text-xl font-extrabold leading-snug text-navy">
+                  Académie des Petits Entrepreneurs
+                </h3>
+
+                <p className="mt-4 flex-1 leading-7 text-gray-600">
+                  Créativité, idées, projets et développement de l'esprit d'initiative.
+                </p>
+
+                <a
+                  href="#concept"
+                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-sky-500 px-5 py-3 font-bold text-white transition hover:bg-sky-600"
+                >
+                  Découvrir <span>→</span>
+                </a>
+              </div>
             </article>
 
-            <article className="rounded-2xl border border-purple-100 bg-purple-50 p-7">
-              <div className="text-4xl">💻</div>
-              <h3 className="mt-5 text-xl font-bold text-navy">
-                Numérique et IA
-              </h3>
-              <p className="mt-3 leading-6 text-gray-600">
-                Découvrir les outils numériques et apprendre
-                à utiliser intelligemment l'intelligence artificielle.
-              </p>
+            {/* Académie 3 : Numérique et IA */}
+            <article className="group overflow-hidden rounded-3xl border border-purple-200 bg-purple-50 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
+              <div className="overflow-hidden">
+                <Image
+                  src="/academie-numerique-ia.png"
+                  alt="Un enfant découvre le numérique et l'intelligence artificielle"
+                  width={378}
+                  height={265}
+                  className="h-auto w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div className="flex min-h-[270px] flex-col p-6">
+                <div className="mb-3 text-3xl">💻</div>
+                <h3 className="text-xl font-extrabold leading-snug text-navy">
+                  Académie du Numérique et de l'IA
+                </h3>
+
+                <p className="mt-4 flex-1 leading-7 text-gray-600">
+                  Technologie, culture numérique et découverte de l'intelligence artificielle.
+                </p>
+
+                <a
+                  href="#concept"
+                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-purple-600 px-5 py-3 font-bold text-white transition hover:bg-purple-700"
+                >
+                  Découvrir <span>→</span>
+                </a>
+              </div>
             </article>
 
-            <article className="rounded-2xl border border-pink-100 bg-pink-50 p-7">
-              <div className="text-4xl">🌟</div>
-              <h3 className="mt-5 text-xl font-bold text-navy">
-                Vie réussie
-              </h3>
-              <p className="mt-3 leading-6 text-gray-600">
-                Renforcer la confiance en soi, la discipline,
-                la persévérance et l'esprit de coopération.
-              </p>
+            {/* Académie 4 : Vie réussie */}
+            <article className="group overflow-hidden rounded-3xl border border-green-200 bg-green-50 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
+              <div className="overflow-hidden">
+                <Image
+                  src="/academie-vie-reussie.png"
+                  alt="Une jeune fille symbolise la confiance et le développement personnel"
+                  width={392}
+                  height={265}
+                  className="h-auto w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+              </div>
+
+              <div className="flex min-h-[270px] flex-col p-6">
+                <div className="mb-3 text-3xl">🌱</div>
+                <h3 className="text-xl font-extrabold leading-snug text-navy">
+                  Académie de la Vie Réussie
+                </h3>
+
+                <p className="mt-4 flex-1 leading-7 text-gray-600">
+                  Confiance en soi, discipline, persévérance et coopération.
+                </p>
+
+                <a
+                  href="#concept"
+                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-green-600 px-5 py-3 font-bold text-white transition hover:bg-green-700"
+                >
+                  Découvrir <span>→</span>
+                </a>
+              </div>
             </article>
+
           </div>
         </div>
-      </section>
+</section>
+
 
       {/* Présentation du concept */}
       <section id="concept" className="bg-gray-50 px-6 py-20">

@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { motion, useReducedMotion } from "motion/react";
 
 const academies = [
   {
@@ -67,6 +70,8 @@ const values = [
 ];
 
 export default function Home() {
+  const reduceMotion = useReducedMotion();
+  const reveal = reduceMotion ? { initial: false, whileInView: {}, viewport: { once: true } } : { initial: { opacity: 0, y: 28 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true, amount: 0.18 }, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } };
   return (
     <main className="min-h-screen overflow-hidden bg-[#FBFAF7] text-navy">
       {/* Navigation */}
@@ -98,7 +103,7 @@ export default function Home() {
         <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border-[48px] border-white/5 sm:h-[28rem] sm:w-[28rem] sm:border-[64px]" />
         <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-[#02769D]/30 blur-2xl" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 pb-14 pt-14 sm:px-6 sm:pb-20 sm:pt-20 lg:grid-cols-[0.95fr_1.05fr] lg:px-8 lg:py-24">
-          <div className="hero-copy relative z-10">
+          <motion.div className="hero-copy relative z-10" initial={reduceMotion ? false : { opacity: 0, x: -24 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.75, staggerChildren: 0.1 }}>
             <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-sky sm:text-xs">
               <span className="h-2 w-2 rounded-full bg-orange" />
               L'aventure commence ici
@@ -123,8 +128,8 @@ export default function Home() {
               <span><strong className="mr-2 text-orange">✳</strong>Apprendre en s'amusant</span>
               <span><strong className="mr-2 text-orange">✳</strong>Grandir à son rythme</span>
             </div>
-          </div>
-          <div className="hero-art relative mx-auto w-full max-w-2xl lg:ml-auto">
+          </motion.div>
+          <motion.div className="hero-art relative mx-auto w-full max-w-2xl lg:ml-auto" initial={reduceMotion ? false : { opacity: 0, scale: 0.94, y: 18 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}>
             <div aria-hidden="true" className="absolute -right-3 -top-3 h-24 w-24 rounded-tr-[2.5rem] border-r-4 border-t-4 border-orange sm:-right-5 sm:-top-5 sm:h-32 sm:w-32" />
             <div className="relative overflow-hidden rounded-[2rem] border border-white/20 bg-white/10 p-2 shadow-2xl shadow-black/30 sm:rounded-[2.5rem] sm:p-3">
               <Image
@@ -141,7 +146,7 @@ export default function Home() {
               <p className="text-[10px] font-extrabold uppercase tracking-[0.16em]">Notre promesse</p>
               <p className="mt-1 text-sm font-black sm:text-base">Le potentiel de chaque enfant.</p>
             </div>
-          </div>
+          </motion.div>
         </div>
         <div className="relative h-3 bg-orange" />
       </section>
@@ -164,7 +169,7 @@ export default function Home() {
 
           <div className="grid min-w-0 grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {academies.map((academy) => (
-              <article key={academy.number} className={`academy-card group min-w-0 overflow-hidden rounded-[1.7rem] border-t-[5px] ${academy.accent} bg-white shadow-[0_10px_35px_rgba(23,52,91,0.07)] transition duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,52,91,0.13)]`}>
+              <motion.article key={academy.number} {...reveal} whileHover={reduceMotion ? undefined : { y: -9, rotate: academy.number === "02" ? 0.5 : -0.5, scale: 1.015 }} whileTap={reduceMotion ? undefined : { scale: 0.99 }} className={`academy-card group min-w-0 overflow-hidden rounded-[1.7rem] border-t-[5px] ${academy.accent} bg-white shadow-[0_10px_35px_rgba(23,52,91,0.07)] transition duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,52,91,0.13)]`}>
                 <div className="relative overflow-hidden bg-[#F1F4F7]">
                   <Image
                     src={academy.image}
@@ -184,7 +189,7 @@ export default function Home() {
                     Explorer <span aria-hidden="true">→</span>
                   </a>
                 </div>
-              </article>
+              </motion.article>
             ))}
           </div>
         </div>
@@ -209,12 +214,12 @@ export default function Home() {
 
           <div className="mt-10 grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
             {values.map((value, index) => (
-              <article key={value.title} className="vision-card min-w-0 rounded-[1.5rem] border border-white bg-white/90 p-6 shadow-sm">
+              <motion.article key={value.title} {...reveal} whileHover={reduceMotion ? undefined : { y: -7, scale: 1.02 }} className="vision-card min-w-0 rounded-[1.5rem] border border-white bg-white/90 p-6 shadow-sm">
                 <div className={`flex h-14 w-14 items-center justify-center rounded-2xl text-3xl font-black text-navy ${value.color}`} aria-hidden="true">{value.icon}</div>
                 <p className="mt-6 text-[10px] font-black uppercase tracking-[0.18em] text-ocean">Engagement 0{index + 1}</p>
                 <h3 className="mt-2 text-lg font-black text-navy">{value.title}</h3>
                 <p className="mt-3 text-sm leading-7 text-gray-600">{value.description}</p>
-              </article>
+              </motion.article>
             ))}
           </div>
 

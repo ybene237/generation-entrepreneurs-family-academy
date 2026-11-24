@@ -332,20 +332,118 @@ export default function Home() {
 
 
       {/* Espace parents */}
-      <section id="parents" className="px-6 py-20">
-        <div className="mx-auto max-w-4xl rounded-3xl bg-navy px-8 py-12 text-center text-white md:px-16">
-          <h2 className="text-3xl font-extrabold">
-            L'avenir se construit en famille.
-          </h2>
+      <section id="parents" className="bg-gray-50 px-6 py-20 md:py-24">
+        <div className="mx-auto max-w-7xl">
 
-          <p className="mx-auto mt-5 max-w-2xl leading-7 text-gray-200">
-            Accompagnez vos enfants, suivez leurs progrès
-            et participez à leurs découvertes.
-          </p>
+          {/* Introduction */}
+          <div className="mx-auto mb-14 max-w-3xl text-center">
+            <span className="inline-block rounded-full bg-orange/15 px-5 py-2 text-sm font-bold uppercase tracking-wider text-navy">
+              Espace parents
+            </span>
 
-          <button className="mt-8 rounded-full bg-orange px-8 py-4 font-bold text-navy">
-            Découvrir Family Academy
-          </button>
+            <h2 className="mt-6 text-3xl font-extrabold leading-tight text-navy md:text-5xl">
+              Grandir et apprendre ensemble, en famille.
+            </h2>
+
+            <p className="mt-5 text-base leading-8 text-gray-600 md:text-lg">
+              Family Academy accompagne les parents dans le développement
+              des talents, des connaissances et de l'autonomie de leurs enfants.
+            </p>
+          </div>
+
+          {/* Illustration et fonctionnalités */}
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+
+            {/* Illustration familiale */}
+            <div className="overflow-hidden rounded-3xl shadow-lg">
+              <Image
+                src="/illustration-espace-parents.png"
+                alt="Une famille africaine partage un moment d'apprentissage autour d'un livre et d'une tablette"
+                width={1536}
+                height={1024}
+                className="h-auto w-full object-cover"
+              />
+            </div>
+
+            {/* Fonctionnalités prévues */}
+            <div>
+              <h3 className="text-2xl font-extrabold text-navy md:text-3xl">
+                Une aventure éducative qui rassemble toute la famille.
+              </h3>
+
+              <p className="mt-4 leading-8 text-gray-600">
+                Un environnement pensé pour permettre aux parents
+                d'accompagner chaque enfant selon son âge, son rythme
+                et ses centres d'intérêt.
+              </p>
+
+              <div className="mt-8 grid gap-5 sm:grid-cols-2">
+
+                <article className="rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
+                  <div className="text-3xl">🏡</div>
+                  <h4 className="mt-3 font-bold text-navy">
+                    Espace familial
+                  </h4>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">
+                    Un espace commun pour organiser et accompagner
+                    les apprentissages de la famille.
+                  </p>
+                </article>
+
+                <article className="rounded-2xl border border-purple-100 bg-white p-5 shadow-sm">
+                  <div className="text-3xl">👨‍👩‍👧‍👦</div>
+                  <h4 className="mt-3 font-bold text-navy">
+                    Profils des enfants
+                  </h4>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">
+                    Un profil individuel adapté à chaque enfant,
+                    à son âge et à son parcours.
+                  </p>
+                </article>
+
+                <article className="rounded-2xl border border-green-100 bg-white p-5 shadow-sm">
+                  <div className="text-3xl">📈</div>
+                  <h4 className="mt-3 font-bold text-navy">
+                    Suivi des progrès
+                  </h4>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">
+                    Visualiser les apprentissages, les activités
+                    réalisées et les progrès accomplis.
+                  </p>
+                </article>
+
+                <article className="rounded-2xl border border-amber-100 bg-white p-5 shadow-sm">
+                  <div className="text-3xl">🤝</div>
+                  <h4 className="mt-3 font-bold text-navy">
+                    Accompagnement parental
+                  </h4>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">
+                    Des ressources et des conseils pour encourager
+                    les enfants tout au long de leur parcours.
+                  </p>
+                </article>
+
+              </div>
+            </div>
+
+          </div>
+
+          {/* Message final */}
+          <div className="mt-14 rounded-3xl bg-navy px-7 py-10 text-center text-white md:px-16 md:py-12">
+            <h3 className="text-2xl font-extrabold md:text-3xl">
+              Chaque progrès mérite d'être célébré.
+            </h3>
+
+            <p className="mx-auto mt-4 max-w-2xl leading-8 text-gray-200">
+              Parce que l'éducation est une aventure collective,
+              Family Academy place la famille au cœur de l'apprentissage.
+            </p>
+
+            <p className="mt-6 font-bold text-orange">
+              Apprendre aujourd'hui. Entreprendre demain.
+            </p>
+          </div>
+
         </div>
       </section>
 

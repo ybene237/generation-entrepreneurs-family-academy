@@ -1,346 +1,245 @@
 import Image from "next/image";
+
+const academies = [
+  {
+    number: "01",
+    title: "L'Argent Intelligent",
+    description: "Comprendre la valeur de l'argent, apprendre à épargner et faire des choix responsables.",
+    image: "/academie-argent-intelligent.png",
+    alt: "Une enfant découvre l'épargne et la gestion de l'argent",
+    accent: "border-amber-300",
+    tag: "Décider avec sagesse",
+  },
+  {
+    number: "02",
+    title: "Les Petits Entrepreneurs",
+    description: "Imaginer des idées, résoudre des problèmes et transformer ses envies en projets utiles.",
+    image: "/academie-petits-entrepreneurs.png",
+    alt: "Un jeune garçon imagine un projet entrepreneurial",
+    accent: "border-sky-300",
+    tag: "Oser créer",
+  },
+  {
+    number: "03",
+    title: "Le Numérique et l'IA",
+    description: "Explorer les technologies, développer sa culture numérique et comprendre l'intelligence artificielle.",
+    image: "/academie-numerique-ia.png",
+    alt: "Un enfant découvre le numérique et l'intelligence artificielle",
+    accent: "border-purple-300",
+    tag: "Explorer demain",
+  },
+  {
+    number: "04",
+    title: "La Vie Réussie",
+    description: "Renforcer la confiance, la discipline, la persévérance et le plaisir de grandir avec les autres.",
+    image: "/academie-vie-reussie.png",
+    alt: "Une jeune fille symbolise la confiance et le développement personnel",
+    accent: "border-green-300",
+    tag: "Grandir pleinement",
+  },
+];
+
+const values = [
+  {
+    icon: "✳",
+    title: "Découvrir ses talents",
+    description: "Mieux se connaître, identifier ses forces et développer sa confiance.",
+    color: "bg-[#E5F6EF]",
+  },
+  {
+    icon: "✦",
+    title: "Oser imaginer",
+    description: "Nourrir sa curiosité et transformer ses idées en possibilités.",
+    color: "bg-[#FFF1D8]",
+  },
+  {
+    icon: "↗",
+    title: "Apprendre en faisant",
+    description: "Expérimenter, pratiquer et apprendre aussi de ses erreurs.",
+    color: "bg-[#E4F3FB]",
+  },
+  {
+    icon: "∞",
+    title: "Grandir ensemble",
+    description: "Cultiver l'entraide, le respect et la coopération en famille.",
+    color: "bg-[#F2EAFE]",
+  },
+];
+
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white">
-      
-      {/* En-tête */}
-      <header className="border-b border-gray-100 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 md:px-6">
-          <a href="/" className="block shrink-0">
-            <img
+    <main className="min-h-screen overflow-hidden bg-[#FBFAF7] text-navy">
+      {/* Navigation */}
+      <header className="relative z-20 border-b border-white/10 bg-[#17345B] text-white">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+          <a href="/" aria-label="Accueil Family Academy" className="shrink-0">
+            <Image
               src="/logo-family-academy.png"
               alt="Génération Entrepreneurs – Family Academy"
-              className="h-auto w-[220px] object-contain sm:w-[280px] lg:w-[340px]"
+              width={420}
+              height={120}
+              priority
+              className="h-auto w-[170px] object-contain sm:w-[205px]"
             />
           </a>
-
-          <nav className="hidden items-center gap-8 text-sm font-medium text-navy md:flex">
-            <a href="#academies">Nos académies</a>
-            <a href="#concept">Notre vision</a>
-            <a href="#parents">Espace parents</a>
+          <nav className="hidden items-center gap-7 text-sm font-semibold text-white/85 lg:flex">
+            <a className="transition hover:text-orange" href="#academies">Nos académies</a>
+            <a className="transition hover:text-orange" href="#concept">Notre vision</a>
+            <a className="transition hover:text-orange" href="#parents">Espace parents</a>
           </nav>
-
-          <button className="shrink-0 rounded-full bg-navy px-4 py-3 text-sm font-semibold text-white">
-            Se connecter
-          </button>
+          <a href="#parents" className="shrink-0 rounded-full bg-orange px-4 py-2.5 text-xs font-extrabold text-navy shadow-lg shadow-black/10 transition hover:-translate-y-0.5 hover:bg-amber-300 sm:px-5 sm:text-sm">
+            Espace parents <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </header>
 
-      
-      {/* Section principale - HERO */}
-      <section className="relative overflow-hidden bg-navy px-6 py-14 text-white md:py-20">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2">
-
-          {/* Texte de présentation */}
+      {/* Hero */}
+      <section className="relative isolate overflow-hidden bg-[#17345B] text-white">
+        <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border-[48px] border-white/5 sm:h-[28rem] sm:w-[28rem] sm:border-[64px]" />
+        <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-[#02769D]/30 blur-2xl" />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 pb-14 pt-14 sm:px-6 sm:pb-20 sm:pt-20 lg:grid-cols-[0.95fr_1.05fr] lg:px-8 lg:py-24">
           <div className="relative z-10">
-            <span className="inline-block rounded-full bg-white/10 px-4 py-2 text-sm font-medium text-sky">
-              L'académie qui prépare les entrepreneurs de demain
-            </span>
-
-            <h2 className="mt-8 text-4xl font-extrabold leading-tight md:text-5xl xl:text-6xl">
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-sky sm:text-xs">
+              <span className="h-2 w-2 rounded-full bg-orange" />
+              L'aventure commence ici
+            </div>
+            <h1 className="mt-7 max-w-2xl text-[2.65rem] font-black leading-[1.04] tracking-[-0.045em] sm:text-6xl lg:text-[4.25rem]">
               Apprendre aujourd'hui.
-              <span className="mt-2 block text-orange">
-                Entreprendre demain.
-              </span>
-            </h2>
-
-            <p className="mt-6 max-w-xl text-base leading-8 text-gray-200 md:text-lg">
-              Une aventure éducative et familiale pour développer
-              la confiance en soi, l'intelligence financière,
-              la créativité et l'esprit entrepreneurial des enfants.
+              <span className="mt-2 block text-orange">Entreprendre demain.</span>
+            </h1>
+            <p className="mt-6 max-w-xl text-base leading-8 text-blue-100 sm:text-lg">
+              Une aventure éducative et familiale pour aider chaque enfant à révéler ses talents,
+              développer sa confiance et construire ses propres idées.
             </p>
-
-            <div className="mt-9 flex flex-wrap gap-4">
-              <a
-                href="#academies"
-                className="rounded-full bg-orange px-7 py-4 font-bold text-navy transition hover:bg-amber-400"
-              >
-                Découvrir l'académie
+            <div className="mt-8 flex flex-col gap-3 min-[420px]:flex-row">
+              <a href="#academies" className="inline-flex items-center justify-center gap-3 rounded-full bg-orange px-7 py-4 text-sm font-extrabold text-navy shadow-xl shadow-black/15 transition hover:-translate-y-1 hover:bg-amber-300">
+                Explorer les académies <span aria-hidden="true">↗</span>
               </a>
-
-              <a
-                href="#parents"
-                className="rounded-full border border-white/50 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
-              >
-                Espace parents
+              <a href="#concept" className="inline-flex items-center justify-center rounded-full border border-white/35 px-7 py-4 text-sm font-bold text-white transition hover:bg-white/10">
+                Découvrir notre vision
               </a>
             </div>
+            <div className="mt-10 flex flex-wrap gap-x-7 gap-y-3 border-t border-white/15 pt-6 text-xs font-semibold text-blue-100 sm:text-sm">
+              <span><strong className="mr-2 text-orange">✳</strong>Apprendre en s'amusant</span>
+              <span><strong className="mr-2 text-orange">✳</strong>Grandir à son rythme</span>
+            </div>
           </div>
-
-          {/* Illustration des enfants */}
-          <div className="relative mx-auto w-full max-w-2xl">
-            <Image
-              src="/illustration-hero-family-academy.png"
-              alt="Trois enfants africains découvrant l'apprentissage, le numérique et l'entrepreneuriat"
-              width={1062}
-              height={730}
-              priority
-              className="h-auto w-full object-contain"
-            />
+          <div className="relative mx-auto w-full max-w-2xl lg:ml-auto">
+            <div aria-hidden="true" className="absolute -right-3 -top-3 h-24 w-24 rounded-tr-[2.5rem] border-r-4 border-t-4 border-orange sm:-right-5 sm:-top-5 sm:h-32 sm:w-32" />
+            <div className="relative overflow-hidden rounded-[2rem] border border-white/20 bg-white/10 p-2 shadow-2xl shadow-black/30 sm:rounded-[2.5rem] sm:p-3">
+              <Image
+                src="/illustration-hero-family-academy.png"
+                alt="Des enfants africains découvrent ensemble l'apprentissage et la créativité"
+                width={1062}
+                height={730}
+                priority
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="h-auto w-full rounded-[1.5rem] object-contain sm:rounded-[2rem]"
+              />
+            </div>
+            <div className="absolute -bottom-5 left-3 rounded-2xl bg-orange px-5 py-3 text-navy shadow-xl sm:-left-5 sm:px-6">
+              <p className="text-[10px] font-extrabold uppercase tracking-[0.16em]">Notre promesse</p>
+              <p className="mt-1 text-sm font-black sm:text-base">Le potentiel de chaque enfant.</p>
+            </div>
           </div>
-
         </div>
+        <div className="relative h-3 bg-orange" />
       </section>
 
-
-      {/* Présentation des académies */}
-      <section id="academies" className="bg-white px-6 py-20 md:py-24">
+      {/* Académies */}
+      <section id="academies" className="relative bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
-
-          {/* Titre de la section */}
-          <div className="mx-auto mb-14 max-w-3xl text-center">
-            <span className="inline-block rounded-full bg-orange/15 px-5 py-2 text-sm font-bold uppercase tracking-wider text-navy">
-              Nos 4 académies
-            </span>
-
-            <h2 className="mt-6 text-3xl font-extrabold leading-tight text-navy md:text-4xl lg:text-5xl">
-              Quatre académies pour grandir et réussir
-            </h2>
-
-            <p className="mt-5 text-base leading-7 text-gray-600 md:text-lg">
-              Des parcours ludiques et pratiques pour développer
-              dès aujourd'hui les compétences de demain.
+          <div className="mb-10 flex flex-col gap-5 md:mb-14 md:flex-row md:items-end md:justify-between">
+            <div className="max-w-2xl">
+              <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">Quatre univers, un même élan</p>
+              <h2 className="mt-4 text-3xl font-black leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
+                Les terrains de jeu de <span className="text-ocean">leur avenir.</span>
+              </h2>
+            </div>
+            <p className="max-w-md text-sm leading-7 text-gray-600 sm:text-base">
+              Des parcours ludiques et pratiques pour développer, dès aujourd'hui,
+              les compétences qui aideront les enfants demain.
             </p>
           </div>
 
-          {/* Les quatre académies */}
-          <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
-
-            {/* Académie 1 : Argent intelligent */}
-            <article className="group overflow-hidden rounded-3xl border border-amber-200 bg-amber-50 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <div className="overflow-hidden">
-                <Image
-                  src="/academie-argent-intelligent.png"
-                  alt="Une enfant découvre l'épargne et la gestion de l'argent"
-                  width={395}
-                  height={265}
-                  className="h-auto w-full object-cover transition duration-500 group-hover:scale-105"
-                />
-              </div>
-
-              <div className="flex min-h-[270px] flex-col p-6">
-                <div className="mb-3 text-3xl">💰</div>
-                <h3 className="text-xl font-extrabold leading-snug text-navy">
-                  Académie de l'Argent Intelligent
-                </h3>
-
-                <p className="mt-4 flex-1 leading-7 text-gray-600">
-                  Épargne, budget, valeur de l'argent et bonnes décisions financières.
-                </p>
-
-                <a
-                  href="#concept"
-                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-amber-400 px-5 py-3 font-bold text-navy transition hover:bg-amber-500"
-                >
-                  Découvrir <span>→</span>
-                </a>
-              </div>
-            </article>
-
-            {/* Académie 2 : Petits entrepreneurs */}
-            <article className="group overflow-hidden rounded-3xl border border-sky-200 bg-sky-50 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <div className="overflow-hidden">
-                <Image
-                  src="/academie-petits-entrepreneurs.png"
-                  alt="Un jeune garçon imagine un projet entrepreneurial"
-                  width={377}
-                  height={265}
-                  className="h-auto w-full object-cover transition duration-500 group-hover:scale-105"
-                />
-              </div>
-
-              <div className="flex min-h-[270px] flex-col p-6">
-                <div className="mb-3 text-3xl">🚀</div>
-                <h3 className="text-xl font-extrabold leading-snug text-navy">
-                  Académie des Petits Entrepreneurs
-                </h3>
-
-                <p className="mt-4 flex-1 leading-7 text-gray-600">
-                  Créativité, idées, projets et développement de l'esprit d'initiative.
-                </p>
-
-                <a
-                  href="#concept"
-                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-sky-500 px-5 py-3 font-bold text-white transition hover:bg-sky-600"
-                >
-                  Découvrir <span>→</span>
-                </a>
-              </div>
-            </article>
-
-            {/* Académie 3 : Numérique et IA */}
-            <article className="group overflow-hidden rounded-3xl border border-purple-200 bg-purple-50 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <div className="overflow-hidden">
-                <Image
-                  src="/academie-numerique-ia.png"
-                  alt="Un enfant découvre le numérique et l'intelligence artificielle"
-                  width={378}
-                  height={265}
-                  className="h-auto w-full object-cover transition duration-500 group-hover:scale-105"
-                />
-              </div>
-
-              <div className="flex min-h-[270px] flex-col p-6">
-                <div className="mb-3 text-3xl">💻</div>
-                <h3 className="text-xl font-extrabold leading-snug text-navy">
-                  Académie du Numérique et de l'IA
-                </h3>
-
-                <p className="mt-4 flex-1 leading-7 text-gray-600">
-                  Technologie, culture numérique et découverte de l'intelligence artificielle.
-                </p>
-
-                <a
-                  href="#concept"
-                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-purple-600 px-5 py-3 font-bold text-white transition hover:bg-purple-700"
-                >
-                  Découvrir <span>→</span>
-                </a>
-              </div>
-            </article>
-
-            {/* Académie 4 : Vie réussie */}
-            <article className="group overflow-hidden rounded-3xl border border-green-200 bg-green-50 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <div className="overflow-hidden">
-                <Image
-                  src="/academie-vie-reussie.png"
-                  alt="Une jeune fille symbolise la confiance et le développement personnel"
-                  width={392}
-                  height={265}
-                  className="h-auto w-full object-cover transition duration-500 group-hover:scale-105"
-                />
-              </div>
-
-              <div className="flex min-h-[270px] flex-col p-6">
-                <div className="mb-3 text-3xl">🌱</div>
-                <h3 className="text-xl font-extrabold leading-snug text-navy">
-                  Académie de la Vie Réussie
-                </h3>
-
-                <p className="mt-4 flex-1 leading-7 text-gray-600">
-                  Confiance en soi, discipline, persévérance et coopération.
-                </p>
-
-                <a
-                  href="#concept"
-                  className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-green-600 px-5 py-3 font-bold text-white transition hover:bg-green-700"
-                >
-                  Découvrir <span>→</span>
-                </a>
-              </div>
-            </article>
-
+          <div className="grid min-w-0 grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            {academies.map((academy) => (
+              <article key={academy.number} className={`group min-w-0 overflow-hidden rounded-[1.7rem] border-t-[5px] ${academy.accent} bg-white shadow-[0_10px_35px_rgba(23,52,91,0.07)] transition duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,52,91,0.13)]`}>
+                <div className="relative overflow-hidden bg-[#F1F4F7]">
+                  <Image
+                    src={academy.image}
+                    alt={academy.alt}
+                    width={400}
+                    height={270}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
+                    className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
+                  />
+                  <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-[10px] font-black tracking-[0.16em] text-navy shadow-sm">{academy.number}</span>
+                </div>
+                <div className="flex h-full min-h-[230px] flex-col p-5 sm:p-6">
+                  <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-ocean">{academy.tag}</p>
+                  <h3 className="mt-3 text-xl font-black leading-tight text-navy">{academy.title}</h3>
+                  <p className="mt-3 flex-1 text-sm leading-7 text-gray-600">{academy.description}</p>
+                  <a href="#concept" className="mt-5 inline-flex w-fit items-center gap-2 text-sm font-extrabold text-navy transition group-hover:gap-3 group-hover:text-ocean">
+                    Explorer <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
-</section>
+      </section>
 
-
-      {/* Présentation du concept */}
-      
       {/* Notre vision */}
-      <section id="concept" className="bg-gray-50 px-6 py-20 md:py-24">
-        <div className="mx-auto max-w-7xl">
-
-          {/* Introduction */}
-          <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-block rounded-full bg-orange/15 px-5 py-2 text-sm font-bold uppercase tracking-wider text-navy">
-              Notre vision
-            </span>
-
-            <h2 className="mt-6 text-3xl font-extrabold leading-tight text-navy md:text-5xl">
-              Chaque enfant a un potentiel à révéler.
-            </h2>
-
-            <p className="mt-6 text-base leading-8 text-gray-600 md:text-lg">
-              Nous croyons que chaque enfant peut apprendre, créer,
-              entreprendre et construire progressivement son avenir.
-              Notre mission est de lui donner les connaissances,
-              les outils et la confiance nécessaires pour y parvenir.
+      <section id="concept" className="relative overflow-hidden bg-[#EAF1F4] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div aria-hidden="true" className="absolute -left-24 top-20 h-64 w-64 rounded-full border-[36px] border-white/70" />
+        <div className="relative mx-auto max-w-7xl">
+          <div className="grid items-end gap-6 lg:grid-cols-[1fr_0.7fr]">
+            <div>
+              <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">Ce qui nous anime</p>
+              <h2 className="mt-4 max-w-3xl text-3xl font-black leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
+                Chaque enfant a un potentiel <span className="text-ocean">à révéler.</span>
+              </h2>
+            </div>
+            <p className="max-w-xl text-sm leading-7 text-gray-700 sm:text-base sm:leading-8">
+              Nous croyons que chaque enfant peut apprendre, créer, entreprendre et construire progressivement son avenir.
+              Notre rôle est de lui donner des outils, des repères et la confiance pour essayer.
             </p>
           </div>
 
-          {/* Les quatre engagements */}
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-
-            <article className="rounded-3xl border border-green-100 bg-white p-7 shadow-sm">
-              <div className="text-4xl">🌱</div>
-              <h3 className="mt-5 text-xl font-bold text-navy">
-                Découvrir ses talents
-              </h3>
-              <p className="mt-3 leading-7 text-gray-600">
-                Apprendre à se connaître, identifier ses capacités
-                et développer progressivement sa confiance en soi.
-              </p>
-            </article>
-
-            <article className="rounded-3xl border border-amber-100 bg-white p-7 shadow-sm">
-              <div className="text-4xl">💡</div>
-              <h3 className="mt-5 text-xl font-bold text-navy">
-                Oser imaginer
-              </h3>
-              <p className="mt-3 leading-7 text-gray-600">
-                Cultiver la curiosité, développer sa créativité
-                et apprendre à transformer ses idées en solutions.
-              </p>
-            </article>
-
-            <article className="rounded-3xl border border-sky-100 bg-white p-7 shadow-sm">
-              <div className="text-4xl">🛠️</div>
-              <h3 className="mt-5 text-xl font-bold text-navy">
-                Apprendre en faisant
-              </h3>
-              <p className="mt-3 leading-7 text-gray-600">
-                Expérimenter, pratiquer, relever des défis
-                et comprendre que l'erreur fait partie de l'apprentissage.
-              </p>
-            </article>
-
-            <article className="rounded-3xl border border-purple-100 bg-white p-7 shadow-sm">
-              <div className="text-4xl">🤝</div>
-              <h3 className="mt-5 text-xl font-bold text-navy">
-                Grandir ensemble
-              </h3>
-              <p className="mt-3 leading-7 text-gray-600">
-                Développer l'entraide, le respect, la coopération
-                et le plaisir d'apprendre avec sa famille.
-              </p>
-            </article>
-
+          <div className="mt-10 grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
+            {values.map((value, index) => (
+              <article key={value.title} className="min-w-0 rounded-[1.5rem] border border-white bg-white/90 p-6 shadow-sm">
+                <div className={`flex h-14 w-14 items-center justify-center rounded-2xl text-3xl font-black text-navy ${value.color}`} aria-hidden="true">{value.icon}</div>
+                <p className="mt-6 text-[10px] font-black uppercase tracking-[0.18em] text-ocean">Engagement 0{index + 1}</p>
+                <h3 className="mt-2 text-lg font-black text-navy">{value.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-gray-600">{value.description}</p>
+              </article>
+            ))}
           </div>
 
-          {/* Message aux parents et aux enfants */}
-          <div className="mt-14 rounded-3xl bg-navy px-7 py-10 text-center text-white md:px-16 md:py-14">
-            <h3 className="text-2xl font-extrabold md:text-3xl">
-              Un enfant accompagné aujourd'hui,
-              un adulte mieux préparé demain.
-            </h3>
-
-            <p className="mx-auto mt-5 max-w-3xl leading-8 text-gray-200">
-              Aux enfants : osez découvrir, poser des questions,
-              essayer et croire en vos capacités.
-              Aux parents : accompagnez cette aventure,
-              encouragez les efforts et célébrez chaque progrès.
-            </p>
-
-            <p className="mt-7 font-bold text-orange">
-              Apprendre aujourd'hui. Entreprendre demain.
-            </p>
+          <div className="mt-10 flex flex-col gap-5 rounded-[1.8rem] bg-[#17345B] p-6 text-white sm:p-9 lg:flex-row lg:items-center lg:justify-between lg:p-11">
+            <div className="max-w-3xl">
+              <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-orange">Une conviction forte</p>
+              <h3 className="mt-3 text-2xl font-black leading-tight sm:text-3xl">L'avenir se construit un petit pas après l'autre.</h3>
+              <p className="mt-3 text-sm leading-7 text-blue-100 sm:text-base">
+                Aux enfants : osez découvrir, questionner et essayer. Aux parents : encouragez les efforts et célébrez chaque progrès.
+              </p>
+            </div>
+            <a href="#parents" className="inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-orange px-6 py-4 text-sm font-extrabold text-navy transition hover:bg-amber-300">
+              Avancer en famille <span aria-hidden="true">↗</span>
+            </a>
           </div>
-
         </div>
       </section>
-
 
       {/* Espace parents */}
-      <section id="parents" className="overflow-hidden bg-[#F7F9FC] px-4 py-16 sm:px-6 sm:py-20 lg:py-24">
-        <div className="mx-auto w-full max-w-7xl min-w-0">
-          {/* En-tête de section */}
-          <div className="mx-auto mb-10 w-full max-w-3xl text-center sm:mb-14">
-            <span className="inline-flex items-center rounded-full border border-orange/25 bg-orange/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-navy sm:text-sm">
-              Espace parents
-            </span>
-            <h2 className="mx-auto mt-5 max-w-2xl break-words text-3xl font-extrabold leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
-              Grandir et apprendre ensemble, en famille.
+      <section id="parents" className="relative overflow-hidden bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+            <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">La famille dans l'aventure</p>
+            <h2 className="mt-4 text-3xl font-black leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
+              Grandir et apprendre <span className="text-ocean">ensemble.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
               Family Academy accompagne les parents dans le développement des talents,
@@ -348,107 +247,78 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Présentation de l'espace familial */}
-          <div className="grid min-w-0 grid-cols-1 items-center gap-8 lg:gap-12 xl:grid-cols-[0.95fr_1.05fr]">
+          <div className="grid min-w-0 grid-cols-1 items-center gap-9 lg:grid-cols-2 lg:gap-14">
             <div className="relative mx-auto w-full min-w-0 max-w-2xl">
-              <div className="absolute -left-3 -top-3 h-20 w-20 rounded-tl-[2rem] border-l-4 border-t-4 border-orange/70 sm:-left-4 sm:-top-4 sm:h-24 sm:w-24" />
-              <div className="relative overflow-hidden rounded-2xl bg-white p-2 shadow-[0_18px_50px_rgba(23,52,91,0.12)] sm:rounded-3xl sm:p-3">
+              <div className="absolute -left-3 -top-3 h-20 w-20 rounded-tl-[2rem] border-l-4 border-t-4 border-orange sm:-left-4 sm:-top-4 sm:h-28 sm:w-28" />
+              <div className="relative overflow-hidden rounded-[1.8rem] border-[7px] border-white bg-white shadow-[0_20px_55px_rgba(23,52,91,0.14)] sm:rounded-[2.2rem] sm:border-[10px]">
                 <Image
                   src="/illustration-espace-parents.png"
                   alt="Une famille africaine partage un moment d'apprentissage autour d'un livre et d'une tablette"
                   width={1536}
                   height={1024}
-                  sizes="(max-width: 640px) 100vw, (max-width: 1280px) 90vw, 560px"
-                  className="aspect-[4/3] w-full rounded-xl object-cover sm:rounded-2xl"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="h-auto w-full object-contain"
                 />
               </div>
-              <div className="relative mx-3 -mt-5 rounded-xl border border-white bg-white px-4 py-3 shadow-lg sm:mx-6 sm:px-5 sm:py-4">
-                <p className="text-sm font-bold text-navy sm:text-base">
-                  Une aventure éducative à vivre ensemble
-                </p>
-                <p className="mt-1 text-xs leading-5 text-gray-600 sm:text-sm">
-                  Chaque enfant avance à son rythme, avec le soutien de sa famille.
-                </p>
+              <div className="relative mx-4 -mt-5 rounded-2xl bg-orange px-5 py-4 text-navy shadow-lg sm:mx-8">
+                <p className="text-[10px] font-black uppercase tracking-[0.16em]">Ensemble, chaque jour</p>
+                <p className="mt-1 text-sm font-black sm:text-base">Une aventure éducative à vivre en famille.</p>
               </div>
             </div>
 
             <div className="min-w-0">
-              <div className="mb-6 max-w-2xl">
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-ocean sm:text-sm">
-                  La famille au cœur du parcours
-                </p>
-                <h3 className="mt-3 break-words text-2xl font-extrabold leading-tight text-navy sm:text-3xl">
-                  Un espace conçu pour accompagner chaque enfant.
-                </h3>
-                <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
-                  Un environnement pensé pour aider les parents à suivre les apprentissages,
-                  encourager les initiatives et valoriser les progrès au quotidien.
-                </p>
-              </div>
+              <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-ocean">Un espace pensé pour vous</p>
+              <h3 className="mt-3 max-w-xl text-2xl font-black leading-tight text-navy sm:text-3xl">
+                Chaque enfant avance à son rythme. Vous avancez avec lui.
+              </h3>
+              <p className="mt-4 text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
+                Un environnement pour suivre les apprentissages, encourager les initiatives et valoriser les progrès au quotidien.
+              </p>
 
-              <div className="grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
-                <article className="min-w-0 rounded-2xl border border-sky-100 bg-white p-5 shadow-[0_6px_22px_rgba(23,52,91,0.05)] transition-shadow hover:shadow-md">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-50 text-2xl" aria-hidden="true">🏡</div>
-                  <h4 className="mt-4 text-base font-bold text-navy">Espace familial</h4>
-                  <p className="mt-2 break-words text-sm leading-6 text-gray-600">
-                    Un espace commun pour organiser et accompagner les apprentissages de la famille.
-                  </p>
+              <div className="mt-7 grid min-w-0 grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+                <article className="min-w-0 rounded-2xl border border-sky-100 bg-white p-5 shadow-sm">
+                  <span className="text-2xl" aria-hidden="true">🏡</span>
+                  <h4 className="mt-3 font-black text-navy">Espace familial</h4>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">Organiser et accompagner les apprentissages de la famille.</p>
                 </article>
-
-                <article className="min-w-0 rounded-2xl border border-purple-100 bg-white p-5 shadow-[0_6px_22px_rgba(23,52,91,0.05)] transition-shadow hover:shadow-md">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-purple-50 text-2xl" aria-hidden="true">👨‍👩‍👧‍👦</div>
-                  <h4 className="mt-4 text-base font-bold text-navy">Profils des enfants</h4>
-                  <p className="mt-2 break-words text-sm leading-6 text-gray-600">
-                    Un profil individuel adapté à chaque enfant, à son âge et à son parcours.
-                  </p>
+                <article className="min-w-0 rounded-2xl border border-purple-100 bg-white p-5 shadow-sm">
+                  <span className="text-2xl" aria-hidden="true">👨‍👩‍👧‍👦</span>
+                  <h4 className="mt-3 font-black text-navy">Profils des enfants</h4>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">Un parcours adapté à l'âge et au rythme de chaque enfant.</p>
                 </article>
-
-                <article className="min-w-0 rounded-2xl border border-green-100 bg-white p-5 shadow-[0_6px_22px_rgba(23,52,91,0.05)] transition-shadow hover:shadow-md">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-green-50 text-2xl" aria-hidden="true">📈</div>
-                  <h4 className="mt-4 text-base font-bold text-navy">Suivi des progrès</h4>
-                  <p className="mt-2 break-words text-sm leading-6 text-gray-600">
-                    Visualiser les apprentissages, les activités réalisées et les progrès accomplis.
-                  </p>
+                <article className="min-w-0 rounded-2xl border border-green-100 bg-white p-5 shadow-sm">
+                  <span className="text-2xl" aria-hidden="true">📈</span>
+                  <h4 className="mt-3 font-black text-navy">Suivi des progrès</h4>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">Visualiser les activités et les progrès accomplis.</p>
                 </article>
-
-                <article className="min-w-0 rounded-2xl border border-amber-100 bg-white p-5 shadow-[0_6px_22px_rgba(23,52,91,0.05)] transition-shadow hover:shadow-md">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-2xl" aria-hidden="true">🤝</div>
-                  <h4 className="mt-4 text-base font-bold text-navy">Accompagnement parental</h4>
-                  <p className="mt-2 break-words text-sm leading-6 text-gray-600">
-                    Des ressources et des conseils pour encourager les enfants tout au long de leur parcours.
-                  </p>
+                <article className="min-w-0 rounded-2xl border border-amber-100 bg-white p-5 shadow-sm">
+                  <span className="text-2xl" aria-hidden="true">🤝</span>
+                  <h4 className="mt-3 font-black text-navy">Accompagnement parental</h4>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">Des ressources pour encourager les enfants tout au long du parcours.</p>
                 </article>
               </div>
             </div>
-          </div>
-
-          {/* Signature de la section */}
-          <div className="mt-12 overflow-hidden rounded-2xl bg-navy px-5 py-8 text-center text-white sm:mt-16 sm:rounded-3xl sm:px-10 sm:py-11">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-sky sm:text-sm">
-              Grandir, apprendre, s'épanouir
-            </p>
-            <h3 className="mx-auto mt-3 max-w-3xl break-words text-xl font-extrabold leading-snug sm:text-2xl lg:text-3xl">
-              Chaque progrès mérite d'être célébré.
-            </h3>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-gray-200 sm:text-base sm:leading-8">
-              Parce que l'éducation est une aventure collective, Family Academy place la famille au cœur de l'apprentissage.
-            </p>
-            <p className="mt-5 font-bold text-orange">
-              Apprendre aujourd'hui. Entreprendre demain.
-            </p>
           </div>
         </div>
       </section>
 
       {/* Pied de page */}
-      <footer className="border-t border-gray-100 px-6 py-8">
-        <div className="mx-auto max-w-7xl text-center">
-          <p className="font-bold text-navy">
-            GÉNÉRATION ENTREPRENEURS – FAMILY ACADEMY
-          </p>
-          <p className="mt-2 text-sm text-gray-500">
-            Apprendre aujourd'hui. Entreprendre demain.
-          </p>
+      <footer className="bg-[#102845] px-4 py-10 text-white sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <Image
+              src="/logo-family-academy.png"
+              alt="Génération Entrepreneurs – Family Academy"
+              width={350}
+              height={100}
+              className="h-auto w-[190px] object-contain"
+            />
+            <p className="mt-3 text-sm text-blue-100">Apprendre aujourd'hui. Entreprendre demain.</p>
+          </div>
+          <div className="text-sm text-blue-100 sm:text-right">
+            <p className="font-bold text-white">Grandir. Créer. Entreprendre.</p>
+            <p className="mt-2">© Family Academy</p>
+          </div>
         </div>
       </footer>
     </main>

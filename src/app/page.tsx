@@ -6,6 +6,7 @@ import { motion, useReducedMotion } from "motion/react";
 const academies = [
   {
     number: "01",
+    symbol: "🪙",
     title: "L'Argent Intelligent",
     description: "Comprendre la valeur de l'argent, apprendre à épargner et faire des choix responsables.",
     image: "/academie-argent-intelligent.png",
@@ -15,6 +16,7 @@ const academies = [
   },
   {
     number: "02",
+    symbol: "💡",
     title: "Les Petits Entrepreneurs",
     description: "Imaginer des idées, résoudre des problèmes et transformer ses envies en projets utiles.",
     image: "/academie-petits-entrepreneurs.png",
@@ -24,6 +26,7 @@ const academies = [
   },
   {
     number: "03",
+    symbol: "🤖",
     title: "Le Numérique et l'IA",
     description: "Explorer les technologies, développer sa culture numérique et comprendre l'intelligence artificielle.",
     image: "/academie-numerique-ia.png",
@@ -33,6 +36,7 @@ const academies = [
   },
   {
     number: "04",
+    symbol: "⭐",
     title: "La Vie Réussie",
     description: "Renforcer la confiance, la discipline, la persévérance et le plaisir de grandir avec les autres.",
     image: "/academie-vie-reussie.png",
@@ -178,15 +182,31 @@ export default function Home() {
             {academies.map((academy) => (
               <motion.article key={academy.number} {...reveal} whileHover={reduceMotion ? undefined : { y: -9, rotate: academy.number === "02" ? 0.5 : -0.5, scale: 1.015 }} whileTap={reduceMotion ? undefined : { scale: 0.99 }} className={`academy-card group min-w-0 overflow-hidden rounded-[1.7rem] border-t-[5px] ${academy.accent} bg-white shadow-[0_10px_35px_rgba(23,52,91,0.07)] transition duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,52,91,0.13)]`}>
                 <div className="relative overflow-hidden bg-[#F1F4F7]">
-                  <Image
-                    src={academy.image}
-                    alt={academy.alt}
-                    width={400}
-                    height={270}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
-                    className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
-                  />
+                  <motion.div
+                    className="w-full"
+                    animate={reduceMotion ? undefined : { scale: [1, 1.025, 1], y: [0, -2, 0] }}
+                    transition={{ duration: 8 + Number(academy.number), repeat: Infinity, ease: "easeInOut", delay: Number(academy.number) * 0.35 }}
+                  >
+                    <Image
+                      src={academy.image}
+                      alt={academy.alt}
+                      width={400}
+                      height={270}
+                      sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
+                      className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                  </motion.div>
                   <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-[10px] font-black tracking-[0.16em] text-navy shadow-sm">{academy.number}</span>
+                  {!reduceMotion && (
+                    <motion.span
+                      aria-hidden="true"
+                      className="absolute right-4 top-4 flex h-12 w-12 items-center justify-center rounded-2xl border border-white/70 bg-white/95 text-2xl shadow-lg"
+                      animate={{ y: [0, -7, 0], rotate: [-5, 5, -5] }}
+                      transition={{ duration: 4.5 + Number(academy.number) * 0.4, repeat: Infinity, ease: "easeInOut", delay: Number(academy.number) * 0.25 }}
+                    >
+                      {academy.symbol}
+                    </motion.span>
+                  )}
                 </div>
                 <div className="flex h-full min-h-[230px] flex-col p-5 sm:p-6">
                   <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-ocean">{academy.tag}</p>

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { motion, useReducedMotion } from "motion/react";
+import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
 
 const academies = [
   {
@@ -75,9 +75,12 @@ const values = [
 
 export default function Home() {
   const reduceMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll();
+  const smoothProgress = useSpring(scrollYProgress, { stiffness: 90, damping: 24, mass: 0.25 });
   const reveal = reduceMotion ? { initial: false, whileInView: {}, viewport: { once: true } } : { initial: { opacity: 0, y: 28 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true, amount: 0.18 }, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } };
   return (
     <main className="min-h-screen overflow-hidden bg-[#FBFAF7] text-navy">
+      {!reduceMotion && <motion.div aria-hidden="true" className="fixed left-0 right-0 top-0 z-50 h-1 origin-left bg-orange" style={{ scaleX: smoothProgress }} />}
       {/* Navigation */}
       <header className="relative z-20 border-b border-white/10 bg-[#17345B] text-white">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
@@ -165,7 +168,7 @@ export default function Home() {
       {/* Académies */}
       <section id="academies" className="academies-motion relative bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-10 flex flex-col gap-5 md:mb-14 md:flex-row md:items-end md:justify-between">
+          <motion.div {...reveal} className="mb-10 flex flex-col gap-5 md:mb-14 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
               <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">Quatre univers, un même élan</p>
               <h2 className="mt-4 text-3xl font-black leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
@@ -176,7 +179,7 @@ export default function Home() {
               Des parcours ludiques et pratiques pour développer, dès aujourd'hui,
               les compétences qui aideront les enfants demain.
             </p>
-          </div>
+          </motion.div>
 
           <div className="grid min-w-0 grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {academies.map((academy) => (
@@ -226,7 +229,7 @@ export default function Home() {
       <section id="concept" className="vision-motion relative overflow-hidden bg-[#EAF1F4] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div aria-hidden="true" className="absolute -left-24 top-20 h-64 w-64 rounded-full border-[36px] border-white/70" />
         <div className="relative mx-auto max-w-7xl">
-          <div className="grid items-end gap-6 lg:grid-cols-[1fr_0.7fr]">
+          <motion.div {...reveal} className="grid items-end gap-6 lg:grid-cols-[1fr_0.7fr]">
             <div>
               <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">Ce qui nous anime</p>
               <h2 className="mt-4 max-w-3xl text-3xl font-black leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
@@ -237,7 +240,7 @@ export default function Home() {
               Nous croyons que chaque enfant peut apprendre, créer, entreprendre et construire progressivement son avenir.
               Notre rôle est de lui donner des outils, des repères et la confiance pour essayer.
             </p>
-          </div>
+          </motion.div>
 
           <div className="mt-10 grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
             {values.map((value, index) => (
@@ -268,7 +271,7 @@ export default function Home() {
       {/* Espace parents */}
       <section id="parents" className="parents-motion relative overflow-hidden bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
-          <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
+          <motion.div {...reveal} className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
             <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">La famille dans l'aventure</p>
             <h2 className="mt-4 text-3xl font-black leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
               Grandir et apprendre <span className="text-ocean">ensemble.</span>
@@ -277,7 +280,7 @@ export default function Home() {
               Family Academy accompagne les parents dans le développement des talents,
               des connaissances et de l'autonomie de leurs enfants.
             </p>
-          </div>
+          </motion.div>
 
           <div className="grid min-w-0 grid-cols-1 items-center gap-9 lg:grid-cols-2 lg:gap-14">
             <div className="parent-art relative mx-auto w-full min-w-0 max-w-2xl">

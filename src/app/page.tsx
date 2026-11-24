@@ -94,11 +94,11 @@ export default function Home() {
       </header>
 
       {/* Hero */}
-      <section className="relative isolate overflow-hidden bg-[#17345B] text-white">
+      <section className="hero-motion relative isolate overflow-hidden bg-[#17345B] text-white">
         <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border-[48px] border-white/5 sm:h-[28rem] sm:w-[28rem] sm:border-[64px]" />
         <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 -left-16 h-64 w-64 rounded-full bg-[#02769D]/30 blur-2xl" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 pb-14 pt-14 sm:px-6 sm:pb-20 sm:pt-20 lg:grid-cols-[0.95fr_1.05fr] lg:px-8 lg:py-24">
-          <div className="relative z-10">
+          <div className="hero-copy relative z-10">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-sky sm:text-xs">
               <span className="h-2 w-2 rounded-full bg-orange" />
               L'aventure commence ici
@@ -124,7 +124,7 @@ export default function Home() {
               <span><strong className="mr-2 text-orange">✳</strong>Grandir à son rythme</span>
             </div>
           </div>
-          <div className="relative mx-auto w-full max-w-2xl lg:ml-auto">
+          <div className="hero-art relative mx-auto w-full max-w-2xl lg:ml-auto">
             <div aria-hidden="true" className="absolute -right-3 -top-3 h-24 w-24 rounded-tr-[2.5rem] border-r-4 border-t-4 border-orange sm:-right-5 sm:-top-5 sm:h-32 sm:w-32" />
             <div className="relative overflow-hidden rounded-[2rem] border border-white/20 bg-white/10 p-2 shadow-2xl shadow-black/30 sm:rounded-[2.5rem] sm:p-3">
               <Image
@@ -147,7 +147,7 @@ export default function Home() {
       </section>
 
       {/* Académies */}
-      <section id="academies" className="relative bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section id="academies" className="academies-motion relative bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col gap-5 md:mb-14 md:flex-row md:items-end md:justify-between">
             <div className="max-w-2xl">
@@ -164,7 +164,7 @@ export default function Home() {
 
           <div className="grid min-w-0 grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {academies.map((academy) => (
-              <article key={academy.number} className={`group min-w-0 overflow-hidden rounded-[1.7rem] border-t-[5px] ${academy.accent} bg-white shadow-[0_10px_35px_rgba(23,52,91,0.07)] transition duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,52,91,0.13)]`}>
+              <article key={academy.number} className={`academy-card group min-w-0 overflow-hidden rounded-[1.7rem] border-t-[5px] ${academy.accent} bg-white shadow-[0_10px_35px_rgba(23,52,91,0.07)] transition duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(23,52,91,0.13)]`}>
                 <div className="relative overflow-hidden bg-[#F1F4F7]">
                   <Image
                     src={academy.image}
@@ -191,7 +191,7 @@ export default function Home() {
       </section>
 
       {/* Notre vision */}
-      <section id="concept" className="relative overflow-hidden bg-[#EAF1F4] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section id="concept" className="vision-motion relative overflow-hidden bg-[#EAF1F4] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div aria-hidden="true" className="absolute -left-24 top-20 h-64 w-64 rounded-full border-[36px] border-white/70" />
         <div className="relative mx-auto max-w-7xl">
           <div className="grid items-end gap-6 lg:grid-cols-[1fr_0.7fr]">
@@ -209,7 +209,7 @@ export default function Home() {
 
           <div className="mt-10 grid min-w-0 grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
             {values.map((value, index) => (
-              <article key={value.title} className="min-w-0 rounded-[1.5rem] border border-white bg-white/90 p-6 shadow-sm">
+              <article key={value.title} className="vision-card min-w-0 rounded-[1.5rem] border border-white bg-white/90 p-6 shadow-sm">
                 <div className={`flex h-14 w-14 items-center justify-center rounded-2xl text-3xl font-black text-navy ${value.color}`} aria-hidden="true">{value.icon}</div>
                 <p className="mt-6 text-[10px] font-black uppercase tracking-[0.18em] text-ocean">Engagement 0{index + 1}</p>
                 <h3 className="mt-2 text-lg font-black text-navy">{value.title}</h3>
@@ -234,7 +234,7 @@ export default function Home() {
       </section>
 
       {/* Espace parents */}
-      <section id="parents" className="relative overflow-hidden bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <section id="parents" className="parents-motion relative overflow-hidden bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
             <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">La famille dans l'aventure</p>
@@ -248,7 +248,7 @@ export default function Home() {
           </div>
 
           <div className="grid min-w-0 grid-cols-1 items-center gap-9 lg:grid-cols-2 lg:gap-14">
-            <div className="relative mx-auto w-full min-w-0 max-w-2xl">
+            <div className="parent-art relative mx-auto w-full min-w-0 max-w-2xl">
               <div className="absolute -left-3 -top-3 h-20 w-20 rounded-tl-[2rem] border-l-4 border-t-4 border-orange sm:-left-4 sm:-top-4 sm:h-28 sm:w-28" />
               <div className="relative overflow-hidden rounded-[1.8rem] border-[7px] border-white bg-white shadow-[0_20px_55px_rgba(23,52,91,0.14)] sm:rounded-[2.2rem] sm:border-[10px]">
                 <Image

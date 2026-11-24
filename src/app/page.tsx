@@ -130,6 +130,13 @@ export default function Home() {
             </div>
           </motion.div>
           <motion.div className="hero-art relative mx-auto w-full max-w-2xl lg:ml-auto" initial={reduceMotion ? false : { opacity: 0, scale: 0.94, y: 18 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}>
+            {!reduceMotion && (
+              <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-10">
+                <motion.div className="hero-orbit-chip absolute -left-2 top-[12%] flex h-14 w-14 items-center justify-center rounded-2xl border border-white/60 bg-white text-3xl shadow-xl sm:-left-5 sm:h-[4.5rem] sm:w-[4.5rem]" animate={{ y: [0, -13, 0], rotate: [-7, 4, -7] }} transition={{ duration: 5.2, repeat: Infinity, ease: "easeInOut" }}>🪙</motion.div>
+                <motion.div className="hero-orbit-chip absolute right-[5%] -top-5 flex h-14 w-14 items-center justify-center rounded-2xl border border-white/50 bg-[#FFF1D8] text-3xl shadow-xl sm:right-[8%] sm:h-[4.5rem] sm:w-[4.5rem]" animate={{ y: [0, 12, 0], rotate: [6, -5, 6] }} transition={{ duration: 6.1, repeat: Infinity, ease: "easeInOut", delay: 0.4 }}>💡</motion.div>
+                <motion.div className="hero-orbit-chip absolute -right-1 bottom-[17%] flex h-14 w-14 items-center justify-center rounded-2xl border border-white/50 bg-[#E5F6EF] text-3xl shadow-xl sm:-right-4 sm:h-[4.5rem] sm:w-[4.5rem]" animate={{ y: [0, -10, 0], rotate: [-5, 7, -5] }} transition={{ duration: 5.7, repeat: Infinity, ease: "easeInOut", delay: 0.8 }}>🌱</motion.div>
+              </div>
+            )}
             <div aria-hidden="true" className="absolute -right-3 -top-3 h-24 w-24 rounded-tr-[2.5rem] border-r-4 border-t-4 border-orange sm:-right-5 sm:-top-5 sm:h-32 sm:w-32" />
             <div className="relative overflow-hidden rounded-[2rem] border border-white/20 bg-white/10 p-2 shadow-2xl shadow-black/30 sm:rounded-[2.5rem] sm:p-3">
               <Image

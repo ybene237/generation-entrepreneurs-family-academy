@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useState } from "react";
 import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
 
 const academies = [
@@ -74,6 +75,7 @@ const values = [
 ];
 
 export default function Home() {
+  const [menuOpen, setMenuOpen] = useState(false);
   const reduceMotion = useReducedMotion();
   const { scrollYProgress } = useScroll();
   const smoothProgress = useSpring(scrollYProgress, { stiffness: 90, damping: 24, mass: 0.25 });
@@ -83,15 +85,16 @@ export default function Home() {
       {!reduceMotion && <motion.div aria-hidden="true" className="fixed left-0 right-0 top-0 z-50 h-1 origin-left bg-orange" style={{ scaleX: smoothProgress }} />}
       {/* Navigation */}
       <header className="relative z-20 border-b border-white/10 bg-[#17345B] text-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
-          <a href="/" aria-label="Accueil Family Academy" className="shrink-0">
+        <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6 sm:py-4 lg:px-8">
+          <a href="/" aria-label="Accueil Family Academy" className="min-w-0 shrink">
             <Image
               src="/logo-family-academy.png"
               alt="Génération Entrepreneurs – Family Academy"
               width={420}
               height={120}
               priority
-              className="h-auto w-[170px] object-contain sm:w-[205px]"
+              sizes="(max-width: 640px) 112px, 205px"
+              className="h-auto w-[112px] object-contain min-[380px]:w-[135px] sm:w-[205px]"
             />
           </a>
           <nav className="hidden items-center gap-7 text-sm font-semibold text-white/85 lg:flex">
@@ -99,10 +102,31 @@ export default function Home() {
             <a className="transition hover:text-orange" href="#concept">Notre vision</a>
             <a className="transition hover:text-orange" href="#parents">Espace parents</a>
           </nav>
-          <a href="#parents" className="shrink-0 rounded-full bg-orange px-4 py-2.5 text-xs font-extrabold text-navy shadow-lg shadow-black/10 transition hover:-translate-y-0.5 hover:bg-amber-300 sm:px-5 sm:text-sm">
-            Espace parents <span aria-hidden="true">↗</span>
-          </a>
+          <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3">
+            <a href="#parents" className="inline-flex min-h-10 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-orange px-3 py-2 text-[11px] font-extrabold text-navy shadow-lg shadow-black/10 transition hover:-translate-y-0.5 hover:bg-amber-300 min-[380px]:px-4 min-[380px]:text-xs sm:px-5 sm:text-sm">
+              Espace parents <span aria-hidden="true">↗</span>
+            </a>
+            <button
+              type="button"
+              aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-navigation"
+              onClick={() => setMenuOpen((open) => !open)}
+              className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/30 text-white transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange lg:hidden"
+            >
+              <span className="text-xl leading-none" aria-hidden="true">{menuOpen ? "×" : "☰"}</span>
+            </button>
+          </div>
         </div>
+        {menuOpen && (
+          <nav id="mobile-navigation" aria-label="Navigation mobile" className="border-t border-white/15 bg-[#17345B] px-4 py-3 shadow-xl lg:hidden">
+            <div className="mx-auto flex max-w-7xl flex-col gap-1">
+              <a onClick={() => setMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-bold text-white transition hover:bg-white/10" href="#academies">Nos académies</a>
+              <a onClick={() => setMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-bold text-white transition hover:bg-white/10" href="#concept">Notre vision</a>
+              <a onClick={() => setMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-bold text-white transition hover:bg-white/10" href="#parents">Espace parents</a>
+            </div>
+          </nav>
+        )}
       </header>
 
       {/* Hero */}

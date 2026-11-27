@@ -2,8 +2,8 @@
 **GÉNÉRATION ENTREPRENEURS – Family Academy**  
 *Apprendre aujourd'hui. Entreprendre demain.*
 
-- **Version :** 1.0 – proposition détaillée pour validation pédagogique
-- **Statut :** les quatre académies, le socle transversal et les 45 codes existants sont conservés. Ce document détaille leur mise en œuvre ; il ne constitue pas encore une validation définitive de tous les indicateurs.
+- ***Version :** 1.0 – référentiel validé le 27 novembre 2026
+- **Statut :** référentiel détaillé validé par le fondateur le 27 novembre 2026. Les quatre académies, le socle transversal, les 45 compétences, leurs indicateurs par âge, les étapes de développement et l'échelle descriptive sont adoptés comme cadre pédagogique de référence. Les ajustements futurs feront l'objet de versions documentées.
 - **Document complémentaire :** `docs/REFERENTIEL-COMPETENCES.md`
 - **Cadre associé :** `docs/PEDAGOGIE.md`
 
@@ -856,9 +856,9 @@ Aucun enfant ne doit être bloqué dans une tranche d'âge ou un niveau généra
 
 ---
 
-## 13. Décisions pédagogiques à confirmer avant la version de référence
+## 13. Points de mise en œuvre à préciser
 
-Les points suivants nécessitent une validation explicite du fondateur et ne sont pas considérés comme définitivement adoptés par le présent document :
+La validation du présent référentiel est acquise. Les éléments ci-dessous sont des sujets de précision opérationnelle pour les prochaines étapes ; ils ne suspendent pas son adoption comme cadre pédagogique de référence :
 
 1. La formulation finale des 45 compétences et des indicateurs proposés.
 2. L'échelle descriptive d'observation et son vocabulaire destiné aux parents.
@@ -871,7 +871,7 @@ Les points suivants nécessitent une validation explicite du fondateur et ne son
 
 ## 14. Prochaines étapes de travail
 
-Après validation du référentiel détaillé :
+À la suite de la validation du référentiel détaillé :
 
 1. établir une matrice de progression des 45 compétences selon les cinq étapes de développement ;
 2. préciser les prérequis et les liens entre compétences ;

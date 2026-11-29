@@ -1,7 +1,7 @@
 # Parcours fonctionnel — Abonnement familial
 ## GÉNÉRATION ENTREPRENEURS – Family Academy
 
-- **Version :** 1.1 — 29 novembre 2026
+- **Version :** 1.2 — 29 novembre 2026
 - **Statut :** parcours révisé selon la décision du fondateur
 - **Branche :** `feature/espace-parents`
 - **Documents liés :** `docs/CAHIER-DES-CHARGES-FONCTIONNEL-TECHNIQUE.md`, `docs/CYCLE-VIE-BENEFICIAIRES-ACCES.md`
@@ -41,7 +41,7 @@ Décisions déjà retenues :
 11. Invitation facultative du second parent, immédiatement ou ultérieurement.
 12. Activation/confirmation des droits et accès au tableau de bord familial.
 
-Avant la création du compte, la commande préparatoire ne contient que les choix commerciaux nécessaires : formule, périodicité, nombre d'enfants et montant calculé. Aucun espace familial, profil enfant ou donnée personnelle d'enfant n'est créé à ce stade. Cette préparation est conservée temporairement avec une durée d'expiration définie et peut être reprise pendant cette durée.
+Avant la création du compte, la commande préparatoire ne contient que les choix commerciaux nécessaires : formule, périodicité, nombre d'enfants et montant calculé. Aucun espace familial, profil enfant ou donnée personnelle d'enfant n'est créé à ce stade. Cette préparation est conservée pendant **7 jours** à compter de sa création. À l'expiration, la commande préparatoire sans compte est automatiquement supprimée et ne peut plus être reprise.
 
 Le compte parent est créé et son moyen de contact vérifié avant l'initialisation du paiement. Si le paiement échoue ou reste en attente, le compte parent peut exister sans abonnement actif ; aucune donnée enfant n'est exigée pour retenter le paiement. Après confirmation du paiement, le parent termine la configuration familiale.
 
@@ -99,7 +99,7 @@ Afficher avant toute création de paiement :
 - modalités de renouvellement et de résiliation ;
 - conditions essentielles en cas d'échec, d'expiration ou de remboursement.
 
-Le visiteur peut modifier ses choix. La commande préparatoire est temporaire, identifiée par une référence non devinable et expire après une durée à définir. Elle ne crée ni compte parent, ni espace familial, ni profil enfant.
+Le visiteur peut modifier ses choix. La commande préparatoire est temporaire, identifiée par une référence non devinable et expire après **7 jours**. Elle ne crée ni compte parent, ni espace familial, ni profil enfant.
 
 ### Écran 6 — Créer et vérifier le compte parent
 
@@ -162,7 +162,7 @@ Règles impératives :
 **Paiement refusé, annulé ou expiré :**
 - expliquer que l'abonnement n'est pas activé ;
 - permettre une nouvelle tentative ou le choix d'un autre moyen ;
-- conserver temporairement la commande préparatoire et le compte parent ;
+- conserver la commande liée à l'échec de paiement pendant **30 jours** afin de permettre une reprise ; le compte parent, qui est un compte réel, suit séparément la politique d'inactivité décrite à la section 6 ;
 - ne pas créer de débit ou d'activation en double.
 
 ### Écran 10 — Créer l'espace familial
@@ -212,7 +212,7 @@ Règles :
 
 États proposés :
 - **Commande préparatoire :** choix commerciaux temporaires enregistrés sans compte, espace familial ni profil enfant.
-- **Compte créé / paiement non finalisé :** compte parent vérifié, mais aucun droit premium actif ; la commande peut être reprise selon sa durée de validité.
+- **Compte créé / paiement non finalisé :** compte parent vérifié, mais aucun droit premium actif ; la commande liée à l'échec de paiement peut être reprise pendant **30 jours**.
 - **Configuration familiale :** paiement confirmé ; espace familial et profils enfants en cours de création.
 - **Paiement en attente :** demande transmise au prestataire, résultat non confirmé.
 - **Actif :** paiement confirmé et période de droits commencée.
@@ -246,10 +246,32 @@ Le statut de l'abonnement et celui de chaque paiement sont deux informations dis
 16. L'expiration d'un abonnement ne supprime pas automatiquement les données pédagogiques.
 17. Les notifications de paiement sont adressées au parent, jamais à l'enfant.
 
-## 6. Cas d'erreur et scénarios à tester
+## 6. Conservation, expiration et désactivation des comptes parents
+
+La politique validée pour le parcours de souscription est la suivante :
+
+| Donnée / situation | Durée ou règle | Traitement à l'échéance |
+|---|---|---|
+| Commande préparatoire sans compte parent | **7 jours** à compter de sa création | Suppression automatique de la commande temporaire et des données de préparation associées, sous réserve des traces soumises à une obligation distincte. |
+| Commande après échec, refus, annulation ou expiration du paiement | **30 jours** | Suppression des éléments temporaires permettant la reprise. Le compte parent n'est pas supprimé par ce traitement. |
+| Compte parent sans abonnement actif | **12 mois d'inactivité** | Information préalable du parent, puis désactivation si aucune reconnexion ou action de maintien n'intervient selon le préavis communiqué. |
+| Paiement en attente ou au statut incertain | Jusqu'à résolution et réconciliation | Exclusion du nettoyage automatique tant que le statut n'est pas résolu. |
+| Abonnement payé, espace familial et données pédagogiques | Règles propres aux données et obligations applicables | Exclus du nettoyage des commandes temporaires ; aucune suppression automatique des données pédagogiques à la seule expiration de l'abonnement. |
+
+**Précisions de mise en œuvre :**
+- Le délai de 30 jours concerne les éléments temporaires de reprise ; il ne justifie pas la suppression de factures, justificatifs ou traces financières qui doivent être conservés séparément.
+- Le compte parent créé avant paiement est un compte utilisateur réel. Il est distinct de la commande préparatoire anonyme.
+- La désactivation après 12 mois concerne l'inactivité du compte parent sans abonnement actif. Elle doit être précédée d'une information sur les moyens de contact disponibles. Le délai de préavis, les critères précis d'activité et les modalités de réactivation seront définis avant développement.
+- La désactivation n'équivaut pas à une suppression des données. Les règles de suppression, d'export et de conservation des données familiales et pédagogiques restent distinctes.
+- Les traitements automatiques doivent être exécutés côté serveur, journalisés et idempotents. Ils ne doivent jamais supprimer un abonnement payé, une famille active, un profil enfant, ni une transaction dont le statut n'est pas résolu.
+- Ces durées sont des décisions produit validées pour ce parcours ; elles ne constituent pas une affirmation sur les durées légalement obligatoires, qui devront être vérifiées avant mise en production.
+
+## 7. Cas d'erreur et scénarios à tester
 
 - Le visiteur ferme l'application pendant la préparation de commande avant création de compte.
-- La commande préparatoire expire avant que le parent ne crée son compte.
+- La commande préparatoire expire après 7 jours avant que le parent ne crée son compte.
+- Une commande après échec de paiement atteint 30 jours sans reprise et ses éléments temporaires sont nettoyés.
+- Un compte parent sans abonnement atteint 12 mois d'inactivité : information préalable, puis désactivation selon le préavis défini.
 - Le parent possède déjà un compte et se connecte pour reprendre sa commande.
 - Le parent crée son compte mais n'initie pas le paiement.
 - Le paiement échoue : aucun espace familial ni profil enfant ne doit être créé.
@@ -270,7 +292,7 @@ Le statut de l'abonnement et celui de chaque paiement sont deux informations dis
 
 Chaque scénario doit être testé côté serveur, en base et sur l'interface, notamment pour prévenir les doubles débits, les activations indues et les pertes de données.
 
-## 7. Notifications prévues
+## 8. Notifications prévues
 
 Au parent :
 - vérification du compte ;
@@ -286,7 +308,7 @@ Au parent :
 
 Le contenu des notifications doit rester discret et ne pas inclure de données pédagogiques sensibles.
 
-## 8. Points à arbitrer avant développement du paiement
+## 9. Points à arbitrer avant développement du paiement
 
 1. Grille tarifaire Essentiel et Famille Plus, mensuelle et annuelle.
 2. Supplément par enfant additionnel et règle de facturation en cours de période.
@@ -296,7 +318,7 @@ Le contenu des notifications doit rester discret et ne pas inclure de données p
 6. Politique de remboursement et traitement des remboursements partiels.
 7. Règles de changement de formule en cours de période.
 8. Règles de retrait ou d'ajout d'un enfant pendant une période déjà payée.
-9. Notifications et canaux disponibles (courriel, SMS, notification dans l'application).
+9. Notifications et canaux disponibles (courriel, SMS, notification dans l'application), notamment l'information préalable à la désactivation d'un compte parent inactif.
 
 Aucun tarif, frais, délai fournisseur ou mécanisme de paiement récurrent n'est inventé dans ce document. Ces points devront être validés avant de choisir et d'intégrer le prestataire.
 

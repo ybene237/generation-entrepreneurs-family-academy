@@ -144,6 +144,8 @@ Les fiches de leçons détaillées seront produites dans un chantier éditorial 
 ## 5. Offre familiale
 
 ### 5.1 Unité commerciale
+
+**Décision fonctionnelle validée :** un seul parent peut créer et administrer l'espace familial. L'ajout du second parent est une option, jamais une condition préalable à la création du foyer, à l'ajout des enfants, à la souscription ou au paiement. L'invitation peut être envoyée pendant le parcours initial ou depuis les paramètres de l'espace familial à tout moment ultérieur.
 L'unité commerciale est la **famille**. Un espace familial peut réunir deux comptes parentaux et plusieurs profils enfants.
 
 ### 5.2 Modèle d'abonnement retenu
@@ -203,8 +205,8 @@ Priorités retenues :
 Le renouvellement peut être automatique ou manuel au choix de la famille. Le renouvellement automatique ne pourra être proposé que si le prestataire et le moyen de paiement le permettent effectivement. Les prestataires, frais, mécanismes de récurrence et modalités de remboursement restent à sélectionner et à contractualiser.
 
 ### 5.8 Règles commerciales et continuité des données
-- Le parent ou responsable légal crée l'espace familial.
-- Il peut inviter un second parent.
+- Le parent ou responsable légal crée l'espace familial ; un seul compte parent suffit pour ouvrir et gérer le foyer.
+- L'ajout d'un second parent est entièrement facultatif. Le parent administrateur peut l'inviter lors de l'inscription ou ultérieurement, selon les droits et modalités définis ; l'absence d'un second parent ne bloque aucune étape de l'inscription, de l'abonnement ou de l'utilisation.
 - Chaque enfant possède un profil pédagogique distinct.
 - L'expiration ou le non-renouvellement suspend les droits premium selon les conditions annoncées.
 - Les données pédagogiques ne doivent pas être supprimées automatiquement à l'expiration d'un abonnement ; une politique de conservation, d'export et de suppression doit être définie.
@@ -253,7 +255,7 @@ Peut consulter les pages publiques, la présentation des académies, les informa
 ### 7.2 Parent / responsable légal
 Peut :
 - créer et gérer l'espace familial ;
-- inviter ou retirer le second parent selon les règles définies ;
+- inviter éventuellement un second parent, dès l'inscription ou plus tard, et gérer son accès selon les règles définies ;
 - créer et gérer les profils enfants ;
 - gérer les autorisations parentales ;
 - choisir une formule et gérer l'abonnement ;
@@ -307,14 +309,14 @@ Le contrôle d'accès doit être appliqué côté serveur et en base de données
 - Inscription parentale et connexion sécurisée.
 - Vérification de l'adresse électronique et/ou du téléphone selon le dispositif retenu.
 - Récupération et changement de mot de passe.
-- Invitation du second parent.
+- Invitation facultative du second parent, possible pendant l'inscription ou ultérieurement.
 - Gestion des sessions et déconnexion des appareils.
 - Protection contre les tentatives abusives.
 - Gestion des consentements et autorisations parentales.
 
 ### 8.3 Espace familial
 - Un foyer logique par espace familial.
-- Un ou deux comptes parentaux associés.
+- Un compte parent obligatoire au minimum ; un second compte parental peut être associé facultativement, pendant l'inscription ou ultérieurement.
 - Plusieurs profils enfants.
 - Paramètres et préférences communs.
 - Vue synthétique de la progression familiale.
@@ -441,7 +443,7 @@ Le contrôle d'accès doit être appliqué côté serveur et en base de données
 2. Il explore les quatre académies et les contenus gratuits.
 3. Il crée un compte parent.
 4. Il crée son espace familial.
-5. Il peut inviter le second parent.
+5. Il peut, s'il le souhaite, inviter un second parent maintenant ou le faire ultérieurement. Cette étape peut être ignorée sans conséquence sur la suite du parcours.
 6. Il crée le profil du premier enfant.
 7. Il ajoute éventuellement d'autres enfants.
 8. Il choisit Essentiel ou Famille Plus, mensuel ou annuel.

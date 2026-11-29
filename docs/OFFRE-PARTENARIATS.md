@@ -2,8 +2,8 @@
 ## Cadre de commercialisation et de déploiement
 
 - **Projet :** GÉNÉRATION ENTREPRENEURS – Family Academy
-- **Version :** 1.0 — 29 novembre 2026
-- **Statut :** proposition structurée à examiner et valider
+- **Version :** 1.1 — 29 novembre 2026
+- **Statut :** structure des offres et niveaux de service validés ; tarification à construire
 - **Branche :** `feature/espace-parents`
 
 ---
@@ -303,15 +303,15 @@ L'espace est commun dans son architecture, mais les tableaux de bord, données e
 
 ## 8. Cadre de service et niveaux d'accompagnement
 
-Les niveaux de service doivent être définis dans chaque convention. À ce stade, le socle proposé comprend :
+**Décision validée : les trois niveaux ci-dessous constituent la structure officielle de service des partenariats Family Academy.** Leur application concrète et leur prix seront précisés dans chaque proposition et convention.
 
-| Niveau | Contenu indicatif |
+| Niveau | Prestations incluses |
 |---|---|
-| Standard | Mise à disposition des accès, documentation de démarrage, support technique selon modalités contractuelles, tableau de bord et rapport de clôture. |
-| Accompagné | Services Standard, réunion de lancement, orientation des responsables, points de suivi programmés et rapport intermédiaire. |
-| Renforcé / sur mesure | Services Accompagné, coordination plus fréquente, adaptation opérationnelle convenue, ateliers ou restitutions spécifiques et reporting personnalisé. |
+| **Standard** | Mise à disposition des accès convenus, documentation de démarrage, support technique selon les modalités contractuelles, tableau de bord partenaire et rapport de clôture. |
+| **Accompagné** | Toutes les prestations Standard, réunion de lancement, orientation des responsables désignés, points de suivi programmés et rapport intermédiaire. |
+| **Renforcé / sur mesure** | Toutes les prestations Accompagné, coordination plus fréquente, adaptation opérationnelle convenue, ateliers ou restitutions spécifiques et reporting personnalisé. |
 
-Ces niveaux sont une proposition de structuration commerciale ; leur contenu, leur disponibilité et leur tarification restent à valider. Ils ne comprennent pas automatiquement un accompagnement individuel de chaque enfant par un coach ou un éducateur Family Academy.
+**Limites communes :** aucun niveau ne comprend automatiquement un accompagnement individuel de chaque enfant par un coach ou un éducateur Family Academy. Toute prestation supplémentaire doit être décrite, planifiée et chiffrée séparément.
 
 ---
 
@@ -319,23 +319,42 @@ Ces niveaux sont une proposition de structuration commerciale ; leur contenu, le
 
 Aucun tarif n'est fixé dans cette version. La tarification devra être cohérente avec le coût de service, le nombre de bénéficiaires, la durée, le niveau d'accompagnement et les contraintes de déploiement.
 
-Variables à prendre en compte :
+### 9.1 Variables de tarification
+
 - nombre de familles, enfants, classes ou accès ;
 - durée de 6 ou 12 mois ;
-- offre choisie ;
+- offre choisie : École, Familles ou Impact ;
 - nombre de sites ou de localités ;
-- niveau de service Standard, Accompagné ou Renforcé ;
+- niveau de service : Standard, Accompagné ou Renforcé ;
 - besoin de formation, coordination ou reporting spécifique ;
 - coûts de paiement, support, hébergement et contenus ;
 - éventuelle contribution des familles ;
 - taxes et coûts contractuels applicables.
 
+### 9.2 Structure recommandée d'un devis
+
 Le devis devra distinguer :
-1. les accès ou licences ;
-2. les frais éventuels de mise en place ;
-3. l'accompagnement et la formation ;
-4. les services spécifiques ou personnalisations ;
-5. les taxes et conditions de paiement.
+1. **Accès / licences** : volume d'accès et durée.
+2. **Mise en place** : cadrage, paramétrage et lancement.
+3. **Accompagnement** : formation, réunions et coordination selon le niveau.
+4. **Services spécifiques** : ateliers, déplacements, rapports ou personnalisations.
+5. **Taxes et conditions de paiement** : selon la réglementation et le contrat.
+
+### 9.3 Architecture de la future grille tarifaire
+
+La grille tarifaire sera construite sous forme de matrice, sans fixer de prix avant validation des coûts et hypothèses :
+
+| Offre | Unité de facturation à étudier | Durée | Niveaux de service |
+|---|---|---|---|
+| Programme École | Par élève / accès, avec éventuels frais par établissement | 6 ou 12 mois | Standard, Accompagné, Renforcé |
+| Programme Familles | Par enfant / accès ou par famille, selon le modèle retenu | 6 ou 12 mois | Standard, Accompagné, Renforcé |
+| Programme Impact | Par bénéficiaire / accès et frais de gestion du programme, selon périmètre | 6 ou 12 mois | Standard, Accompagné, Renforcé |
+
+Les remises de volume, les frais de lancement et les coûts de services additionnels seront présentés séparément pour préserver la lisibilité du prix.
+
+### 9.4 Règle de construction des prix
+
+Le prix plancher doit couvrir les coûts directs et la quote-part des coûts opérationnels nécessaires à la prestation. Le prix commercial doit ensuite intégrer la marge cible, les risques de déploiement et les éventuelles contributions solidaires ou subventions. Une remise ne doit jamais rendre le programme structurellement déficitaire sans financement compensatoire explicite.
 
 ---
 
@@ -379,15 +398,16 @@ Pour rendre l'offre commercialisable, les supports suivants devront être prépa
 - Les programmes standards sont de 6 ou 12 mois, adaptables par convention.
 - Un espace de suivi dédié est prévu pour toutes les catégories de partenaires, avec des droits adaptés.
 - Les quatre académies constituent le socle pédagogique de l'offre.
+- **Les trois niveaux de service — Standard, Accompagné et Renforcé / sur mesure — sont validés comme structure officielle.**
 
 ### Points restant à valider
 - Les critères précis d'éligibilité et de sélection des bénéficiaires.
 - Les tailles minimales ou maximales de programme.
-- Le contenu exact des niveaux de service.
 - Les prix, remises éventuelles et conditions de paiement.
 - Les modalités de commission ou de rémunération éventuelle des écoles relais.
 - Les indicateurs officiels de résultats et d'impact.
 - Les règles détaillées d'accès aux données pour chaque rôle.
 - Le calendrier et les conditions de renouvellement.
+- Les coûts de référence et marges cibles nécessaires à la finalisation de la grille tarifaire.
 
 **Principe directeur :** Family Academy adapte le déploiement au partenaire, mais conserve un cadre pédagogique commun, la protection des enfants et la confidentialité des familles.

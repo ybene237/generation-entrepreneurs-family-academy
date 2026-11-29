@@ -2,7 +2,7 @@
 ## GÉNÉRATION ENTREPRENEURS – Family Academy
 *Apprendre aujourd'hui. Entreprendre demain.*
 
-- **Version :** 2.2 – intégration de la politique de conservation des commandes et comptes parents (29 novembre 2026)
+- **Version :** 2.3 – règles de préavis, d'inactivité et de réactivation des comptes parents (29 novembre 2026)
 - **Statut :** document de référence consolidé – à valider par le fondateur
 - **Branche de travail :** `feature/espace-parents`
 - **Périmètre :** plateforme web publique, espaces privés familiaux et pédagogiques, offres partenaires
@@ -626,12 +626,15 @@ Le parent choisit le renouvellement manuel ou automatique. L'option automatique 
 Les règles fonctionnelles validées sont les suivantes :
 - **Commande sans compte parent :** conservation pendant 7 jours à compter de sa création, puis suppression automatique des données temporaires de préparation.
 - **Commande après échec de paiement :** conservation pendant 30 jours pour permettre une reprise. Le compte parent créé avant le paiement est un compte réel distinct et n'est pas supprimé par le nettoyage de la commande.
-- **Compte parent sans abonnement actif :** désactivation après 12 mois d'inactivité, précédée d'une information adressée au parent sur les moyens de contact disponibles. Le préavis, les critères d'activité et les modalités de réactivation doivent être précisés avant développement.
+- **Compte parent sans abonnement actif :** désactivation après 12 mois d'inactivité. Envoyer une première information 30 jours avant l'échéance, puis un rappel 7 jours avant, par les canaux disponibles (courriel et/ou SMS).
+- **Activité reconnue :** connexion réussie, modification du profil ou des paramètres de sécurité, action volontaire dans l'espace familial, ou action de gestion des enfants ou des invitations. Les traitements automatiques en arrière-plan ne comptent pas comme activité.
+- **Interruption du préavis :** toute activité reconnue pendant la période de préavis interrompt la désactivation et actualise la date de dernière activité.
+- **Réactivation :** le parent se connecte avec ses identifiants et effectue une vérification d'identité si nécessaire. Le compte est réactivé ; les données conservées redeviennent accessibles selon les droits applicables. La réactivation du compte ne réactive pas un abonnement payant expiré.
 - **Paiement en attente ou incertain :** exclusion du nettoyage automatique tant que le statut n'a pas été vérifié et réconcilié.
 - **Données financières :** factures, justificatifs et traces de transaction soumis à une obligation de conservation sont gérés séparément ; le délai de 30 jours ne doit pas entraîner leur suppression.
 - **Données familiales et pédagogiques :** les nettoyages de commandes ne doivent pas supprimer les espaces familiaux payants ni les profils ou historiques pédagogiques. La désactivation d'un compte ne signifie pas la suppression des données.
 
-Le nettoyage est réalisé côté serveur par un traitement planifié, idempotent et journalisé. Il sélectionne explicitement les commandes temporaires arrivées à échéance et exclut les comptes actifs, abonnements payés, paiements non résolus et enregistrements soumis à conservation distincte. Des tests automatisés doivent couvrir les échéances, reprises, notifications préalables et exclusions.
+Le nettoyage et la gestion de l'inactivité sont réalisés côté serveur par des traitements planifiés, idempotents et journalisés. Le traitement des commandes sélectionne explicitement les commandes temporaires arrivées à échéance et exclut les comptes actifs, abonnements payés, paiements non résolus et enregistrements soumis à conservation distincte. Le traitement des comptes parents calcule l'inactivité à partir de la dernière activité reconnue, déclenche les notifications à J-30 et J-7, annule la désactivation si une activité reconnue intervient, puis désactive le compte à 12 mois si les conditions restent réunies. Prévoir un parcours de réactivation authentifié, avec vérification d'identité si nécessaire, sans réactivation automatique d'un abonnement expiré. Des tests automatisés doivent couvrir les échéances, reprises, notifications préalables, interruption du préavis, désactivation, réactivation et exclusions.
 
 Ces durées constituent la politique produit validée pour ce périmètre. Elles ne remplacent pas la vérification des obligations légales applicables.
 
@@ -807,6 +810,6 @@ Le présent cahier des charges doit être lu avec les documents suivants :
 
 ## 23. Historique et statut
 
-Cette version 2.2 consolide les décisions pédagogiques, fonctionnelles, commerciales et la politique de conservation des commandes et comptes parents validées au 29 novembre 2026. Elle constitue une base de référence à examiner et valider. Les éléments marqués comme propositions ou points à arbitrer ne deviennent des exigences définitives qu'après décision explicite.
+Cette version 2.3 consolide les décisions pédagogiques, fonctionnelles, commerciales, la politique de conservation des commandes ainsi que les règles de préavis, d'inactivité et de réactivation des comptes parents validées au 29 novembre 2026. Elle constitue une base de référence à examiner et valider. Les éléments marqués comme propositions ou points à arbitrer ne deviennent des exigences définitives qu'après décision explicite.
 
 **Règle de gouvernance :** toute modification structurante du positionnement, de l'offre, du référentiel ou des permissions doit être documentée, versionnée et répercutée dans les documents concernés. Le développement du site doit suivre les décisions validées, sans anticiper les arbitrages encore ouverts.

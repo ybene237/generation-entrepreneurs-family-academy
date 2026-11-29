@@ -1,8 +1,8 @@
 # Matrice des rôles et permissions — Espaces partenaires
 ## GÉNÉRATION ENTREPRENEURS – Family Academy
 
-- **Version :** 1.0 — 29 novembre 2026
-- **Statut :** proposition fonctionnelle à valider
+- **Version :** 1.1 — 29 novembre 2026
+- **Statut :** principes fonctionnels validés par le porteur du projet ; règles détaillées à spécifier
 - **Branche :** `feature/espace-parents`
 - **Document lié :** `docs/OFFRE-PARTENARIATS.md`
 
@@ -89,6 +89,8 @@ Légende :
 
 ### 4.1 Établissement scolaire — Programme École
 
+**Décision validée : suivi collectif et suivi individuel peuvent coexister, selon le contrat de l'établissement et les autorisations applicables.** Le suivi collectif constitue le niveau standard. Les observations individuelles ne sont activées que si elles sont prévues au contrat, nécessaires à la mission pédagogique et autorisées. Elles restent limitées aux élèves et groupes affectés à l'utilisateur habilité.
+
 **Administrateur d'établissement**
 - consulte les informations contractuelles de son établissement ;
 - crée ou gère les comptes des utilisateurs de son organisation ;
@@ -115,6 +117,8 @@ Légende :
 - ne consulte pas les profils ni les progrès des enfants des familles clientes directement.
 
 ### 4.2 Association / organisation — Programme Familles
+
+**Décision validée : données agrégées et listes nominatives peuvent coexister selon le programme et les autorisations.** Le tableau de bord standard privilégie les données agrégées. Une liste nominative n'est activée que lorsqu'elle est indispensable à la gestion du programme, avec finalité documentée, accès nominatif limité aux personnes habilitées, durée de validité définie et traçabilité des consultations et exports.
 
 **Administrateur partenaire**
 - gère les utilisateurs de son organisation ;
@@ -163,6 +167,8 @@ Les listes nominatives de bénéficiaires, si elles sont indispensables à la ge
 
 ## 6. Actions sensibles et règles de validation
 
+**Décision validée : la double approbation est réservée aux opérations présentant un risque élevé.** Les autres actions sensibles exigent une confirmation explicite, un contrôle des droits et une journalisation. La double approbation est notamment à prévoir, selon des seuils à définir, pour les exports nominatifs de grande ampleur, les opérations financières significatives, les changements de droits très privilégiés et les suppressions ou réaffectations ayant un impact important.
+
 Les actions suivantes nécessitent un contrôle renforcé :
 - création, modification ou révocation d'un administrateur ;
 - attribution ou retrait d'un accès bénéficiaire ;
@@ -177,7 +183,7 @@ Règles proposées :
 1. demander une confirmation explicite pour les actions à impact important ;
 2. vérifier le rôle, l'organisation, le programme et la finalité ;
 3. journaliser l'auteur, la date, l'objet, le motif et le résultat ;
-4. appliquer une double validation pour les opérations financières ou exports sensibles lorsque le volume ou le risque le justifie ;
+4. appliquer une double validation uniquement lorsque le niveau de risque est élevé, selon des seuils et critères documentés ;
 5. limiter dans le temps les accès de support exceptionnels ;
 6. notifier le responsable autorisé lorsqu'un droit sensible est accordé ou retiré.
 
@@ -190,7 +196,11 @@ Règles proposées :
 - Les rapports masquent ou regroupent les petits effectifs lorsque la publication pourrait permettre d'identifier un enfant.
 - Les modalités de consentement, d'information, de conservation, d'accès, de rectification et de suppression devront être formalisées dans la politique de confidentialité et les conventions.
 
-## 8. Règles techniques d'autorisation
+## 8. Organisation progressive de l'équipe interne
+
+**Décision validée : démarrer avec une organisation légère, puis faire évoluer les rôles progressivement.** Au lancement, une même personne peut cumuler plusieurs rôles compatibles, à condition que les permissions restent distinctes, attribuées explicitement et journalisées. Les responsabilités incompatibles — notamment initiation et validation d'une opération financière à risque élevé — doivent rester séparées. À mesure que l'équipe et le volume de partenaires grandissent, les rôles dédiés seront activés sans modifier les principes de permission.
+
+## 9. Règles techniques d'autorisation
 
 La sécurité ne doit pas reposer uniquement sur le masquage des menus dans l'interface.
 
@@ -207,7 +217,7 @@ La base de données devra appliquer des règles de séparation des données (par
 
 Les rôles ne doivent pas être codés en dur uniquement dans l'interface. Prévoir des permissions composables et vérifiables, avec tests automatisés couvrant les accès autorisés et les refus.
 
-## 9. Journalisation et contrôle
+## 10. Journalisation et contrôle
 
 Événements à journaliser au minimum :
 - connexion et échecs répétés ;
@@ -221,7 +231,7 @@ Les rôles ne doivent pas être codés en dur uniquement dans l'interface. Prév
 
 Les journaux sont protégés contre les modifications par les utilisateurs partenaires. Leur durée de conservation doit être définie dans la politique de sécurité et la réglementation applicable.
 
-## 10. Scénarios de contrôle à tester
+## 11. Scénarios de contrôle à tester
 
 1. Un administrateur d'une école ne peut pas consulter les classes d'une autre école.
 2. Un enseignant ne peut consulter que les groupes qui lui sont affectés.
@@ -236,13 +246,11 @@ Les journaux sont protégés contre les modifications par les utilisateurs parte
 11. Un enseignant ne peut pas modifier les résultats ou la progression enregistrés par l'enfant.
 12. Les tentatives d'accès par URL directe ou API à une ressource non autorisée sont refusées.
 
-## 11. Points à arbitrer avant conception détaillée
+## 12. Point restant à arbitrer avant conception détaillée
 
-- Faut-il autoriser une école cliente à consulter des observations pédagogiques individuelles, ou limiter la première version aux réalisations et indicateurs par groupe ?
-- Les associations doivent-elles gérer des listes nominatives de familles dans la plateforme, ou seulement des identifiants de bénéficiaires et des statistiques agrégées ?
-- Quels rôles internes Family Academy seront effectivement disponibles au lancement, compte tenu de la taille de l'équipe ?
-- Quelles actions sensibles nécessiteront une double validation dès la première version ?
-- Quelle durée de conservation retenir pour les journaux et les données des programmes clôturés ?
+- Quelle durée de conservation retenir pour les journaux d'audit et les données des programmes clôturés, selon leur nature, les obligations contractuelles et les règles applicables ?
+
+Les quatre arbitrages fonctionnels précédents sont considérés comme validés. Les seuils de risque, les durées d'accès nominatif et les paramètres opérationnels devront être précisés dans les spécifications détaillées.
 
 ---
 

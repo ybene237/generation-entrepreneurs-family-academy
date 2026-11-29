@@ -2,7 +2,7 @@
 ## GÉNÉRATION ENTREPRENEURS – Family Academy
 *Apprendre aujourd'hui. Entreprendre demain.*
 
-- **Version :** 2.1 – mise à jour du parcours de souscription familiale (29 novembre 2026)
+- **Version :** 2.2 – intégration de la politique de conservation des commandes et comptes parents (29 novembre 2026)
 - **Statut :** document de référence consolidé – à valider par le fondateur
 - **Branche de travail :** `feature/espace-parents`
 - **Périmètre :** plateforme web publique, espaces privés familiaux et pédagogiques, offres partenaires
@@ -451,7 +451,7 @@ Le contrôle d'accès doit être appliqué côté serveur et en base de données
 10. Il peut inviter un second parent immédiatement ou ultérieurement ; cette étape reste facultative.
 11. Les droits correspondant à la commande confirmée sont activés et le parent accède au tableau de bord familial.
 
-La préparation de commande avant création du compte est temporaire et ne conserve que la formule, la périodicité, le nombre d'enfants et le montant calculé. Aucun espace familial ni profil enfant n'est créé avant confirmation du paiement.
+La préparation de commande avant création du compte est temporaire et ne conserve que la formule, la périodicité, le nombre d'enfants et le montant calculé pendant **7 jours**, puis est supprimée automatiquement. Une commande après échec de paiement est conservée pendant **30 jours** pour permettre une reprise ; ce délai ne s'applique pas aux justificatifs et traces financières conservés séparément selon les obligations applicables. Un compte parent sans abonnement actif est désactivé après **12 mois d'inactivité**, avec information préalable. La désactivation ne vaut pas suppression automatique des données familiales ou pédagogiques. Aucun espace familial ni profil enfant n'est créé avant confirmation du paiement.
 
 ### 9.2 Parcours d'apprentissage enfant
 1. Le parent ouvre ou autorise le profil enfant.
@@ -621,6 +621,20 @@ Le parent choisit le renouvellement manuel ou automatique. L'option automatique 
 - Gestion des paiements en attente, refusés, annulés ou remboursés.
 - Aucun stockage des numéros de carte ou secrets de paiement dans la base applicative.
 
+### 14.4 Conservation des commandes et gestion des comptes parents
+
+Les règles fonctionnelles validées sont les suivantes :
+- **Commande sans compte parent :** conservation pendant 7 jours à compter de sa création, puis suppression automatique des données temporaires de préparation.
+- **Commande après échec de paiement :** conservation pendant 30 jours pour permettre une reprise. Le compte parent créé avant le paiement est un compte réel distinct et n'est pas supprimé par le nettoyage de la commande.
+- **Compte parent sans abonnement actif :** désactivation après 12 mois d'inactivité, précédée d'une information adressée au parent sur les moyens de contact disponibles. Le préavis, les critères d'activité et les modalités de réactivation doivent être précisés avant développement.
+- **Paiement en attente ou incertain :** exclusion du nettoyage automatique tant que le statut n'a pas été vérifié et réconcilié.
+- **Données financières :** factures, justificatifs et traces de transaction soumis à une obligation de conservation sont gérés séparément ; le délai de 30 jours ne doit pas entraîner leur suppression.
+- **Données familiales et pédagogiques :** les nettoyages de commandes ne doivent pas supprimer les espaces familiaux payants ni les profils ou historiques pédagogiques. La désactivation d'un compte ne signifie pas la suppression des données.
+
+Le nettoyage est réalisé côté serveur par un traitement planifié, idempotent et journalisé. Il sélectionne explicitement les commandes temporaires arrivées à échéance et exclut les comptes actifs, abonnements payés, paiements non résolus et enregistrements soumis à conservation distincte. Des tests automatisés doivent couvrir les échéances, reprises, notifications préalables et exclusions.
+
+Ces durées constituent la politique produit validée pour ce périmètre. Elles ne remplacent pas la vérification des obligations légales applicables.
+
 ## 15. PWA, synchronisation et connectivité
 
 - Application installable lorsque le navigateur et l'appareil le permettent.
@@ -775,7 +789,7 @@ Les éléments suivants ne doivent pas être considérés comme définitivement 
 7. Prestataire IA et garanties contractuelles pour les portraits.
 8. Détails des permissions et rapports des écoles et partenaires.
 9. Indicateurs d'impact définitifs et règles de publication.
-10. Durées exactes de conservation, procédures d'export et de suppression.
+10. Durées de conservation des autres catégories de données et procédures d'export et de suppression (hors délais de commande et règle de désactivation parentale désormais définis).
 11. Politique de modération et éventuelles fonctions communautaires.
 12. Planning, budget, capacité d'hébergement et objectifs de disponibilité.
 13. Étendue exacte du mode hors connexion.
@@ -793,6 +807,6 @@ Le présent cahier des charges doit être lu avec les documents suivants :
 
 ## 23. Historique et statut
 
-Cette version 2.0 consolide les décisions pédagogiques, fonctionnelles et commerciales connues au 29 novembre 2026. Elle constitue une base de référence à examiner et valider. Les éléments marqués comme propositions ou points à arbitrer ne deviennent des exigences définitives qu'après décision explicite.
+Cette version 2.2 consolide les décisions pédagogiques, fonctionnelles, commerciales et la politique de conservation des commandes et comptes parents validées au 29 novembre 2026. Elle constitue une base de référence à examiner et valider. Les éléments marqués comme propositions ou points à arbitrer ne deviennent des exigences définitives qu'après décision explicite.
 
 **Règle de gouvernance :** toute modification structurante du positionnement, de l'offre, du référentiel ou des permissions doit être documentée, versionnée et répercutée dans les documents concernés. Le développement du site doit suivre les décisions validées, sans anticiper les arbitrages encore ouverts.

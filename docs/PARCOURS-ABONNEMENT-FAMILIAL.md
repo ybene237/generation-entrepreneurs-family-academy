@@ -1,7 +1,7 @@
 # Parcours fonctionnel — Abonnement familial
 ## GÉNÉRATION ENTREPRENEURS – Family Academy
 
-- **Version :** 1.2 — 29 novembre 2026
+- **Version :** 1.3 — 29 novembre 2026
 - **Statut :** parcours révisé selon la décision du fondateur
 - **Branche :** `feature/espace-parents`
 - **Documents liés :** `docs/CAHIER-DES-CHARGES-FONCTIONNEL-TECHNIQUE.md`, `docs/CYCLE-VIE-BENEFICIAIRES-ACCES.md`
@@ -261,7 +261,13 @@ La politique validée pour le parcours de souscription est la suivante :
 **Précisions de mise en œuvre :**
 - Le délai de 30 jours concerne les éléments temporaires de reprise ; il ne justifie pas la suppression de factures, justificatifs ou traces financières qui doivent être conservés séparément.
 - Le compte parent créé avant paiement est un compte utilisateur réel. Il est distinct de la commande préparatoire anonyme.
-- La désactivation après 12 mois concerne l'inactivité du compte parent sans abonnement actif. Elle doit être précédée d'une information sur les moyens de contact disponibles. Le délai de préavis, les critères précis d'activité et les modalités de réactivation seront définis avant développement.
+- La désactivation intervient après **12 mois d'inactivité** pour un compte parent sans abonnement actif.
+- Une première information est envoyée **30 jours avant** la désactivation, puis un rappel **7 jours avant** l'échéance. Les canaux utilisés sont ceux disponibles pour le compte, notamment le courriel et/ou le SMS.
+- Constituent une activité : une connexion réussie, une modification du profil ou des paramètres de sécurité, une action volontaire dans l'espace familial, ou une action de gestion des enfants ou des invitations.
+- Les traitements automatiques exécutés en arrière-plan ne réinitialisent pas le compteur d'inactivité.
+- Si aucune activité n'est enregistrée à l'échéance, le compte est désactivé. La désactivation bloque l'accès mais ne supprime pas automatiquement les données.
+- Pour réactiver son compte, le parent se connecte avec ses identifiants et vérifie son identité si nécessaire. Le compte est alors réactivé et les données conservées redeviennent accessibles selon les droits applicables.
+- La réactivation du compte ne réactive pas automatiquement un abonnement payant expiré.
 - La désactivation n'équivaut pas à une suppression des données. Les règles de suppression, d'export et de conservation des données familiales et pédagogiques restent distinctes.
 - Les traitements automatiques doivent être exécutés côté serveur, journalisés et idempotents. Ils ne doivent jamais supprimer un abonnement payé, une famille active, un profil enfant, ni une transaction dont le statut n'est pas résolu.
 - Ces durées sont des décisions produit validées pour ce parcours ; elles ne constituent pas une affirmation sur les durées légalement obligatoires, qui devront être vérifiées avant mise en production.
@@ -271,7 +277,9 @@ La politique validée pour le parcours de souscription est la suivante :
 - Le visiteur ferme l'application pendant la préparation de commande avant création de compte.
 - La commande préparatoire expire après 7 jours avant que le parent ne crée son compte.
 - Une commande après échec de paiement atteint 30 jours sans reprise et ses éléments temporaires sont nettoyés.
-- Un compte parent sans abonnement atteint 12 mois d'inactivité : information préalable, puis désactivation selon le préavis défini.
+- Un compte parent sans abonnement atteint 12 mois d'inactivité : notifications à J-30 et J-7, puis désactivation à l'échéance en l'absence d'activité.
+- Une connexion réussie pendant le préavis interrompt le processus de désactivation et actualise la date de dernière activité.
+- Un parent se connecte à un compte désactivé, vérifie son identité si nécessaire et retrouve l'accès aux données conservées, sans réactivation automatique d'un abonnement expiré.
 - Le parent possède déjà un compte et se connecte pour reprendre sa commande.
 - Le parent crée son compte mais n'initie pas le paiement.
 - Le paiement échoue : aucun espace familial ni profil enfant ne doit être créé.
@@ -302,6 +310,8 @@ Au parent :
 - paiement confirmé ou refusé ;
 - reçu ou justificatif ;
 - rappel d'échéance ;
+- information de désactivation à 30 jours puis rappel à 7 jours avant la désactivation d'un compte parent inactif ;
+- confirmation de désactivation et, le cas échéant, de réactivation du compte ;
 - renouvellement réussi ou échoué ;
 - changement de formule ou du nombre d'enfants couverts ;
 - expiration ou résiliation.

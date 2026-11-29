@@ -340,21 +340,47 @@ Le devis devra distinguer :
 4. **Services spécifiques** : ateliers, déplacements, rapports ou personnalisations.
 5. **Taxes et conditions de paiement** : selon la réglementation et le contrat.
 
-### 9.3 Architecture de la future grille tarifaire
+### 9.3 Modèle hybride retenu
 
-La grille tarifaire sera construite sous forme de matrice, sans fixer de prix avant validation des coûts et hypothèses :
+**Décision validée : le modèle hybride D est retenu pour la facturation des partenariats.** Il combine une facturation liée au nombre de bénéficiaires et des frais de mise en place, de gestion ou d'accompagnement selon le programme.
 
-| Offre | Unité de facturation à étudier | Durée | Niveaux de service |
+Le modèle comporte trois blocs distincts :
+
+1. **Composante variable — accès bénéficiaires :** prix par enfant ou bénéficiaire couvert, selon la durée contractuelle de 6 ou 12 mois.
+2. **Composante fixe — mise en place et gestion :** frais de cadrage, création et paramétrage de l'espace partenaire, préparation du déploiement et coordination administrative. Ces frais sont définis selon la complexité réelle du programme.
+3. **Composante de service — accompagnement :** montant correspondant au niveau Standard, Accompagné ou Renforcé / sur mesure et aux prestations effectivement prévues.
+
+Ces composantes doivent apparaître séparément dans le devis et la convention. Elles évitent de faire supporter aux seuls frais d'accès les coûts de déploiement et de suivi.
+
+### 9.4 Application du modèle par offre
+
+| Offre | Composante bénéficiaires | Frais fixes / gestion | Accompagnement |
 |---|---|---|---|
-| Programme École | Par élève / accès, avec éventuels frais par établissement | 6 ou 12 mois | Standard, Accompagné, Renforcé |
-| Programme Familles | Par enfant / accès ou par famille, selon le modèle retenu | 6 ou 12 mois | Standard, Accompagné, Renforcé |
-| Programme Impact | Par bénéficiaire / accès et frais de gestion du programme, selon périmètre | 6 ou 12 mois | Standard, Accompagné, Renforcé |
+| Programme École | Prix par élève et par durée | Mise en place de l'établissement, groupes et accès | Selon niveau de service |
+| Programme Familles | Prix par enfant bénéficiaire et par durée | Mise en place du programme, mobilisation et activation des familles selon le périmètre | Selon niveau de service |
+| Programme Impact | Prix par bénéficiaire et par durée | Cadrage, coordination, gestion du programme et reporting convenu | Selon niveau de service et exigences du financeur |
 
-Les remises de volume, les frais de lancement et les coûts de services additionnels seront présentés séparément pour préserver la lisibilité du prix.
+Pour une école relais de diffusion, les familles restent clientes directes de Family Academy. Une éventuelle commission ou rémunération de l'école relais constitue un mécanisme commercial distinct : elle ne doit pas être confondue avec les frais de gestion facturés à une école cliente.
 
-### 9.4 Règle de construction des prix
+### 9.5 Règle de construction des prix
 
-Le prix plancher doit couvrir les coûts directs et la quote-part des coûts opérationnels nécessaires à la prestation. Le prix commercial doit ensuite intégrer la marge cible, les risques de déploiement et les éventuelles contributions solidaires ou subventions. Une remise ne doit jamais rendre le programme structurellement déficitaire sans financement compensatoire explicite.
+Le prix plancher doit couvrir :
+- les coûts directs des accès et services ;
+- la quote-part des coûts opérationnels nécessaires ;
+- le temps de mise en place, de coordination et de support ;
+- les coûts spécifiques de reporting, de déplacement ou d'atelier, lorsqu'ils sont prévus.
+
+Le prix commercial intègre ensuite la marge cible, les risques de déploiement et les éventuelles contributions solidaires ou subventions. Une remise ne doit jamais rendre le programme structurellement déficitaire sans financement compensatoire explicite.
+
+### 9.6 Informations nécessaires avant de fixer les montants
+
+Les tarifs chiffrés ne seront établis qu'après estimation des éléments suivants :
+- coût annuel ou semestriel de service d'un enfant actif ;
+- coût de support et d'hébergement par bénéficiaire ;
+- temps moyen de paramétrage et de gestion par partenaire ;
+- coût des réunions, formations, ateliers et rapports selon le niveau de service ;
+- seuils de volume à partir desquels une remise devient soutenable ;
+- marge cible et réserve pour imprévus.
 
 ---
 
@@ -399,11 +425,12 @@ Pour rendre l'offre commercialisable, les supports suivants devront être prépa
 - Un espace de suivi dédié est prévu pour toutes les catégories de partenaires, avec des droits adaptés.
 - Les quatre académies constituent le socle pédagogique de l'offre.
 - **Les trois niveaux de service — Standard, Accompagné et Renforcé / sur mesure — sont validés comme structure officielle.**
+- **Le modèle hybride de facturation des partenaires est retenu : prix par bénéficiaire + frais de mise en place/gestion + frais d'accompagnement selon le niveau de service.**
 
 ### Points restant à valider
 - Les critères précis d'éligibilité et de sélection des bénéficiaires.
 - Les tailles minimales ou maximales de programme.
-- Les prix, remises éventuelles et conditions de paiement.
+- Les montants unitaires, frais fixes, remises éventuelles et conditions de paiement.
 - Les modalités de commission ou de rémunération éventuelle des écoles relais.
 - Les indicateurs officiels de résultats et d'impact.
 - Les règles détaillées d'accès aux données pour chaque rôle.

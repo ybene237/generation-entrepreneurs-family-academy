@@ -1,8 +1,8 @@
 # Cycle de vie des bénéficiaires et de leurs accès
 ## GÉNÉRATION ENTREPRENEURS – Family Academy
 
-- **Version :** 1.0 — 29 novembre 2026
-- **Statut :** proposition fonctionnelle à valider
+- **Version :** 1.1 — 29 novembre 2026
+- **Statut :** arbitrages fonctionnels validés par le porteur du projet ; paramètres opérationnels à préciser
 - **Branche :** `feature/espace-parents`
 - **Documents liés :** `docs/OFFRE-PARTENARIATS.md`, `docs/MATRICE-ROLES-PERMISSIONS-PARTENAIRES.md`
 
@@ -215,37 +215,27 @@ Pour chaque programme, prévoir au minimum :
 
 Les indicateurs présentés aux partenaires doivent respecter leurs permissions et les seuils de confidentialité. Un taux d'activation ne doit pas être présenté sans préciser la population de référence et la période.
 
-## 13. Points à valider
+## 13. Décisions validées et règles à préciser
 
-Les décisions suivantes sont proposées au porteur du projet avant conception détaillée :
+Le porteur du projet a validé les cinq arbitrages suivants :
 
-1. **Point d'entrée de l'inscription :**
-   - A. Le parent crée toujours l'espace familial et accepte ensuite l'invitation du partenaire.
-   - B. Le partenaire peut préinscrire un bénéficiaire ; le parent finalise et valide l'espace familial.
-   - C. Les deux parcours sont possibles selon le programme.
+1. **Point d'entrée de l'inscription — C : les deux parcours sont possibles selon le programme.** Le parent peut créer son espace puis accepter une invitation ; un partenaire peut également initier une préinscription, que le parent ou responsable légal doit finaliser et valider avant l'activation de l'espace familial et des accès concernés.
+2. **Canaux d'invitation — D : plusieurs canaux selon le contexte.** Le dispositif pourra combiner courriel, SMS/téléphone et lien ou code remis par l'école ou l'association. Le canal utilisé dépendra du programme, des coordonnées disponibles et des capacités opérationnelles ; aucun canal unique n'est imposé à tous les bénéficiaires.
+3. **Financement — C : règle déterminée par le contrat.** Chaque convention précise l'échéance et indique si une période de grâce existe, sa durée et ses conditions. À défaut de disposition particulière, l'accès financé expire à la date prévue ; la famille est informée des possibilités de continuité.
+4. **Réaffectation — C : selon le contrat et une procédure tracée.** La convention définit les cas autorisés. Toute réaffectation doit libérer ou révoquer l'attribution initiale, vérifier l'éligibilité du nouveau bénéficiaire et journaliser le motif, l'auteur et les deux attributions. Les données pédagogiques ne sont jamais transférées avec l'accès financier.
+5. **Rattachement à un espace familial existant — C : les deux méthodes sont possibles.** Le parent peut effectuer le rattachement à l'aide d'un code sécurisé ; Family Academy peut intervenir après vérification lorsque le cas l'exige. Aucun rapprochement automatique incertain ni fusion automatique de profils n'est autorisé.
 
-2. **Canal principal d'invitation au lancement :**
-   - A. Courriel.
-   - B. SMS / téléphone.
-   - C. Lien ou code remis par l'école/l'association, complété par le parent.
-   - D. Plusieurs canaux selon le contexte.
+### Paramètres opérationnels restant à définir
 
-3. **Règle en fin de financement :**
-   - A. L'accès est suspendu à l'échéance ; la famille peut souscrire pour continuer.
-   - B. Une période de grâce est accordée avant suspension.
-   - C. La règle dépend du contrat, avec une durée de grâce éventuelle explicitement définie.
+Les principes ci-dessus sont validés. La conception détaillée devra encore préciser :
+- les canaux effectivement disponibles au lancement et leurs coûts ;
+- la durée de validité des invitations et les règles de renvoi ;
+- les délais de préavis avant échéance et les éventuelles périodes de grâce par type de contrat ;
+- les motifs admissibles de réaffectation et les personnes habilitées à l'approuver ;
+- les éléments de vérification requis pour le rattachement d'un profil existant ;
+- les durées de conservation des données de bénéficiaires et des journaux, en cohérence avec la politique de confidentialité et les obligations applicables.
 
-4. **Réaffectation d'un accès sponsorisé :**
-   - A. Autorisée uniquement avant activation.
-   - B. Autorisée avant activation et après désistement, avec révocation formelle.
-   - C. Autorisée selon les clauses du contrat et une procédure tracée.
-
-5. **Rattachement à un compte familial existant :**
-   - A. Le parent effectue lui-même le rattachement via un code sécurisé.
-   - B. Family Academy effectue le rapprochement après vérification.
-   - C. Les deux méthodes sont possibles selon le cas.
-
-**Recommandation de travail :** privilégier un modèle où le parent conserve la maîtrise de l'espace familial, où les partenaires peuvent faciliter la préinscription sans accéder aux données privées, et où les accès financés restent distincts des profils enfants.
+Ces paramètres ne remettent pas en cause les cinq décisions validées ; ils seront fixés dans les spécifications opérationnelles et les conventions types.
 
 ---
 

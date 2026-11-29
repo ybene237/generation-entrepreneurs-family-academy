@@ -2,7 +2,7 @@
 ## GÉNÉRATION ENTREPRENEURS – Family Academy
 *Apprendre aujourd'hui. Entreprendre demain.*
 
-- **Version :** 2.0 – consolidation du 29 novembre 2026
+- **Version :** 2.1 – mise à jour du parcours de souscription familiale (29 novembre 2026)
 - **Statut :** document de référence consolidé – à valider par le fondateur
 - **Branche de travail :** `feature/espace-parents`
 - **Périmètre :** plateforme web publique, espaces privés familiaux et pédagogiques, offres partenaires
@@ -439,16 +439,19 @@ Le contrôle d'accès doit être appliqué côté serveur et en base de données
 ## 9. Parcours utilisateurs principaux
 
 ### 9.1 Découverte et souscription familiale
-1. Le visiteur consulte le site public.
-2. Il explore les quatre académies et les contenus gratuits.
-3. Il crée un compte parent.
-4. Il crée son espace familial.
-5. Il peut, s'il le souhaite, inviter un second parent maintenant ou le faire ultérieurement. Cette étape peut être ignorée sans conséquence sur la suite du parcours.
-6. Il crée le profil du premier enfant.
-7. Il ajoute éventuellement d'autres enfants.
-8. Il choisit Essentiel ou Famille Plus, mensuel ou annuel.
-9. Il choisit le moyen de paiement disponible.
-10. Après confirmation du paiement, les droits correspondants sont activés.
+1. Le visiteur consulte le site public, explore les quatre académies et les contenus gratuits.
+2. Il compare les formules et choisit provisoirement Essentiel ou Famille Plus.
+3. Il choisit la périodicité mensuelle ou annuelle.
+4. Il indique uniquement le nombre d'enfants à couvrir ; aucune donnée personnelle d'enfant n'est demandée à ce stade.
+5. Le système calcule et affiche le récapitulatif et le prix total.
+6. Juste avant le paiement, le visiteur crée et vérifie son compte parent, ou se connecte s'il possède déjà un compte.
+7. Il choisit le moyen de paiement disponible et initie la transaction.
+8. Le serveur attend la confirmation fiable du prestataire ; aucun droit premium n'est activé sur le seul retour navigateur.
+9. Après confirmation, le parent crée son espace familial et les profils des enfants couverts.
+10. Il peut inviter un second parent immédiatement ou ultérieurement ; cette étape reste facultative.
+11. Les droits correspondant à la commande confirmée sont activés et le parent accède au tableau de bord familial.
+
+La préparation de commande avant création du compte est temporaire et ne conserve que la formule, la périodicité, le nombre d'enfants et le montant calculé. Aucun espace familial ni profil enfant n'est créé avant confirmation du paiement.
 
 ### 9.2 Parcours d'apprentissage enfant
 1. Le parent ouvre ou autorise le profil enfant.

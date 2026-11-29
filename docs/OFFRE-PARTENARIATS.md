@@ -301,6 +301,59 @@ L'espace est commun dans son architecture, mais les tableaux de bord, données e
 
 ---
 
+## 8. Architecture fonctionnelle des offres partenaires
+
+### 8.1 Décision validée
+
+**Décision du fondateur : les partenaires bénéficient du même socle pédagogique que les familles, complété par des fonctionnalités de gestion, de suivi et de reporting adaptées à leur catégorie et à leur contrat.**
+
+Family Academy conserve une architecture pédagogique commune. Les partenariats ne créent pas de programmes éducatifs parallèles ni de qualité d'apprentissage différente pour les enfants.
+
+### 8.2 Socle pédagogique commun
+
+Selon les droits souscrits, les bénéficiaires accèdent au même socle :
+- les quatre académies et leurs parcours ;
+- les contenus adaptés aux trois groupes d'âge ;
+- les activités, exercices, défis et projets ;
+- le suivi individuel des compétences dans l'espace familial ;
+- les ressources pédagogiques et la bibliothèque prévues dans l'offre.
+
+Les droits exacts d'accès aux contenus et services sont précisés dans la convention. Les parents conservent leur rôle dans l'espace familial.
+
+### 8.3 Modules fonctionnels complémentaires
+
+L'architecture de référence comprend :
+1. **Moteur pédagogique commun** — contenus, parcours, activités et progression.
+2. **Espace familial** — profils des enfants, accompagnement parental et suivi privé.
+3. **Espace établissement** — gestion des classes/groupes, attribution des accès et suivi autorisé.
+4. **Espace association / organisation** — gestion des cohortes de familles, activation et suivi agrégé.
+5. **Espace financeur** — suivi des programmes financés, accès sponsorisés, budget contractuel et indicateurs agrégés.
+6. **Espace d'administration Family Academy** — supervision des partenaires, programmes, contrats, accès, droits et rapports.
+
+Ces espaces reposent sur une architecture commune. Les modules et fonctions sont activés selon la catégorie du partenaire, son rôle, le programme concerné et les clauses contractuelles.
+
+### 8.4 Principes de séparation des droits
+
+- Les fonctionnalités de la plateforme ne confèrent pas automatiquement un droit d'accès aux données personnelles.
+- Les écoles accèdent uniquement aux groupes et informations pédagogiques autorisés.
+- Les associations disposent des informations nécessaires au suivi de leur cohorte, sous une forme proportionnée.
+- Les financeurs disposent par défaut d'indicateurs agrégés ou pseudonymisés et des informations budgétaires prévues au contrat.
+- Aucun partenaire ne dispose d'un accès général à l'espace familial privé.
+- Les droits sont limités par organisation, programme, rôle et finalité ; les opérations sensibles sont journalisées.
+- Les règles de consentement, de minimisation des données et de protection des mineurs s'appliquent à tous les modules.
+
+### 8.5 Distinction entre fonctionnalités et niveau de service
+
+Les **fonctionnalités** désignent ce que le partenaire peut consulter ou réaliser dans son espace numérique. Le **niveau de service** désigne les prestations humaines et opérationnelles fournies par Family Academy (lancement, orientation, coordination, ateliers, rapports personnalisés).
+
+Un même type de partenaire peut donc utiliser les fonctionnalités correspondant à son contrat avec un niveau Standard, Accompagné ou Renforcé / sur mesure. Le niveau de service ne doit pas être confondu avec les permissions d'accès aux données.
+
+### 8.6 Principe technique
+
+La cible est une plateforme unique à modules activables, et non trois plateformes séparées. La conception technique devra prévoir une gestion des droits par rôle, organisation, programme et périmètre de données, avec séparation stricte des espaces familiaux et partenaires.
+
+---
+
 ## 8. Cadre de service et niveaux d'accompagnement
 
 **Décision validée : les trois niveaux ci-dessous constituent la structure officielle de service des partenariats Family Academy.** Leur application concrète et leur prix seront précisés dans chaque proposition et convention.
@@ -426,6 +479,7 @@ Pour rendre l'offre commercialisable, les supports suivants devront être prépa
 - Les quatre académies constituent le socle pédagogique de l'offre.
 - **Les trois niveaux de service — Standard, Accompagné et Renforcé / sur mesure — sont validés comme structure officielle.**
 - **Le modèle hybride de facturation des partenaires est retenu : prix par bénéficiaire + frais de mise en place/gestion + frais d'accompagnement selon le niveau de service.**
+- **L'architecture fonctionnelle est validée : socle pédagogique commun aux familles et partenaires, complété par des espaces et modules adaptés aux catégories de partenaires ; plateforme unique à modules activables.**
 
 ### Points restant à valider
 - Les critères précis d'éligibilité et de sélection des bénéficiaires.
@@ -433,7 +487,7 @@ Pour rendre l'offre commercialisable, les supports suivants devront être prépa
 - Les montants unitaires, frais fixes, remises éventuelles et conditions de paiement.
 - Les modalités de commission ou de rémunération éventuelle des écoles relais.
 - Les indicateurs officiels de résultats et d'impact.
-- Les règles détaillées d'accès aux données pour chaque rôle.
+- La matrice détaillée des rôles, permissions et données accessibles dans chaque module.
 - Le calendrier et les conditions de renouvellement.
 - Les coûts de référence et marges cibles nécessaires à la finalisation de la grille tarifaire.
 

@@ -44,7 +44,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « reconnaître l'argent et ses usages » et donne un exemple familier. |
 | **3. Appliquer** | Identifie les valeurs usuelles dans des exercices ; réalise un achat simulé simple ; comprend qu'un prix correspond à une somme à payer. |
 | **4. Mobiliser** | Explique les fonctions pratiques de la monnaie dans des situations courantes ; distingue espèces, paiement numérique et autres moyens de paiement sans communiquer de données réelles ; repère qu'un paiement peut comporter des frais ou des conditions. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans une situation nouvelle d'achat ou d'échange simulé, identifie le moyen de paiement adapté, explique son rôle et vérifie les précautions nécessaires sans utiliser de données ni de moyens de paiement réels. |
 
 #### AI-02 — Comprendre la valeur de l'argent
 
@@ -54,7 +54,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « comprendre la valeur de l'argent » et donne un exemple familier. |
 | **3. Appliquer** | Explique qu'un bien ou un service peut avoir un prix ; donne des exemples de travail ou d'activité qui permettent de gagner un revenu ; comprend qu'une même somme ne permet pas tous les choix. |
 | **4. Mobiliser** | Distingue revenu, prix et valeur d'usage dans des exemples simples ; explique que le prix dépend de plusieurs facteurs ; reconnaît que l'argent ne mesure pas à lui seul la valeur d'une personne ou d'une contribution. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Face à un bien ou service peu familier, distingue son prix, son utilité et la contribution qu'il apporte ; explique pourquoi sa valeur ne se résume pas à son prix. |
 
 #### AI-03 — Distinguer besoins et envies
 
@@ -64,7 +64,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « distinguer besoins et envies » et donne un exemple familier. |
 | **3. Appliquer** | Explique pourquoi une dépense peut être prioritaire ou différée ; reconnaît que les besoins varient selon les personnes et les circonstances. |
 | **4. Mobiliser** | Analyse une situation de consommation en tenant compte du contexte, des ressources et des priorités ; distingue besoin réel, préférence, pression sociale et achat impulsif. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans un nouveau scénario de choix, distingue besoins et envies en tenant compte des personnes, du contexte et des ressources, puis explique ce qui peut être prioritaire ou différé. |
 
 #### AI-04 — Comparer et choisir
 
@@ -74,7 +74,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « comparer et choisir » et donne un exemple familier. |
 | **3. Appliquer** | Compare prix, quantité, qualité ou utilité dans une situation guidée ; explique ce qu'il privilégie. |
 | **4. Mobiliser** | Compare plusieurs options à partir de critères explicites ; considère coûts, durabilité, risques et conséquences ; reconnaît les compromis. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Pour un choix inédit (matériel, activité ou service), définit des critères, compare plusieurs options et justifie un compromis en tenant compte des conséquences. |
 
 #### AI-05 — Planifier un budget simple
 
@@ -84,7 +84,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « planifier un budget simple » et donne un exemple familier. |
 | **3. Appliquer** | Prépare un petit budget fictif ; additionne des dépenses simples ; vérifie que le total ne dépasse pas la somme disponible. |
 | **4. Mobiliser** | Construit un budget prévisionnel simple ; distingue dépenses prévues et imprévues ; compare prévision et résultat dans une simulation. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Prépare un budget fictif pour un événement ou un projet différent, répartit les ressources, prévoit une marge pour imprévus et ajuste le plan si les coûts changent. |
 
 #### AI-06 — Comprendre l'épargne et la patience
 
@@ -94,7 +94,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « comprendre l'épargne et la patience » et donne un exemple familier. |
 | **3. Appliquer** | Formule un objectif d'épargne fictif ; estime le nombre d'étapes nécessaires ; explique pourquoi il choisit de différer une envie. |
 | **4. Mobiliser** | Établit un plan d'épargne simulé ; compare plusieurs rythmes d'épargne ; comprend que l'épargne peut être affectée par des imprévus et que tout placement comporte des risques. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Adapte un objectif d'épargne simulé à un nouveau projet ou à un imprévu, compare plusieurs rythmes possibles et explique les limites et risques sans engager d'argent réel. |
 
 #### AI-07 — Adopter des comportements financiers responsables
 
@@ -104,7 +104,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « adopter des comportements financiers responsables » et donne un exemple familier. |
 | **3. Appliquer** | Explique les conséquences du gaspillage ; repère une promesse d'achat suspecte dans un scénario simple ; demande conseil avant une décision inhabituelle. |
 | **4. Mobiliser** | Analyse des risques élémentaires : arnaque, pression d'achat, dette, frais cachés ou partage de données ; identifie des sources fiables et sollicite un adulte compétent. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans une situation inhabituelle de consommation ou de paiement simulé, repère les risques, vérifie les informations et sollicite une personne compétente avant toute décision engageante. |
 
 #### AI-08 — Découvrir les échanges et les activités économiques
 
@@ -114,7 +114,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « découvrir les échanges et les activités économiques » et donne un exemple familier. |
 | **3. Appliquer** | Décrit le parcours simple d'un produit ou d'un service ; distingue producteur, vendeur et client dans une situation connue. |
 | **4. Mobiliser** | Analyse les rôles de plusieurs acteurs dans une chaîne de valeur simple ; identifie des coûts et des contributions ; comprend que l'activité économique dépend aussi de ressources, de règles et de coopération. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Décrit une nouvelle chaîne de production ou de service, identifie les acteurs, les ressources et les échanges, puis explique comment leurs contributions sont liées. |
 
 ### Académie des Petits Entrepreneurs
 
@@ -126,7 +126,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « observer son environnement » et donne un exemple familier. |
 | **3. Appliquer** | Observe une situation et relève plusieurs détails pertinents ; pose des questions pour mieux comprendre. |
 | **4. Mobiliser** | Réalise une observation structurée dans un cadre autorisé ; distingue faits, impressions et suppositions ; note des observations sans collecter de données personnelles inutiles. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Observe un lieu, une activité ou un service différent, recueille des faits pertinents sans données personnelles inutiles et formule ce qui mérite d'être mieux compris. |
 
 #### PE-02 — Identifier un besoin ou un problème
 
@@ -136,7 +136,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « identifier un besoin ou un problème » et donne un exemple familier. |
 | **3. Appliquer** | Formule un problème en une phrase ; distingue le besoin d'une première idée de solution. |
 | **4. Mobiliser** | Précise les personnes concernées, le contexte et les conséquences ; vérifie que le problème existe au-delà de son opinion personnelle. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans un contexte nouveau, identifie les personnes concernées par une difficulté, distingue le problème des solutions supposées et vérifie son interprétation par des questions adaptées. |
 
 #### PE-03 — Imaginer plusieurs solutions
 
@@ -146,7 +146,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « imaginer plusieurs solutions » et donne un exemple familier. |
 | **3. Appliquer** | Produit plusieurs idées ; combine ou modifie des propositions ; explique une différence entre elles. |
 | **4. Mobiliser** | Utilise une démarche créative ; compare des pistes ; évite de s'attacher trop tôt à une seule solution. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Face à un défi inédit, génère plusieurs pistes, combine des idées et adapte sa recherche lorsque les premières propositions ne répondent pas au besoin. |
 
 #### PE-04 — Évaluer une idée
 
@@ -156,7 +156,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « évaluer une idée » et donne un exemple familier. |
 | **3. Appliquer** | Compare deux idées selon leur utilité, les matériaux et le temps nécessaires. |
 | **4. Mobiliser** | Évalue une idée selon le besoin, les utilisateurs, les ressources, les coûts, les risques, l'accessibilité et les effets possibles. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Évalue une nouvelle proposition à l'aide de critères explicites (utilité, faisabilité, ressources, risques et accessibilité), puis indique quelles informations manquent avant de décider. |
 
 #### PE-05 — Concevoir une offre utile
 
@@ -166,7 +166,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « concevoir une offre utile » et donne un exemple familier. |
 | **3. Appliquer** | Décrit le produit ou service, son utilisateur et son utilité ; réalise une première maquette. |
 | **4. Mobiliser** | Définit une proposition de valeur simple ; décrit le public concerné, l'usage, les caractéristiques et les limites de l'offre. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Conçoit une offre différente pour un autre utilisateur, précise le besoin auquel elle répond, teste sa compréhension et ajuste ses caractéristiques ou ses limites. |
 
 #### PE-06 — Organiser un projet
 
@@ -176,7 +176,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « organiser un projet » et donne un exemple familier. |
 | **3. Appliquer** | Prépare un plan court ; identifie les matériaux, les personnes et le temps nécessaires ; suit l'avancement. |
 | **4. Mobiliser** | Établit un plan de projet avec objectifs, étapes, rôles, échéances, ressources, risques et points de contrôle ; ajuste le plan si nécessaire. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Organise une activité nouvelle en définissant résultat attendu, étapes, rôles, ressources et échéances, puis réajuste le plan face à un changement. |
 
 #### PE-07 — Comprendre les bases économiques d'un projet
 
@@ -186,7 +186,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « comprendre les bases économiques d'un projet » et donne un exemple familier. |
 | **3. Appliquer** | Calcule des coûts et recettes simples avec des nombres adaptés ; comprend qu'une recette n'est pas automatiquement un bénéfice. |
 | **4. Mobiliser** | Établit un calcul simplifié des coûts, recettes et résultat ; distingue coûts fixes et variables dans des exemples ; identifie les éléments oubliés et les incertitudes. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Établit les coûts, recettes et résultats d'une activité fictive différente, explicite ses hypothèses et identifie les éléments économiques qui pourraient modifier sa conclusion. |
 
 #### PE-08 — Tester, recevoir des retours et améliorer
 
@@ -196,7 +196,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « tester, recevoir des retours et améliorer » et donne un exemple familier. |
 | **3. Appliquer** | Recueille quelques avis dans un cadre encadré ; distingue ce qui plaît et ce qui doit être amélioré. |
 | **4. Mobiliser** | Définit une question de test ; recueille des retours appropriés ; compare les résultats à l'objectif ; décide d'améliorer, de modifier ou d'abandonner une piste. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Teste une autre création ou solution avec une question précise, recueille des retours appropriés et décide, à partir des observations, de l'améliorer ou de la revoir. |
 
 #### PE-09 — Présenter et expliquer un projet
 
@@ -206,7 +206,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « présenter et expliquer un projet » et donne un exemple familier. |
 | **3. Appliquer** | Explique le besoin, la solution et les étapes principales ; répond à une question simple. |
 | **4. Mobiliser** | Structure une présentation ; justifie ses choix ; expose les résultats, limites et prochaines étapes ; répond avec respect aux questions. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Présente un projet à un public ou dans un format différent, adapte les explications, expose les résultats et limites, puis répond aux questions avec clarté et respect. |
 
 #### PE-10 — Entreprendre de manière éthique et utile
 
@@ -216,7 +216,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « entreprendre de manière éthique et utile » et donne un exemple familier. |
 | **3. Appliquer** | Explique pourquoi il faut tenir ses engagements, respecter les utilisateurs et ne pas tromper. |
 | **4. Mobiliser** | Examine les effets d'un projet sur les clients, collaborateurs, communauté et environnement ; repère les pratiques trompeuses ou injustes ; propose des règles responsables. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans une situation nouvelle impliquant des utilisateurs ou partenaires, repère un enjeu d'équité, de sécurité ou de transparence et propose une conduite responsable. |
 
 ### Académie du Numérique et de l'IA
 
@@ -228,7 +228,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « reconnaître les appareils et leurs fonctions » et donne un exemple familier. |
 | **3. Appliquer** | Compare les fonctions d'un ordinateur, d'une tablette et d'un téléphone ; identifie quelques composants et périphériques. |
 | **4. Mobiliser** | Choisit un appareil adapté à une tâche ; distingue matériel, logiciel, système et connexion dans des exemples accessibles. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Choisit un appareil adapté à une tâche nouvelle, explique les fonctions utiles et applique les précautions de manipulation, d'entretien et d'ergonomie. |
 
 #### NI-02 — Utiliser des fonctions numériques de base
 
@@ -238,7 +238,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « utiliser des fonctions numériques de base » et donne un exemple familier. |
 | **3. Appliquer** | Utilise clavier, souris ou écran tactile ; ouvre et enregistre un travail dans un environnement guidé ; organise quelques fichiers simples. |
 | **4. Mobiliser** | Gère des fichiers et dossiers ; utilise des outils de production et de collaboration ; applique des règles élémentaires de maintenance et de sauvegarde. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Réalise une tâche nouvelle avec un outil numérique autorisé, choisit les fonctions pertinentes, organise son travail et explique comment retrouver ou partager le résultat en sécurité. |
 
 #### NI-03 — Rechercher et évaluer une information
 
@@ -248,7 +248,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « rechercher et évaluer une information » et donne un exemple familier. |
 | **3. Appliquer** | Recherche avec des mots-clés guidés ; identifie l'auteur ou le site d'une ressource ; compare deux informations simples avec aide. |
 | **4. Mobiliser** | Formule une recherche ; examine l'auteur, la date, les preuves et l'objectif d'une source ; recoupe une information importante. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Pour une question inconnue, formule une recherche, confronte plusieurs sources, vérifie leur fiabilité et distingue les faits établis des informations incertaines. |
 
 #### NI-04 — Protéger sa vie privée et sa sécurité
 
@@ -258,7 +258,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « protéger sa vie privée et sa sécurité » et donne un exemple familier. |
 | **3. Appliquer** | Distingue information publique et privée ; reconnaît une demande suspecte ; applique des règles de mot de passe avec aide ; sait bloquer ou signaler selon les consignes de l'adulte. |
 | **4. Mobiliser** | Utilise des mots de passe robustes et l'authentification disponible ; reconnaît hameçonnage, usurpation et pression en ligne ; règle la confidentialité ; demande conseil en cas d'incident. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Face à une nouvelle demande numérique ou à un message suspect, protège ses informations, repère les signaux d'alerte et applique la procédure de signalement ou de demande d'aide. |
 
 #### NI-05 — Communiquer et coopérer avec le numérique
 
@@ -268,7 +268,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « communiquer et coopérer avec le numérique » et donne un exemple familier. |
 | **3. Appliquer** | Contribue à un document ou une activité partagée dans un espace fermé ; écrit un message simple et respectueux. |
 | **4. Mobiliser** | Choisit un outil adapté ; contribue à un travail collaboratif ; respecte les règles de communication, de confidentialité et de partage. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans un nouveau travail collectif à distance ou avec un outil partagé, choisit un canal adapté, contribue clairement, respecte les règles du groupe et protège les informations échangées. |
 
 #### NI-06 — Créer avec des outils numériques
 
@@ -278,7 +278,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « créer avec des outils numériques » et donne un exemple familier. |
 | **3. Appliquer** | Produit une affiche, un texte, une présentation ou un enregistrement ; enregistre et présente sa création. |
 | **4. Mobiliser** | Réalise un contenu multimédia ou une production numérique structurée ; choisit des outils adaptés ; cite les sources et respecte les droits d'utilisation. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Crée un support numérique pour un autre objectif, choisit un format approprié, organise le contenu et vérifie accessibilité, lisibilité et droits d'utilisation. |
 
 #### NI-07 — Comprendre les bases de l'intelligence artificielle
 
@@ -288,7 +288,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « comprendre les bases de l'intelligence artificielle » et donne un exemple familier. |
 | **3. Appliquer** | Donne des exemples de tâches assistées par IA ; distingue une réponse automatique d'une preuve ; repère qu'une IA peut se tromper ou inventer. |
 | **4. Mobiliser** | Explique simplement qu'une IA produit des résultats à partir de modèles et de données ; identifie limites, biais possibles, erreurs et enjeux de confidentialité. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Explique les possibilités et limites de l'IA dans un domaine différent, repère une réponse incertaine ou biaisée et indique comment la vérifier auprès de sources pertinentes. |
 
 #### NI-08 — Utiliser l'IA avec discernement
 
@@ -298,7 +298,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « utiliser l'ia avec discernement » et donne un exemple familier. |
 | **3. Appliquer** | Participe à une activité guidée ; formule une consigne simple avec l'adulte ; vérifie une réponse à l'aide d'une ressource choisie. |
 | **4. Mobiliser** | Rédige une demande précise ; évalue la pertinence du résultat ; recoupe les faits ; signale l'usage de l'IA lorsque nécessaire ; protège les données personnelles. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Pour une nouvelle tâche, décide si l'IA est utile, formule une demande sans donnée personnelle, contrôle les résultats et précise ce qu'il a vérifié ou réalisé lui-même. |
 
 #### NI-09 — Respecter les règles d'un usage numérique responsable
 
@@ -308,7 +308,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « respecter les règles d'un usage numérique responsable » et donne un exemple familier. |
 | **3. Appliquer** | Reconnaît le cyberharcèlement et sait demander de l'aide ; respecte les créations d'autrui ; applique les règles de temps et d'usage. |
 | **4. Mobiliser** | Analyse les conséquences d'une publication ; respecte droits d'auteur, consentement, conditions d'utilisation et règles de communauté ; agit face à un comportement nuisible. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans une nouvelle situation de publication ou d'interaction numérique, respecte consentement, droits d'auteur, règles de communauté et temps d'usage, et réagit de façon appropriée à un abus. |
 
 ### Académie de la Vie Réussie
 
@@ -320,7 +320,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « identifier ses forces, intérêts et besoins d'apprentissage » et donne un exemple familier. |
 | **3. Appliquer** | Décrit plusieurs forces et intérêts ; repère une difficulté sans se dévaloriser ; demande une occasion de progresser. |
 | **4. Mobiliser** | Réalise un bilan personnel nuancé ; distingue compétence acquise, intérêt et objectif de développement ; sollicite des retours utiles. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans une activité ou un environnement nouveau, identifie les forces et intérêts qu'il peut mobiliser, reconnaît ce qu'il doit encore apprendre et recherche un retour pertinent. |
 
 #### VR-02 — Développer une confiance réaliste en soi
 
@@ -330,7 +330,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « développer une confiance réaliste en soi » et donne un exemple familier. |
 | **3. Appliquer** | Présente une idée ; reconnaît un progrès ; distingue « je ne sais pas encore » de « je ne pourrai jamais ». |
 | **4. Mobiliser** | Prend une initiative adaptée ; expose un point de vue avec arguments ; évalue ses capacités et ses limites de manière réaliste. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Face à un défi inhabituel, évalue ce qu'il sait faire et ce qui lui manque, prend une initiative proportionnée et demande un appui ciblé sans se dévaloriser. |
 
 #### VR-03 — Exprimer ses idées et écouter
 
@@ -340,7 +340,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « exprimer ses idées et écouter » et donne un exemple familier. |
 | **3. Appliquer** | Reformule ce qu'un autre a dit ; pose une question ; exprime un désaccord sans insulte. |
 | **4. Mobiliser** | Adapte son expression à la situation ; distingue fait, opinion et émotion ; argumente et reformule loyalement le point de vue d'autrui. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans une conversation ou un travail avec des interlocuteurs différents, exprime clairement son point de vue, écoute et reformule celui d'autrui, puis adapte sa communication. |
 
 #### VR-04 — Reconnaître et réguler ses émotions
 
@@ -350,7 +350,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « reconnaître et réguler ses émotions » et donne un exemple familier. |
 | **3. Appliquer** | Repère certaines situations déclenchantes ; choisit une stratégie simple : pause, respiration, parole ou demande d'aide. |
 | **4. Mobiliser** | Identifie des émotions plus nuancées ; examine plusieurs réponses possibles ; choisit une stratégie adaptée et sait solliciter un soutien. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Lors d'une situation nouvelle et émotionnellement exigeante, identifie ce qu'il ressent, choisit une stratégie d'apaisement appropriée et sollicite un soutien si nécessaire. |
 
 #### VR-05 — Se fixer des objectifs et s'organiser
 
@@ -360,7 +360,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « se fixer des objectifs et s'organiser » et donne un exemple familier. |
 | **3. Appliquer** | Formule un objectif précis et réaliste ; décompose le travail en étapes ; suit son avancement. |
 | **4. Mobiliser** | Définit un objectif à moyen terme ; établit un plan et des échéances ; ajuste son organisation selon les résultats et contraintes. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Planifie une activité nouvelle avec un objectif, des étapes et des échéances, suit ses avancées et réorganise son temps lorsque les contraintes évoluent. |
 
 #### VR-06 — Persévérer et apprendre de ses erreurs
 
@@ -370,7 +370,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « persévérer et apprendre de ses erreurs » et donne un exemple familier. |
 | **3. Appliquer** | Décrit ce qui n'a pas fonctionné ; choisit une modification ; réessaie et observe le résultat. |
 | **4. Mobiliser** | Analyse une erreur sans se dévaloriser ; distingue erreur évitable, difficulté externe et imprévu ; ajuste sa stratégie ou décide raisonnablement d'arrêter. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Face à un échec dans une tâche différente, analyse ce qui s'est passé, distingue ce qui dépend de lui de ce qui lui échappe et choisit entre réessayer, changer de méthode ou demander de l'aide. |
 
 #### VR-07 — Coopérer et contribuer à un groupe
 
@@ -380,7 +380,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « coopérer et contribuer à un groupe » et donne un exemple familier. |
 | **3. Appliquer** | Accepte un rôle ; tient un engagement simple ; contribue à une production commune. |
 | **4. Mobiliser** | Répartit les rôles avec le groupe ; coordonne certaines tâches ; reconnaît les contributions et gère les désaccords de manière constructive. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans un groupe nouveau, clarifie les besoins, répartit les contributions, ajuste son rôle et contribue à résoudre un désaccord de manière constructive. |
 
 #### VR-08 — Prendre des décisions responsables
 
@@ -390,7 +390,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « prendre des décisions responsables » et donne un exemple familier. |
 | **3. Appliquer** | Compare des possibilités ; anticipe des conséquences proches ; reconnaît les situations où l'aide d'un adulte est nécessaire. |
 | **4. Mobiliser** | Analyse plusieurs options et leurs effets possibles sur soi et autrui ; considère risques, incertitudes et règles ; justifie une décision. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans une décision inédite, compare les options, anticipe les effets sur soi et les autres, identifie les risques et demande conseil lorsque les enjeux dépassent son autonomie. |
 
 #### VR-09 — Faire preuve de respect et d'intégrité
 
@@ -400,7 +400,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « faire preuve de respect et d'intégrité » et donne un exemple familier. |
 | **3. Appliquer** | Tient un engagement adapté ; reconnaît une situation injuste ; respecte les différences et les biens d'autrui. |
 | **4. Mobiliser** | Analyse un dilemme éthique ; agit avec honnêteté ; reconnaît ses responsabilités ; respecte le consentement et la confidentialité. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Face à un dilemme nouveau, explique les valeurs et règles en jeu, respecte les personnes et leurs informations, reconnaît sa responsabilité et agit avec honnêteté. |
 
 #### VR-10 — Développer son autonomie quotidienne
 
@@ -410,7 +410,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « développer son autonomie quotidienne » et donne un exemple familier. |
 | **3. Appliquer** | Organise ses affaires et certaines tâches quotidiennes ; suit une séquence ; sait quand demander de l'aide. |
 | **4. Mobiliser** | Planifie certaines tâches personnelles ; gère son temps et son matériel ; identifie les limites de son autonomie et les situations nécessitant un adulte. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans un nouvel environnement quotidien, prépare et réalise une séquence de tâches adaptée à son âge, gère son matériel et identifie les moments où l'aide d'un adulte est nécessaire. |
 
 ### Socle transversal — Esprit de réussite
 
@@ -422,7 +422,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « apprendre à apprendre » et donne un exemple familier. |
 | **3. Appliquer** | Explique ce qu'il a appris et quelle stratégie l'a aidé ; choisit une prochaine étape. |
 | **4. Mobiliser** | Évalue ses méthodes ; compare des stratégies ; ajuste sa manière d'apprendre selon la tâche. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Pour apprendre une notion ou une technique nouvelle, choisit une stratégie, observe son efficacité, l'ajuste et explique ce qui l'aide à progresser. |
 
 #### ER-02 — Développer sa curiosité
 
@@ -432,7 +432,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « développer sa curiosité » et donne un exemple familier. |
 | **3. Appliquer** | Formule des questions pertinentes ; cherche des informations dans des ressources guidées. |
 | **4. Mobiliser** | Transforme une curiosité en question d'enquête ; recherche et confronte plusieurs explications. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Lorsqu'il rencontre un sujet inconnu, formule des questions, choisit des moyens d'exploration adaptés et confronte ses premières réponses à des informations fiables. |
 
 #### ER-03 — Imaginer des possibilités
 
@@ -442,7 +442,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « imaginer des possibilités » et donne un exemple familier. |
 | **3. Appliquer** | Propose plusieurs pistes et combine des idées. |
 | **4. Mobiliser** | Explore différentes hypothèses ; compare des approches ; accepte de modifier une idée à partir de nouvelles informations. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Face à un problème nouveau, imagine plusieurs scénarios possibles, examine leurs implications et révise ses hypothèses à la lumière d'éléments nouveaux. |
 
 #### ER-04 — Se fixer une intention et agir
 
@@ -452,7 +452,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « se fixer une intention et agir » et donne un exemple familier. |
 | **3. Appliquer** | Décompose un objectif en étapes et commence à les réaliser. |
 | **4. Mobiliser** | Traduit un objectif en plan d'action ; identifie les ressources et obstacles ; suit et ajuste sa progression. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Pour atteindre un objectif dans un contexte différent, transforme son intention en actions ordonnées, identifie les ressources nécessaires et ajuste son plan selon les résultats. |
 
 #### ER-05 — Persévérer avec discernement
 
@@ -462,7 +462,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « persévérer avec discernement » et donne un exemple familier. |
 | **3. Appliquer** | Change de stratégie après une difficulté et explique ce qu'il tente différemment. |
 | **4. Mobiliser** | Analyse les résultats, adapte ses efforts et sait réviser ou abandonner un objectif devenu inadapté. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Lorsqu'une difficulté nouvelle survient, persévère en adaptant ses efforts, mais sait réviser l'objectif ou interrompre une démarche si elle devient inutile, risquée ou inadaptée. |
 
 #### ER-06 — Réfléchir aux conséquences
 
@@ -472,7 +472,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « réfléchir aux conséquences » et donne un exemple familier. |
 | **3. Appliquer** | Compare des conséquences possibles avant de choisir. |
 | **4. Mobiliser** | Analyse des effets à court et plus long terme ; considère plusieurs personnes concernées et des conséquences inattendues. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Avant une action dans une situation inconnue, envisage les conséquences pour différentes personnes, y compris les effets indirects, et ajuste sa décision en conséquence. |
 
 #### ER-07 — Créer de la valeur de façon responsable
 
@@ -482,7 +482,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « créer de la valeur de façon responsable » et donne un exemple familier. |
 | **3. Appliquer** | Explique à qui sa réalisation est utile ; prend soin des ressources et des utilisateurs. |
 | **4. Mobiliser** | Évalue l'utilité, la qualité, les effets sociaux et environnementaux d'une réalisation ; recherche une solution durable et honnête. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans un nouveau projet, cherche à produire une utilité réelle tout en tenant compte des ressources, de l'impact sur les personnes et l'environnement, et des principes d'honnêteté. |
 
 #### ER-08 — Coopérer et apprendre des autres
 
@@ -492,7 +492,7 @@ Cette correspondance n'est pas une équivalence. Un enfant plus jeune peut mobil
 | **2. Comprendre** | À partir de ses premières expériences, l'enfant explique avec ses mots ce que signifie « coopérer et apprendre des autres » et donne un exemple familier. |
 | **3. Appliquer** | Demande et apporte de l'aide ; intègre une idée proposée par un pair. |
 | **4. Mobiliser** | Organise un échange de compétences ; donne un retour respectueux ; reconnaît les contributions et apprend des différences de points de vue. |
-| **5. Transférer** | Réutilise cette compétence dans un contexte différent de celui de l'apprentissage initial ; adapte sa démarche, justifie son choix lorsque son âge le permet et reconnaît quand demander conseil. |
+| **5. Transférer** | Dans un groupe ou une collaboration nouvelle, sollicite les connaissances des autres, partage les siennes, intègre des points de vue différents et reconnaît les contributions de chacun. |
 
 ## 4. Utilisation pédagogique
 

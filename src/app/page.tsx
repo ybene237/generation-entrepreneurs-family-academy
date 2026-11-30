@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
 
@@ -86,7 +87,7 @@ export default function Home() {
       {/* Navigation */}
       <header className="relative z-20 border-b border-white/10 bg-[#17345B] text-white">
         <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6 sm:py-4 lg:px-8">
-          <a href="/" aria-label="Accueil Family Academy" className="min-w-0 shrink">
+          <Link href="/" aria-label="Accueil Family Academy" className="min-w-0 shrink">
             <Image
               src="/logo-family-academy.png"
               alt="Génération Entrepreneurs – Family Academy"
@@ -96,7 +97,7 @@ export default function Home() {
               sizes="(max-width: 640px) 112px, 205px"
               className="h-auto w-[112px] object-contain min-[380px]:w-[135px] sm:w-[205px]"
             />
-          </a>
+          </Link>
           <nav className="hidden items-center gap-7 text-sm font-semibold text-white/85 lg:flex">
             <a className="transition hover:text-orange" href="#academies">Nos académies</a>
             <a className="transition hover:text-orange" href="#concept">Notre vision</a>
@@ -137,10 +138,10 @@ export default function Home() {
           <motion.div className="hero-copy relative z-10" initial={reduceMotion ? false : { opacity: 0, x: -24 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.75, staggerChildren: 0.1 }}>
             <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.18em] text-sky sm:text-xs">
               <span className="h-2 w-2 rounded-full bg-orange" />
-              L'aventure commence ici
+              L&apos;aventure commence ici
             </div>
             <h1 className="mt-7 max-w-2xl text-[2.65rem] font-black leading-[1.04] tracking-[-0.045em] sm:text-6xl lg:text-[4.25rem]">
-              Apprendre aujourd'hui.
+              Apprendre aujourd&apos;hui.
               <span className="mt-2 block text-orange">Entreprendre demain.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-8 text-blue-100 sm:text-lg">
@@ -156,7 +157,7 @@ export default function Home() {
               </a>
             </div>
             <div className="mt-10 flex flex-wrap gap-x-7 gap-y-3 border-t border-white/15 pt-6 text-xs font-semibold text-blue-100 sm:text-sm">
-              <span><strong className="mr-2 text-orange">✳</strong>Apprendre en s'amusant</span>
+              <span><strong className="mr-2 text-orange">✳</strong>Apprendre en s&apos;amusant</span>
               <span><strong className="mr-2 text-orange">✳</strong>Grandir à son rythme</span>
             </div>
           </motion.div>
@@ -200,7 +201,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="max-w-md text-sm leading-7 text-gray-600 sm:text-base">
-              Des parcours ludiques et pratiques pour développer, dès aujourd'hui,
+              Des parcours ludiques et pratiques pour développer, dès aujourd&apos;hui,
               les compétences qui aideront les enfants demain.
             </p>
           </motion.div>
@@ -280,7 +281,7 @@ export default function Home() {
           <div className="mt-10 flex flex-col gap-5 rounded-[1.8rem] bg-[#17345B] p-6 text-white sm:p-9 lg:flex-row lg:items-center lg:justify-between lg:p-11">
             <div className="max-w-3xl">
               <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-orange">Une conviction forte</p>
-              <h3 className="mt-3 text-2xl font-black leading-tight sm:text-3xl">L'avenir se construit un petit pas après l'autre.</h3>
+              <h3 className="mt-3 text-2xl font-black leading-tight sm:text-3xl">L&apos;avenir se construit un petit pas après l&apos;autre.</h3>
               <p className="mt-3 text-sm leading-7 text-blue-100 sm:text-base">
                 Aux enfants : osez découvrir, questionner et essayer. Aux parents : encouragez les efforts et célébrez chaque progrès.
               </p>
@@ -296,13 +297,13 @@ export default function Home() {
       <section id="parents" className="parents-motion relative overflow-hidden bg-[#FBFAF7] px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <motion.div {...reveal} className="mx-auto mb-10 max-w-3xl text-center sm:mb-14">
-            <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">La famille dans l'aventure</p>
+            <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-ocean">La famille dans l&apos;aventure</p>
             <h2 className="mt-4 text-3xl font-black leading-tight tracking-tight text-navy sm:text-4xl lg:text-5xl">
               Grandir et apprendre <span className="text-ocean">ensemble.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-gray-600 sm:text-base sm:leading-8">
               Family Academy accompagne les parents dans le développement des talents,
-              des connaissances et de l'autonomie de leurs enfants.
+              des connaissances et de l&apos;autonomie de leurs enfants.
             </p>
           </motion.div>
 
@@ -343,7 +344,7 @@ export default function Home() {
                 <article className="min-w-0 rounded-2xl border border-purple-100 bg-white p-5 shadow-sm">
                   <span className="text-2xl" aria-hidden="true">👨‍👩‍👧‍👦</span>
                   <h4 className="mt-3 font-black text-navy">Profils des enfants</h4>
-                  <p className="mt-2 text-sm leading-6 text-gray-600">Un parcours adapté à l'âge et au rythme de chaque enfant.</p>
+                  <p className="mt-2 text-sm leading-6 text-gray-600">Un parcours adapté à l&apos;âge et au rythme de chaque enfant.</p>
                 </article>
                 <article className="min-w-0 rounded-2xl border border-green-100 bg-white p-5 shadow-sm">
                   <span className="text-2xl" aria-hidden="true">📈</span>
@@ -372,7 +373,7 @@ export default function Home() {
               height={100}
               className="h-auto w-[190px] object-contain"
             />
-            <p className="mt-3 text-sm text-blue-100">Apprendre aujourd'hui. Entreprendre demain.</p>
+            <p className="mt-3 text-sm text-blue-100">Apprendre aujourd&apos;hui. Entreprendre demain.</p>
           </div>
           <div className="text-sm text-blue-100 sm:text-right">
             <p className="font-bold text-white">Grandir. Créer. Entreprendre.</p>

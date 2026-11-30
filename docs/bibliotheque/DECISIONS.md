@@ -85,7 +85,7 @@ D'autres formats pourront être ajoutés ultérieurement.
 ### DEC-008 — Encourager la lecture véritable
 **Décision :** Les contenus numériques doivent encourager la lecture et la découverte des livres, et non remplacer systématiquement les ouvrages par des résumés ou des animations.
 
-Le parcours de lecture doit permettre à l'enfant de découvrir, lire, comprendre, pratiquer, approfondir et partager.
+Le parcours de lecture officiel comprend six étapes : Découvrir ; Lire, regarder ou écouter ; Comprendre ; Pratiquer ; Approfondir ; Partager.
 
 **Statut :** Validé.
 
@@ -107,10 +107,12 @@ Les représentations doivent respecter la diversité des cultures et éviter les
 
 ## 7. Orientation éditoriale
 
-### DEC-011 — Priorité aux créations originales
-**Décision :** Les premières productions privilégieront les histoires et les contenus originaux.
+### DEC-011 — Stratégie éditoriale mixte et priorité au lancement
+**Décision :** Family Academy Éditions adopte une stratégie éditoriale mixte, associant les créations originales et les adaptations ou publications autorisées.
 
-Les adaptations d'œuvres existantes seront envisagées ultérieurement.
+Au lancement, la priorité opérationnelle est donnée aux créations originales de Family Academy Éditions afin de construire progressivement son identité éditoriale et son catalogue propre. Cette priorité n'interdit pas l'intégration ponctuelle d'adaptations ou de publications autorisées lorsqu'elles sont pertinentes et réalisables.
+
+Les adaptations et publications autorisées pourront être développées progressivement, dans le respect des droits de propriété intellectuelle et des exigences éditoriales et pédagogiques de Family Academy.
 
 **Statut :** Validé.
 
@@ -168,6 +170,27 @@ L'intégration technique des contenus sera organisée en fonction de la feuille 
 **Décision :** La bibliothèque doit être pensée pour les ordinateurs, les tablettes et les smartphones.
 
 La consommation de données doit être maîtrisée, notamment pour les familles disposant d'une connexion Internet limitée.
+
+**Statut :** Validé.
+
+### DEC-018 — Parcours officiel de lecture en six étapes
+**Décision :** Le parcours de lecture de la Bibliothèque des Jeunes Esprits comprend six étapes :
+
+1. Découvrir.
+2. Lire, regarder ou écouter.
+3. Comprendre.
+4. Pratiquer.
+5. Approfondir.
+6. Partager.
+
+Ce parcours décrit l'expérience du lecteur dans la bibliothèque.
+
+**Statut :** Validé.
+
+### DEC-019 — Distinction entre parcours de lecture et progression des compétences
+**Décision :** Le parcours de lecture en six étapes et la progression des compétences en cinq étapes sont deux référentiels distincts et complémentaires.
+
+La progression des compétences conserve les cinq étapes suivantes : Découvrir, Comprendre, Appliquer, Mobiliser et Transférer. Elle décrit le développement de la maîtrise des compétences et ne doit pas être confondue avec le parcours d'utilisation de la bibliothèque.
 
 **Statut :** Validé.
 

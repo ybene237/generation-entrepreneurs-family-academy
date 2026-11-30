@@ -80,7 +80,7 @@ export default function Home() {
   const reduceMotion = useReducedMotion();
   const { scrollYProgress } = useScroll();
   const smoothProgress = useSpring(scrollYProgress, { stiffness: 90, damping: 24, mass: 0.25 });
-  const reveal = reduceMotion ? { initial: false, whileInView: {}, viewport: { once: true } } : { initial: { opacity: 0, y: 28 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true, amount: 0.18 }, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } };
+  const reveal = reduceMotion ? { initial: false, whileInView: {}, viewport: { once: true } } : { initial: { opacity: 0, y: 28 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true, amount: 0.18 }, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] } };
   return (
     <main className="min-h-screen overflow-hidden bg-[#FBFAF7] text-navy">
       {!reduceMotion && <motion.div aria-hidden="true" className="fixed left-0 right-0 top-0 z-50 h-1 origin-left bg-orange" style={{ scaleX: smoothProgress }} />}

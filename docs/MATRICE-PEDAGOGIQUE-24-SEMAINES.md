@@ -59,7 +59,7 @@ Réaliser un inventaire personnel de ses intérêts, forces et axes de progressi
 **Trace ou réalisation attendue :**
 - 5–7 ans : Carte illustrée de découverte de soi.
 - 8–11 ans : Profil personnel commenté et exemples concrets.
-- 12–16 ans : undefined
+- 12–16 ans : Fiche d’auto-positionnement présentant ses intérêts, trois forces illustrées par des exemples, deux axes de progression et un retour bienveillant anonymisé ou attribué avec accord.
 
 ---
 
@@ -84,7 +84,7 @@ Analyser une difficulté récente, distinguer manque de pratique, méthode inada
 **Trace ou réalisation attendue :**
 - 5–7 ans : Trace des essais et phrase « Je peux apprendre en… ».
 - 8–11 ans : Mini-bilan d'une stratégie testée et ajustée.
-- 12–16 ans : undefined
+- 12–16 ans : Fiche d’analyse d’une difficulté réelle ou fictive : faits, cause(s) possibles, stratégie choisie, aide nécessaire et indicateur permettant d’observer les progrès.
 
 ---
 
@@ -109,7 +109,7 @@ Formuler une ambition personnelle ou collective, explorer plusieurs voies et rep
 **Trace ou réalisation attendue :**
 - 5–7 ans : Dessin ou affiche de rêve.
 - 8–11 ans : Vision courte avec pistes et ressources à explorer.
-- 12–16 ans : undefined
+- 12–16 ans : Note de vision personnelle ou collective présentant une ambition, au moins deux voies possibles pour l’explorer et les compétences à développer en priorité.
 
 ---
 
@@ -134,7 +134,7 @@ Définir un objectif mesurable et réaliste, des jalons, des obstacles probables
 **Trace ou réalisation attendue :**
 - 5–7 ans : Calendrier illustré d'un petit objectif.
 - 8–11 ans : Plan d'action et bilan des progrès.
-- 12–16 ans : undefined
+- 12–16 ans : Plan d’objectif sur une période définie, avec résultat mesurable, jalons, obstacles anticipés, solutions de repli et date de révision.
 
 ---
 
@@ -159,7 +159,7 @@ Analyser des exemples de revenus issus du travail ou d'activités, distinguer re
 **Trace ou réalisation attendue :**
 - 5–7 ans : Jeu de marché et tri d'images.
 - 8–11 ans : Schéma d'un échange ou d'une chaîne simple de valeur.
-- 12–16 ans : undefined
+- 12–16 ans : Carte simple de trois activités génératrices de revenus, précisant le travail ou service fourni, le bénéficiaire, la forme de revenu et le moyen de paiement possible.
 
 ---
 
@@ -184,7 +184,7 @@ Distinguer prix, coût, utilité et valeur d'usage ; expliquer les limites du tr
 **Trace ou réalisation attendue :**
 - 5–7 ans : Explication orale avec objets et jetons.
 - 8–11 ans : Comparaison argumentée de deux biens ou services.
-- 12–16 ans : undefined
+- 12–16 ans : Note comparative expliquant, à partir de deux exemples, la différence entre prix, coût, utilité et valeur d’usage, ainsi que deux limites pratiques du troc.
 
 ---
 
@@ -209,7 +209,7 @@ Analyser un scénario de consommation, repérer pression sociale et achat impuls
 **Trace ou réalisation attendue :**
 - 5–7 ans : Tri illustré et choix expliqué.
 - 8–11 ans : Panier priorisé et justification.
-- 12–16 ans : undefined
+- 12–16 ans : Grille d’analyse d’un choix de consommation fictif : besoin ou envie, influence éventuelle, options comparées, conséquences et justification du choix retenu.
 
 ---
 
@@ -234,7 +234,7 @@ Construire un petit budget fictif, calculer le reste et suivre un objectif d'ép
 **Trace ou réalisation attendue :**
 - 5–7 ans : Budget en jetons et objectif illustré.
 - 8–11 ans : Tableau budget/épargne simulé et bilan.
-- 12–16 ans : undefined
+- 12–16 ans : Budget prévisionnel fictif présentant ressources, dépenses prioritaires, marge pour imprévus et deux scénarios d’épargne, avec une note sur les contraintes possibles des ménages.
 
 ---
 
@@ -259,7 +259,7 @@ Comparer les fonctions d'appareils, gérer fichiers simples et expliquer les rè
 **Trace ou réalisation attendue :**
 - 5–7 ans : Démonstration guidée d'une fonction.
 - 8–11 ans : Fichier ou création numérique simple, avec explication.
-- 12–16 ans : undefined
+- 12–16 ans : Tableau comparatif de deux appareils ou configurations disponibles, accompagné d’une démonstration de classement de fichiers et d’une checklist d’entretien, d’ergonomie et d’accès sécurisé.
 
 ---
 
@@ -284,7 +284,7 @@ Analyser confidentialité, traces numériques, hameçonnage et fiabilité ; cons
 **Trace ou réalisation attendue :**
 - 5–7 ans : Jeu de cartes « sûr / demander à l'adulte ».
 - 8–11 ans : Checklist personnelle de sécurité numérique.
-- 12–16 ans : undefined
+- 12–16 ans : Fiche réflexe de sécurité numérique illustrée par l’analyse de scénarios (confidentialité, traces, hameçonnage, fiabilité), les actions à entreprendre et les personnes à alerter.
 
 ---
 
@@ -309,7 +309,7 @@ Créer un support numérique structuré, citer ou créditer les ressources utili
 **Trace ou réalisation attendue :**
 - 5–7 ans : Dessin numérique ou petite histoire.
 - 8–11 ans : Affiche ou présentation avec sources des éléments utilisés.
-- 12–16 ans : undefined
+- 12–16 ans : Production numérique structurée (document, affiche ou présentation) accompagnée d’une courte fiche de sources/crédits et d’une auto-vérification de lisibilité et de respect des personnes.
 
 ---
 
@@ -334,7 +334,7 @@ Expliquer à grands traits le fonctionnement probabiliste d'un système généra
 **Trace ou réalisation attendue :**
 - 5–7 ans : Discussion guidée : « l'outil peut-il se tromper ? ».
 - 8–11 ans : Fiche « utile / à vérifier / à ne pas partager ».
-- 12–16 ans : undefined
+- 12–16 ans : Fiche explicative sur l’IA générative : usages possibles, limites, exemples d’erreurs ou de biais, vérifications nécessaires et engagements de non-divulgation de données personnelles.
 
 ---
 
@@ -359,7 +359,7 @@ Conduire une observation encadrée, distinguer faits et suppositions et vérifie
 **Trace ou réalisation attendue :**
 - 5–7 ans : Dessin d'une situation et besoin repéré.
 - 8–11 ans : Fiche d'observation factuelle et formulation du problème.
-- 12–16 ans : undefined
+- 12–16 ans : Compte rendu d’observation encadrée distinguant faits et suppositions, décrivant les personnes concernées et formulant un besoin validé ou à vérifier.
 
 ---
 
@@ -384,7 +384,7 @@ Utiliser une démarche d'idéation, comparer impact, faisabilité, ressources, r
 **Trace ou réalisation attendue :**
 - 5–7 ans : Deux dessins de solutions et un choix expliqué.
 - 8–11 ans : Tableau de comparaison et idée retenue.
-- 12–16 ans : undefined
+- 12–16 ans : Matrice de comparaison d’au moins trois idées de solution selon utilité, faisabilité, ressources, risques et accessibilité, avec justification de l’idée retenue.
 
 ---
 
@@ -409,7 +409,7 @@ Formuler une requête précise sans données privées, vérifier les affirmation
 **Trace ou réalisation attendue :**
 - 5–7 ans : Histoire ou explication retravaillée avec le parent.
 - 8–11 ans : Production annotée : ce que l'IA a aidé à faire et ce qui a été vérifié.
-- 12–16 ans : undefined
+- 12–16 ans : Exemple de requête non personnelle, réponse obtenue et fiche de vérification identifiant les affirmations contrôlées, les corrections apportées et la contribution propre de l’élève.
 
 ---
 
@@ -434,7 +434,7 @@ Rédiger une fiche projet : problème, bénéficiaires, proposition de valeur, r
 **Trace ou réalisation attendue :**
 - 5–7 ans : Création ou maquette très simple.
 - 8–11 ans : Fiche projet et prototype initial.
-- 12–16 ans : undefined
+- 12–16 ans : Fiche projet comprenant problème, bénéficiaires, proposition de valeur, ressources, calendrier, risques et critères de réussite, accompagnée d’un premier prototype ou schéma.
 
 ---
 
@@ -459,7 +459,7 @@ Interviewer un adulte volontaire sur son métier, les besoins servis et les diff
 **Trace ou réalisation attendue :**
 - 5–7 ans : Portrait dessiné d'un métier utile.
 - 8–11 ans : Mini-portrait ou compte rendu d'un échange encadré.
-- 12–16 ans : undefined
+- 12–16 ans : Tableau comparatif de plusieurs parcours professionnels (entrepreneur, salarié, artisan, coopérative) : utilité créée, responsabilités, incertitudes et contribution locale.
 
 ---
 
@@ -484,7 +484,7 @@ Repérer une occasion d'aider dans une situation familière.
 **Trace ou réalisation attendue :**
 - 5–7 ans : Carte « un besoin / une aide possible ».
 - 8–11 ans : Fiche d'opportunité appuyée sur des observations.
-- 12–16 ans : undefined
+- 12–16 ans : Fiche d’évaluation d’une opportunité présentant utilisateurs concernés, fréquence du besoin, solutions existantes, ressources disponibles, contraintes et points restant à vérifier.
 
 ---
 
@@ -509,7 +509,7 @@ Définir une proposition de valeur, un prototype, ses fonctionnalités essentiel
 **Trace ou réalisation attendue :**
 - 5–7 ans : Maquette manipulable ou jeu de rôle.
 - 8–11 ans : Prototype et fiche de proposition de valeur.
-- 12–16 ans : undefined
+- 12–16 ans : Prototype ou parcours de service accompagné d’une fiche de proposition de valeur précisant utilisateur, besoin, fonctions essentielles, limites, sécurité et accessibilité.
 
 ---
 
@@ -534,7 +534,7 @@ Construire un calcul simplifié incluant coûts directs, autres charges possible
 **Trace ou réalisation attendue :**
 - 5–7 ans : Jeu de fabrication avec jetons.
 - 8–11 ans : Tableau de coûts, prix, recettes et résultat simulé.
-- 12–16 ans : undefined
+- 12–16 ans : Tableau de calcul simplifié présentant hypothèses, coûts directs, autres charges éventuelles, prix envisagé, recettes simulées et résultat, avec explication des écarts possibles.
 
 ---
 
@@ -559,7 +559,7 @@ Rédiger un mini-plan : problème, offre, utilisateurs, proposition de valeur, r
 **Trace ou réalisation attendue :**
 - 5–7 ans : Présentation orale avec dessins.
 - 8–11 ans : Mini-business plan simplifié et hypothèses explicites.
-- 12–16 ans : undefined
+- 12–16 ans : Mini-business plan synthétique comprenant problème, offre, utilisateurs, proposition de valeur, ressources, coûts, prix hypothétique, risques et étapes de test.
 
 ---
 
@@ -584,7 +584,7 @@ Faire une liste de matériel, temps et personnes ; répartir les tâches et suiv
 **Trace ou réalisation attendue :**
 - 5–7 ans : Tableau illustré des rôles.
 - 8–11 ans : Plan de ressources et matrice simple des responsabilités.
-- 12–16 ans : undefined
+- 12–16 ans : Tableau de planification des ressources, rôles, responsables et échéances, avec dépendances, disponibilité, règles de sécurité et ajustements prévus.
 
 ---
 
@@ -609,7 +609,7 @@ Définir un test sûr, recueillir des retours consentis, distinguer observations
 **Trace ou réalisation attendue :**
 - 5–7 ans : Avant/après de la création.
 - 8–11 ans : Compte rendu de test et version améliorée.
-- 12–16 ans : undefined
+- 12–16 ans : Compte rendu de test encadré présentant objectif, conditions sûres, retours recueillis avec consentement, distinction faits/opinions, améliorations priorisées et limites observées.
 
 ---
 
@@ -634,7 +634,7 @@ Présenter le projet, ses hypothèses, son test, ses résultats, ses limites, le
 **Trace ou réalisation attendue :**
 - 5–7 ans : Présentation courte et exposition de la création.
 - 8–11 ans : Présentation structurée, prototype et bilan réflexif.
-- 12–16 ans : undefined
+- 12–16 ans : Dossier de présentation finale comprenant projet et proposition de valeur, hypothèses, prototype, protocole et résultats du test, limites, contributions de l’équipe et prochaines améliorations.
 
 ---
 

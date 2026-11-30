@@ -85,7 +85,7 @@ D'autres formats pourront être ajoutés ultérieurement.
 ### DEC-008 — Encourager la lecture véritable
 **Décision :** Les contenus numériques doivent encourager la lecture et la découverte des livres, et non remplacer systématiquement les ouvrages par des résumés ou des animations.
 
-Le parcours de lecture doit permettre à l'enfant de découvrir, lire, comprendre, pratiquer, approfondir et partager.
+Le parcours de lecture officiel comprend six étapes : Découvrir ; Lire, regarder ou écouter ; Comprendre ; Pratiquer ; Approfondir ; Partager.
 
 **Statut :** Validé.
 
@@ -107,10 +107,12 @@ Les représentations doivent respecter la diversité des cultures et éviter les
 
 ## 7. Orientation éditoriale
 
-### DEC-011 — Priorité aux créations originales
-**Décision :** Les premières productions privilégieront les histoires et les contenus originaux.
+### DEC-011 — Stratégie éditoriale mixte et priorité au lancement
+**Décision :** Family Academy Éditions adopte une stratégie éditoriale mixte, associant les créations originales et les adaptations ou publications autorisées.
 
-Les adaptations d'œuvres existantes seront envisagées ultérieurement.
+Au lancement, la priorité opérationnelle est donnée aux créations originales de Family Academy Éditions afin de construire progressivement son identité éditoriale et son catalogue propre. Cette priorité n'interdit pas l'intégration ponctuelle d'adaptations ou de publications autorisées lorsqu'elles sont pertinentes et réalisables.
+
+Les adaptations et publications autorisées pourront être développées progressivement, dans le respect des droits de propriété intellectuelle et des exigences éditoriales et pédagogiques de Family Academy.
 
 **Statut :** Validé.
 
@@ -171,6 +173,27 @@ La consommation de données doit être maîtrisée, notamment pour les familles 
 
 **Statut :** Validé.
 
+### DEC-018 — Parcours officiel de lecture en six étapes
+**Décision :** Le parcours de lecture de la Bibliothèque des Jeunes Esprits comprend six étapes :
+
+1. Découvrir.
+2. Lire, regarder ou écouter.
+3. Comprendre.
+4. Pratiquer.
+5. Approfondir.
+6. Partager.
+
+Ce parcours décrit l'expérience du lecteur dans la bibliothèque.
+
+**Statut :** Validé.
+
+### DEC-019 — Distinction entre parcours de lecture et progression des compétences
+**Décision :** Le parcours de lecture en six étapes et la progression des compétences en cinq étapes sont deux référentiels distincts et complémentaires.
+
+La progression des compétences conserve les cinq étapes suivantes : Découvrir, Comprendre, Appliquer, Mobiliser et Transférer. Elle décrit le développement de la maîtrise des compétences et ne doit pas être confondue avec le parcours d'utilisation de la bibliothèque.
+
+**Statut :** Validé.
+
 ## 10. Décisions à prendre ultérieurement
 
 Les sujets suivants nécessitent encore des discussions et des validations :
@@ -200,10 +223,20 @@ Toute nouvelle décision devra être ajoutée avec les informations suivantes :
 
 Lorsqu'une décision est modifiée, l'ancienne version doit rester identifiable dans l'historique.
 
+
+### DEC-020 — Report de trois compétences aux cycles pédagogiques ultérieurs
+**Date de validation :** 30 novembre 2026.
+
+**Décision :** Les compétences NI-05 — Communiquer et coopérer avec le numérique, VR-04 — Reconnaître et réguler ses émotions et VR-10 — Développer son autonomie quotidienne ne sont pas intégrées au premier programme pilote de 24 semaines. Leur apprentissage est réservé à des cycles pédagogiques ultérieurs.
+
+Cette décision ne supprime ni ne dévalue ces compétences : elles restent intégralement présentes dans le référentiel des 45 compétences et dans la matrice de progression. Leur mobilisation sera planifiée dans les cycles suivants.
+
+**Statut :** Validé.
+
 ---
 
 **Document :** DECISIONS.md  
 **Projet :** Bibliothèque des Jeunes Esprits  
 **Écosystème :** Génération Entrepreneurs – Family Academy  
-**Statut :** Première version du registre  
-**Version :** 1.0
+**Statut :** Version actualisée – décisions validées intégrées  
+**Version :** 1.1

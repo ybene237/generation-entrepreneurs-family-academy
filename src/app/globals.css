@@ -60,3 +60,137 @@ button,
 a {
   -webkit-tap-highlight-color: transparent;
 }
+
+
+/* =====================================
+   MOUVEMENT & IMMERSION — FAMILY ACADEMY
+   Animations légères, accessibles et adaptées au mobile
+   ===================================== */
+
+@keyframes fa-float {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(0, -12px, 0) rotate(1deg); }
+}
+
+@keyframes fa-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: .55; }
+  50% { transform: translate3d(-18px, 14px, 0) scale(1.06); opacity: .9; }
+}
+
+@keyframes fa-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, .18); }
+  50% { box-shadow: 0 0 0 12px rgba(245, 158, 11, 0); }
+}
+
+@keyframes fa-rise {
+  from { opacity: 0; transform: translate3d(0, 22px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes fa-sheen {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+.hero-motion::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 28rem;
+  height: 28rem;
+  left: -12rem;
+  top: 28%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(2,118,157,.32), transparent 68%);
+  animation: fa-drift 12s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.hero-motion::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 16rem;
+  height: 16rem;
+  right: 8%;
+  bottom: 8%;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 0 0 22px rgba(255,255,255,.025), 0 0 0 44px rgba(255,255,255,.02);
+  animation: fa-float 9s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.hero-copy > * {
+  animation: fa-rise .75s both;
+}
+.hero-copy > *:nth-child(1) { animation-delay: .05s; }
+.hero-copy > *:nth-child(2) { animation-delay: .16s; }
+.hero-copy > *:nth-child(3) { animation-delay: .27s; }
+.hero-copy > *:nth-child(4) { animation-delay: .38s; }
+.hero-copy > *:nth-child(5) { animation-delay: .49s; }
+
+.hero-art {
+  animation: fa-rise .9s .2s both;
+}
+.hero-art > div:first-child {
+  animation: fa-float 7s ease-in-out infinite;
+}
+.hero-art img {
+  transition: transform .7s cubic-bezier(.2,.75,.25,1), filter .7s ease;
+}
+.hero-art:hover img {
+  transform: scale(1.035);
+  filter: saturate(1.08);
+}
+.hero-art a,
+.hero-art + div {
+  animation: fa-glow 4s ease-in-out infinite;
+}
+
+.academy-card {
+  animation: fa-rise .7s both;
+  transition: transform .35s cubic-bezier(.2,.75,.25,1), box-shadow .35s ease;
+}
+.academy-card:nth-child(1) { animation-delay: .04s; }
+.academy-card:nth-child(2) { animation-delay: .12s; }
+.academy-card:nth-child(3) { animation-delay: .20s; }
+.academy-card:nth-child(4) { animation-delay: .28s; }
+.academy-card img {
+  transition: transform .65s cubic-bezier(.2,.75,.25,1), filter .65s ease;
+}
+.academy-card:hover img {
+  transform: scale(1.07) rotate(-1deg);
+  filter: saturate(1.12);
+}
+.academy-card:hover {
+  box-shadow: 0 24px 55px rgba(23,52,91,.16);
+}
+
+.vision-card {
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.vision-card:hover {
+  transform: translateY(-7px) rotate(-.5deg);
+  box-shadow: 0 18px 38px rgba(23,52,91,.10);
+}
+.parent-art {
+  animation: fa-rise .8s .12s both;
+}
+.parent-art img {
+  transition: transform .7s cubic-bezier(.2,.75,.25,1);
+}
+.parent-art:hover img {
+  transform: scale(1.025);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

@@ -1,8 +1,8 @@
 # VISION DE LA MAISON D'ÉDITION
 ## Family Academy Éditions
 
-**Version :** 1.1  
-**Statut :** Version consolidée – arbitrages du porteur de projet intégrés  
+**Version :** 1.2  
+**Statut :** Version actualisée – stratégie éditoriale et priorité de lancement précisées  
 **Document :** Vision fondatrice de la maison d'édition
 
 ---
@@ -88,17 +88,19 @@ Le choix du format dépendra du public visé, de l'objectif pédagogique et de l
 
 ## 7. Notre stratégie éditoriale
 
-Family Academy Éditions adopte une **stratégie éditoriale mixte**, reposant sur deux approches complémentaires :
+Family Academy Éditions adopte une **stratégie éditoriale mixte**, reposant sur deux approches complémentaires : les créations originales et les adaptations ou publications autorisées.
+
+**Priorité au lancement :** les premières productions donneront la priorité aux créations originales de Family Academy Éditions. Cette orientation vise à construire une identité éditoriale reconnaissable et un patrimoine de contenus propres. Elle n'exclut pas l'intégration ponctuelle d'adaptations ou de publications autorisées lorsqu'elles sont pertinentes et réalisables.
 
 ### 7.1. Les créations originales
 
-La maison d'édition développera ses propres histoires, personnages, univers, collections et ouvrages éducatifs.
+La maison d'édition développera ses propres histoires, personnages, univers, collections et ouvrages éducatifs. Ces créations seront prioritaires dans le programme de lancement.
 
-Ces créations permettront de construire progressivement une identité éditoriale reconnaissable et un patrimoine de contenus propres à Family Academy Éditions.
+Elles permettront de construire progressivement une identité éditoriale reconnaissable et un patrimoine de contenus propres à Family Academy Éditions.
 
 ### 7.2. Les adaptations et publications autorisées
 
-La maison d'édition pourra également proposer des adaptations d'œuvres, des contenus documentaires, des biographies et d'autres publications pertinentes pour son public.
+La maison d'édition pourra également proposer des adaptations d'œuvres, des contenus documentaires, des biographies et d'autres publications pertinentes pour son public. Leur développement pourra être progressif, en fonction des besoins éditoriaux, des ressources disponibles et des autorisations obtenues.
 
 Toute adaptation devra respecter les droits d'auteur, les autorisations nécessaires et les exigences de qualité éditoriale.
 
@@ -198,7 +200,7 @@ Certains aspects devront faire l'objet de documents ou de décisions spécifique
 
 - Le statut juridique et le lieu d'implantation de la maison d'édition.
 - La protection du nom et de l'identité de la maison d'édition.
-- La politique détaillée de création originale et d'adaptation.
+- Les procédures détaillées de sélection, de validation et de production des créations originales et des adaptations.
 - Les modalités de sélection, de validation et de production des manuscrits.
 - Les règles de propriété intellectuelle et de rémunération des auteurs et illustrateurs.
 - La politique linguistique, notamment le développement progressif des publications en anglais.

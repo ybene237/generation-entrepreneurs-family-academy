@@ -223,6 +223,16 @@ Toute nouvelle décision devra être ajoutée avec les informations suivantes :
 
 Lorsqu'une décision est modifiée, l'ancienne version doit rester identifiable dans l'historique.
 
+
+### DEC-020 — Report de trois compétences aux cycles pédagogiques ultérieurs
+**Date de validation :** 30 novembre 2026.
+
+**Décision :** Les compétences NI-05 — Communiquer et coopérer avec le numérique, VR-04 — Reconnaître et réguler ses émotions et VR-10 — Développer son autonomie quotidienne ne sont pas intégrées au premier programme pilote de 24 semaines. Leur apprentissage est réservé à des cycles pédagogiques ultérieurs.
+
+Cette décision ne supprime ni ne dévalue ces compétences : elles restent intégralement présentes dans le référentiel des 45 compétences et dans la matrice de progression. Leur mobilisation sera planifiée dans les cycles suivants.
+
+**Statut :** Validé.
+
 ---
 
 **Document :** DECISIONS.md  

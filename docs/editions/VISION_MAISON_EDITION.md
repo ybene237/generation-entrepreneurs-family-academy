@@ -1,8 +1,8 @@
 # VISION DE LA MAISON D'ÉDITION
 ## Family Academy Éditions
 
-**Version :** 1.1  
-**Statut :** Version consolidée – arbitrages du porteur de projet intégrés  
+**Version :** 1.2  
+**Statut :** Version actualisée – stratégie éditoriale et priorité de lancement précisées  
 **Document :** Vision fondatrice de la maison d'édition
 
 ---

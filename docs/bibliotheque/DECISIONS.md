@@ -228,5 +228,5 @@ Lorsqu'une décision est modifiée, l'ancienne version doit rester identifiable 
 **Document :** DECISIONS.md  
 **Projet :** Bibliothèque des Jeunes Esprits  
 **Écosystème :** Génération Entrepreneurs – Family Academy  
-**Statut :** Première version du registre  
-**Version :** 1.0
+**Statut :** Version actualisée – décisions validées intégrées  
+**Version :** 1.1

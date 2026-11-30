@@ -1,10 +1,10 @@
 # FAMILY ACADEMY ÉDITIONS
 ## Référentiel maître du projet
 
-**Version :** 0.2  
-**Statut :** Document de référence évolutif  
+**Version :** 0.3  
+**Statut :** Référentiel central – arbitrages éditoriaux intégrés  
 **Projet :** GÉNÉRATION ENTREPRENEURS – Family Academy  
-**Date :** 23 novembre 2026
+**Date :** 30 novembre 2026
 
 ---
 
@@ -39,7 +39,7 @@ Les publications devront respecter les principes suivants :
 6. Développer des personnages crédibles, attachants et capables d'évoluer.
 7. Respecter les droits d'auteur et les sources d'inspiration.
 
-**Point à arbitrer :** la stratégie de création des contenus (histoires entièrement originales, adaptations pédagogiques d'ouvrages existants ou combinaison des deux) reste à définir définitivement.
+**Décision validée :** Family Academy Éditions adopte une stratégie éditoriale mixte, associant créations originales et adaptations ou publications autorisées. Au lancement, la priorité opérationnelle est donnée aux créations originales. Cette priorité n'exclut pas des adaptations ou publications autorisées pertinentes, sous réserve des droits et des exigences éditoriales et pédagogiques.
 
 # 3. PREMIER OUVRAGE : L'HISTOIRE DE YANIRA
 
@@ -172,15 +172,20 @@ Elle a pour objectif de développer le goût de la lecture, la curiosité intell
 - Quiz et activités de compréhension.
 - Supports audio facultatifs.
 
-## 4.3. Organisation pédagogique
+## 4.3. Parcours officiel de lecture
 
-Les contenus pourront être structurés autour de cinq étapes :
+L'expérience de lecture de la Bibliothèque des Jeunes Esprits est structurée autour de six étapes :
 
 1. Découvrir.
-2. Comprendre.
-3. Pratiquer.
-4. Approfondir.
-5. Partager.
+2. Lire, regarder ou écouter.
+3. Comprendre.
+4. Pratiquer.
+5. Approfondir.
+6. Partager.
+
+Ce parcours décrit l'expérience du lecteur dans la bibliothèque. Il est distinct de la progression des compétences pédagogiques.
+
+La progression des compétences conserve cinq étapes : Découvrir, Comprendre, Appliquer, Mobiliser et Transférer. Elle décrit le développement progressif de la maîtrise des compétences et relève des référentiels pédagogiques de Family Academy.
 
 La Bibliothèque des Jeunes Esprits est transversale aux différentes académies de Family Academy.
 
@@ -230,7 +235,22 @@ Toutes les décisions et propositions devront être classées selon quatre statu
 
 Aucune proposition ne devra être présentée comme une décision définitive sans validation explicite.
 
-# 8. DOCUMENTS MAÎTRES À MAINTENIR
+# 8. RÔLE DU RÉFÉRENTIEL MAÎTRE ET DOCUMENTS SPÉCIALISÉS
+
+Le présent document constitue le **référentiel central de Family Academy Éditions**. Il rassemble les orientations fondatrices, les décisions structurantes et les repères qui doivent rester cohérents dans l'ensemble du projet.
+
+Il ne remplace pas les documents spécialisés. Ceux-ci portent les règles détaillées de leur domaine et doivent rester cohérents avec le présent référentiel. En cas d'évolution, les décisions validées doivent être répercutées dans les documents concernés, sans dupliquer inutilement leur contenu.
+
+Les références spécialisées comprennent notamment :
+- la ligne éditoriale ;
+- la vision de la maison d'édition ;
+- le catalogue des publications ;
+- la vision et le registre des décisions de la Bibliothèque des Jeunes Esprits ;
+- les référentiels pédagogiques applicables aux contenus.
+
+Les statuts documentaires restent distincts : VALIDÉ, À VALIDER, À DÉFINIR et ABANDONNÉ. Une proposition ne devient pas une décision sans validation explicite.
+
+# 9. DOCUMENTS MAÎTRES À MAINTENIR
 
 Le projet devra progressivement disposer des documents de référence suivants :
 
@@ -243,7 +263,7 @@ Le projet devra progressivement disposer des documents de référence suivants :
 7. Catalogue éditorial et calendrier de publication.
 8. Procédures de création, validation et publication.
 
-# 9. JOURNAL DES DÉCISIONS
+# 10. JOURNAL DES DÉCISIONS
 
 | Sujet | Décision / statut |
 |---|---|
@@ -259,11 +279,11 @@ Le projet devra progressivement disposer des documents de référence suivants :
 | Monnaie définitive | À définir |
 | Nom « Royaume de Nombeko » | À valider |
 | Personnages secondaires | À consolider |
-| Stratégie de création des contenus | À arbitrer |
+| Stratégie éditoriale | VALIDÉE : stratégie mixte ; priorité aux créations originales au lancement ; adaptations et publications autorisées développées progressivement |
 | Collection « Les Petits Économistes » | À valider |
 
 ---
 
-**Fin du référentiel maître — Version 0.2**
+**Fin du référentiel maître — Version 0.3**
 
 Ce document constitue une base de travail évolutive. Toute nouvelle décision validée devra être intégrée dans la prochaine version, avec conservation de l'historique des arbitrages.
